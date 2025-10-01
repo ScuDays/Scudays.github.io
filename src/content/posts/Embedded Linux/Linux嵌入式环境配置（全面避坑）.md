@@ -32,17 +32,17 @@ description: ubuntu-vscode-linux驱动开发环境配置
 
 # ubuntu 安装特定版本 gcc
 
-![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0001.jpg](https://raw.githubusercontent.com/ScuDays/MyImg/master/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0001.jpg)
+![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0001.jpg](https://days-notes.oss-cn-shenzhen.aliyuncs.com/img/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0001.jpg)
 
-![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0002.jpg](https://raw.githubusercontent.com/ScuDays/MyImg/master/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0002.jpg)
+![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0002.jpg](https://days-notes.oss-cn-shenzhen.aliyuncs.com/img/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0002.jpg)
 
-![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0003.jpg](https://raw.githubusercontent.com/ScuDays/MyImg/master/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0003.jpg)
+![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0003.jpg](https://days-notes.oss-cn-shenzhen.aliyuncs.com/img/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0003.jpg)
 
-![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0004.jpg](https://raw.githubusercontent.com/ScuDays/MyImg/master/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0004.jpg)
+![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0004.jpg](https://days-notes.oss-cn-shenzhen.aliyuncs.com/img/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0004.jpg)
 
-![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0005.jpg](https://raw.githubusercontent.com/ScuDays/MyImg/master/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0005.jpg)
+![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0005.jpg](https://days-notes.oss-cn-shenzhen.aliyuncs.com/img/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0005.jpg)
 
-![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0006.jpg](https://raw.githubusercontent.com/ScuDays/MyImg/master/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0006.jpg)
+![【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0006.jpg](https://days-notes.oss-cn-shenzhen.aliyuncs.com/img/%E3%80%90%E6%AD%A3%E7%82%B9%E5%8E%9F%E5%AD%90%E3%80%91I.MX6U%E5%B5%8C%E5%85%A5%E5%BC%8FLinux%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97V1.81-164-169_page-0006.jpg)
 
 # 正点原子 Linux 内核编译错误
 
@@ -64,10 +64,6 @@ C:\Users\gdfangxy. ssh（主机内 SSH 的地址，每个人不同）内的 know
 ## 参考实现
 
 [在Windows使用VSCode搭建嵌入式Linux开发环境_windows怎么编译linux驱动-CSDN博客](https://blog.csdn.net/thisway_diy/article/details/127556249)
-
-# vscode 中 clangd 忽略 gcc 参数爆错
-
-![交叉编译环境配置.jpeg](https://raw.githubusercontent.com/ScuDays/MyImg/master/%E4%BA%A4%E5%8F%89%E7%BC%96%E8%AF%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE.jpeg)
 
 ## 在建立阅读外部代码的环境时 ？为什么需要把内核目录保存为工作区之后，再把外部代码添加到工作区呢？
 

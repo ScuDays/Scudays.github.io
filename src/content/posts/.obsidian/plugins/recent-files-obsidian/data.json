@@ -1,56 +1,52 @@
 {
   "recentFiles": [
     {
-      "basename": "Linux嵌入式环境配置（全面避坑）",
-      "path": "Embedded Linux/Linux嵌入式环境配置（全面避坑）.md"
+      "basename": "Lec11：Thread switching (Robert)",
+      "path": "6S081/Lecture/Lec11：Thread switching (Robert).md"
     },
     {
-      "basename": "Uboot",
-      "path": "Embedded Linux/Uboot.md"
+      "basename": "Lec10：Multiprocessors and locking (Frans)",
+      "path": "6S081/Lecture/Lec10：Multiprocessors and locking (Frans).md"
     },
     {
-      "basename": "Uboot学习过程",
-      "path": "Embedded Linux/Uboot学习过程.md"
+      "basename": "Lec13：Sleep & Wake up (Robert)",
+      "path": "6S081/Lecture/Lec13：Sleep & Wake up (Robert).md"
     },
     {
-      "basename": "正点原子IMX6ull网络挂载内核镜像、设备树、根文件系统",
-      "path": "Embedded Linux/正点原子IMX6ull网络挂载内核镜像、设备树、根文件系统.md"
+      "basename": "Lec14：File systems (Frans)",
+      "path": "6S081/Lecture/Lec14：File systems (Frans).md"
     },
     {
-      "basename": "Linux的设备模型",
-      "path": "Embedded Linux/Linux的设备模型.md"
+      "basename": "C 文件的编译过程",
+      "path": "computer basic/C 文件的编译过程.md"
     },
     {
-      "basename": "Lec09：Interrupts (Frans)(外部中断)",
-      "path": "6S081/Lecture/Lec09：Interrupts (Frans)(外部中断).md"
+      "basename": "【正点原子】I.MX6U网络环境TFTP&amp;amp;NFS搭建手册V1.1_page-0054",
+      "path": "photo/【正点原子】I.MX6U网络环境TFTP&amp;amp;NFS搭建手册V1.1_page-0054.jpg"
     },
     {
-      "basename": "第一个Linux驱动",
-      "path": "Embedded Linux/第一个Linux驱动.md"
-    },
-    {
-      "basename": "构建deb软件安装包",
-      "path": "Embedded Linux/构建deb软件安装包.md"
-    },
-    {
-      "basename": "Linux环境变量",
-      "path": "Embedded Linux/Linux环境变量.md"
-    },
-    {
-      "basename": "平台设备驱动框架",
-      "path": "Embedded Linux/平台设备驱动框架.md"
-    },
-    {
-      "basename": "Makefile",
-      "path": "Embedded Linux/Makefile.md"
+      "basename": "Astro配置与解析",
+      "path": "Tools/Astro配置与解析.md"
     },
     {
       "basename": "需要整理",
       "path": "RTOS/需要整理.md"
     },
     {
+      "basename": "Uboot学习过程",
+      "path": "Embedded Linux/Uboot学习过程.md"
+    },
+    {
+      "basename": "Uboot",
+      "path": "Embedded Linux/Uboot.md"
+    },
+    {
       "basename": "Shell脚本编程",
       "path": "Embedded Linux/Shell脚本编程.md"
+    },
+    {
+      "basename": "Makefile",
+      "path": "Embedded Linux/Makefile.md"
     },
     {
       "basename": "Linux系统简介",
@@ -65,8 +61,52 @@
       "path": "Embedded Linux/Linux通配符.md"
     },
     {
-      "basename": "交叉编译",
-      "path": "Embedded Linux/交叉编译.md"
+      "basename": "Linux嵌入式环境配置（全面避坑）",
+      "path": "Embedded Linux/Linux嵌入式环境配置（全面避坑）.md"
+    },
+    {
+      "basename": "Linux环境变量",
+      "path": "Embedded Linux/Linux环境变量.md"
+    },
+    {
+      "basename": "Linux的设备模型",
+      "path": "Embedded Linux/Linux的设备模型.md"
+    },
+    {
+      "basename": "正点原子IMX6ull网络挂载内核镜像、设备树、根文件系统",
+      "path": "Embedded Linux/正点原子IMX6ull网络挂载内核镜像、设备树、根文件系统.md"
+    },
+    {
+      "basename": "kvm如何捕获一些问题进行处理",
+      "path": "ICSAS/虚拟化/kvm如何捕获一些问题进行处理.md"
+    },
+    {
+      "basename": "中断处理的全流程及状态转换",
+      "path": "ICSAS/虚拟化/中断处理的全流程及状态转换.md"
+    },
+    {
+      "basename": "影子页表",
+      "path": "ICSAS/虚拟化/影子页表.md"
+    },
+    {
+      "basename": "未命名 2",
+      "path": "ICSAS/虚拟化/未命名 2.md"
+    },
+    {
+      "basename": "未命名 1",
+      "path": "ICSAS/虚拟化/未命名 1.md"
+    },
+    {
+      "basename": "那所谓的vm exit 其实就像正常物理的切换特权级要保存一些数据一样？",
+      "path": "ICSAS/虚拟化/那所谓的vm exit 其实就像正常物理的切换特权级要保存一些数据一样？.md"
+    },
+    {
+      "basename": "哪些异常应该由 Guest OS 自己处理，哪些异常必须由 Hypervisor（KVM）介入处理。",
+      "path": "ICSAS/虚拟化/哪些异常应该由 Guest OS 自己处理，哪些异常必须由 Hypervisor（KVM）介入处理。.md"
+    },
+    {
+      "basename": "ram_load_precopy处理 RAM 数据接收的核心函数",
+      "path": "ICSAS/RAM迁移/ram_load_precopy处理 RAM 数据接收的核心函数.md"
     },
     {
       "basename": "学习过程",
@@ -75,6 +115,46 @@
     {
       "basename": "需要整理",
       "path": "Embedded Linux/需要整理.md"
+    },
+    {
+      "basename": "平台设备驱动框架",
+      "path": "Embedded Linux/平台设备驱动框架.md"
+    },
+    {
+      "basename": "交叉编译",
+      "path": "Embedded Linux/交叉编译.md"
+    },
+    {
+      "basename": "构建deb软件安装包",
+      "path": "Embedded Linux/构建deb软件安装包.md"
+    },
+    {
+      "basename": "第一个Linux驱动",
+      "path": "Embedded Linux/第一个Linux驱动.md"
+    },
+    {
+      "basename": "链接",
+      "path": "computer basic/链接.md"
+    },
+    {
+      "basename": "2024-12-23记",
+      "path": "日记/2024-12-23记.md"
+    },
+    {
+      "basename": "知识漏洞",
+      "path": "_杂念/知识漏洞.md"
+    },
+    {
+      "basename": "学习路线",
+      "path": "_杂念/学习路线.md"
+    },
+    {
+      "basename": "Lab：Unix utilities",
+      "path": "6S081/Lab/Lab：Unix utilities.md"
+    },
+    {
+      "basename": "Lab：traps",
+      "path": "6S081/Lab/Lab：traps.md"
     },
     {
       "basename": "Lab：System calls",
@@ -89,116 +169,32 @@
       "path": "6S081/Lab/Lab：Multithreading.md"
     },
     {
-      "basename": "Lab：Copy-on-Write Fork for xv6",
-      "path": "6S081/Lab/Lab：Copy-on-Write Fork for xv6.md"
+      "basename": "Lab：lock",
+      "path": "6S081/Lab/Lab：lock.md"
     },
     {
       "basename": "Lab：lazy page allocation",
       "path": "6S081/Lab/Lab：lazy page allocation.md"
     },
     {
-      "basename": "Lec08：Page faults (Frans)",
-      "path": "6S081/Lecture/Lec08：Page faults (Frans).md"
+      "basename": "Lab：Copy-on-Write Fork for xv6",
+      "path": "6S081/Lab/Lab：Copy-on-Write Fork for xv6.md"
     },
     {
-      "basename": "Lec13：Sleep & Wake up (Robert)",
-      "path": "6S081/Lecture/Lec13：Sleep & Wake up (Robert).md"
-    },
-    {
-      "basename": "Lec06：Isolation & system call entry!exit (Robert)",
-      "path": "6S081/Lecture/Lec06：Isolation & system call entry!exit (Robert).md"
-    },
-    {
-      "basename": "链接",
-      "path": "computer basic/链接.md"
-    },
-    {
-      "basename": "C 文件的编译过程",
-      "path": "computer basic/C 文件的编译过程.md"
-    },
-    {
-      "basename": "学习路线",
-      "path": "_杂念/学习路线.md"
-    },
-    {
-      "basename": "note-RTOS",
-      "path": "_模板/note-RTOS.md"
-    },
-    {
-      "basename": "note-Embedded Linux",
-      "path": "_模板/note-Embedded Linux.md"
-    },
-    {
-      "basename": "常用命令",
-      "path": "_模板/常用命令.md"
-    },
-    {
-      "basename": "杂念",
-      "path": "_模板/杂念.md"
-    },
-    {
-      "basename": "Astro配置与解析",
-      "path": "Tools/Astro配置与解析.md"
-    },
-    {
-      "basename": "知识漏洞",
-      "path": "_杂念/知识漏洞.md"
-    },
-    {
-      "basename": "Lec05：Calling conventions and stack frames RISC-V (TA)",
-      "path": "6S081/Lecture/Lec05：Calling conventions and stack frames RISC-V (TA).md"
-    },
-    {
-      "basename": "Lab：Unix utilities",
-      "path": "6S081/Lab/Lab：Unix utilities.md"
-    },
-    {
-      "basename": "Lab：lock",
-      "path": "6S081/Lab/Lab：lock.md"
-    },
-    {
-      "basename": "note-computer-basic",
-      "path": "_模板/note-computer-basic.md"
-    },
-    {
-      "basename": "Lec10：Multiprocessors and locking (Frans)",
-      "path": "6S081/Lecture/Lec10：Multiprocessors and locking (Frans).md"
-    },
-    {
-      "basename": "Lec04：Page tables (Frans)",
-      "path": "6S081/Lecture/Lec04：Page tables (Frans).md"
-    },
-    {
-      "basename": "Lec03：OS Organization and System Calls (Frans)",
-      "path": "6S081/Lecture/Lec03：OS Organization and System Calls (Frans).md"
-    },
-    {
-      "basename": "Tools",
-      "path": "_模板/Tools.md"
-    },
-    {
-      "basename": "note-6S081",
-      "path": "_模板/note-6S081.md"
-    },
-    {
-      "basename": "Lec01：Introduction and Examples (Robert)",
-      "path": "6S081/Lecture/Lec01：Introduction and Examples (Robert).md"
+      "basename": "Lec09：Interrupts (Frans)(外部中断)",
+      "path": "6S081/Lecture/Lec09：Interrupts (Frans)(外部中断).md"
     },
     {
       "basename": "Lec15：Crash recovery (Frans)",
       "path": "6S081/Lecture/Lec15：Crash recovery (Frans).md"
     },
     {
-      "basename": "Lec14：File systems (Frans)",
-      "path": "6S081/Lecture/Lec14：File systems (Frans).md"
+      "basename": "8dbba1deb9194076df6c568273e1f35e",
+      "path": "photo/8dbba1deb9194076df6c568273e1f35e.png"
     },
     {
-      "basename": "Lec11：Thread switching (Robert)",
-      "path": "6S081/Lecture/Lec11：Thread switching (Robert).md"
-    },
-    {
-      "basename": "Linux命令行",
-      "path": "常用命令/Linux命令行.md"
+      "basename": "Lec08：Page faults (Frans)",
+      "path": "6S081/Lecture/Lec08：Page faults (Frans).md"
     }
   ],
   "omittedPaths": [],
