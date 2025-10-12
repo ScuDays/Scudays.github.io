@@ -1,6 +1,50 @@
 {
   "recentFiles": [
     {
+      "basename": "x86和arm64架构实现-逐渐以小块方式启用脏日志",
+      "path": "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/x86和arm64架构实现-逐渐以小块方式启用脏日志.md"
+    },
+    {
+      "basename": "从热迁移启动到位图内存分配的完整过程",
+      "path": "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/从热迁移启动到位图内存分配的完整过程.md"
+    },
+    {
+      "basename": "kvm_set_memslot-虚拟机内存修改函数",
+      "path": "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/kvm_set_memslot-虚拟机内存修改函数.md"
+    },
+    {
+      "basename": "`vmstate_save` 保存对应架构状态",
+      "path": "ICSAS/`vmstate_save` 保存对应架构状态.md"
+    },
+    {
+      "basename": "状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s)",
+      "path": "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md"
+    },
+    {
+      "basename": "migrate 完整调用链路图",
+      "path": "ICSAS/migrate 完整调用链路图.md"
+    },
+    {
+      "basename": "QEMU 的双重状态保存机制",
+      "path": "ICSAS/QEMU 的双重状态保存机制.md"
+    },
+    {
+      "basename": "完整的热迁移调用通路到ITS保存",
+      "path": "ICSAS/完整的热迁移调用通路到ITS保存.md"
+    },
+    {
+      "basename": "中断处理",
+      "path": "ICSAS/虚拟化/中断处理.md"
+    },
+    {
+      "basename": "QEMU 热迁移架构相关代码",
+      "path": "ICSAS/QEMU 热迁移架构相关代码.md"
+    },
+    {
+      "basename": "Guest OS 运行和迁移线程的关系",
+      "path": "ICSAS/Guest OS 运行和迁移线程的关系.md"
+    },
+    {
       "basename": "Lec11：Thread switching (Robert)",
       "path": "6S081/Lecture/Lec11：Thread switching (Robert).md"
     },
@@ -93,10 +137,6 @@
       "path": "ICSAS/虚拟化/未命名 2.md"
     },
     {
-      "basename": "未命名 1",
-      "path": "ICSAS/虚拟化/未命名 1.md"
-    },
-    {
       "basename": "那所谓的vm exit 其实就像正常物理的切换特权级要保存一些数据一样？",
       "path": "ICSAS/虚拟化/那所谓的vm exit 其实就像正常物理的切换特权级要保存一些数据一样？.md"
     },
@@ -159,42 +199,6 @@
     {
       "basename": "Lab：System calls",
       "path": "6S081/Lab/Lab：System calls.md"
-    },
-    {
-      "basename": "Lab：page tables",
-      "path": "6S081/Lab/Lab：page tables.md"
-    },
-    {
-      "basename": "Lab：Multithreading",
-      "path": "6S081/Lab/Lab：Multithreading.md"
-    },
-    {
-      "basename": "Lab：lock",
-      "path": "6S081/Lab/Lab：lock.md"
-    },
-    {
-      "basename": "Lab：lazy page allocation",
-      "path": "6S081/Lab/Lab：lazy page allocation.md"
-    },
-    {
-      "basename": "Lab：Copy-on-Write Fork for xv6",
-      "path": "6S081/Lab/Lab：Copy-on-Write Fork for xv6.md"
-    },
-    {
-      "basename": "Lec09：Interrupts (Frans)(外部中断)",
-      "path": "6S081/Lecture/Lec09：Interrupts (Frans)(外部中断).md"
-    },
-    {
-      "basename": "Lec15：Crash recovery (Frans)",
-      "path": "6S081/Lecture/Lec15：Crash recovery (Frans).md"
-    },
-    {
-      "basename": "8dbba1deb9194076df6c568273e1f35e",
-      "path": "photo/8dbba1deb9194076df6c568273e1f35e.png"
-    },
-    {
-      "basename": "Lec08：Page faults (Frans)",
-      "path": "6S081/Lecture/Lec08：Page faults (Frans).md"
     }
   ],
   "omittedPaths": [],

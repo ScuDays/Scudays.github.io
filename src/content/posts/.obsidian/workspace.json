@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "6S081/Lecture/Lec11：Thread switching (Robert).md",
-                "mode": "source",
+                "file": "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/x86和arm64架构实现-逐渐以小块方式启用脏日志.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lec11：Thread switching (Robert)"
+              "title": "x86和arm64架构实现-逐渐以小块方式启用脏日志"
             }
           }
         ]
@@ -96,7 +96,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 266.5026054382324
+    "width": 416.49999618530273
   },
   "right": {
     "id": "bfc5138eefd19587",
@@ -195,8 +195,8 @@
             "state": {
               "type": "planner-timeline",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Timeline"
+              "icon": "lucide-ghost",
+              "title": "planner-timeline"
             }
           },
           {
@@ -231,12 +231,22 @@
             "state": {
               "type": "planner-timeline",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Timeline"
+              "icon": "lucide-ghost",
+              "title": "planner-timeline"
             }
           },
           {
             "id": "03d5037b706034c7",
+            "type": "leaf",
+            "state": {
+              "type": "planner-timeline",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "planner-timeline"
+            }
+          },
+          {
+            "id": "af505c63083b42c1",
             "type": "leaf",
             "state": {
               "type": "planner-timeline",
@@ -266,7 +276,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 422.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -287,8 +297,20 @@
   },
   "active": "1ce8d79448e5c5aa",
   "lastOpenFiles": [
-    "6S081/Lecture/Lec10：Multiprocessors and locking (Frans).md",
+    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/从热迁移启动到位图内存分配的完整过程.md",
+    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/kvm_set_memslot-虚拟机内存修改函数.md",
+    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/x86和arm64架构实现-逐渐以小块方式启用脏日志.md",
+    "ICSAS/`vmstate_save` 保存对应架构状态.md",
+    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志",
+    "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md",
+    "ICSAS/migrate 完整调用链路图.md",
+    "ICSAS/QEMU 的双重状态保存机制.md",
+    "ICSAS/完整的热迁移调用通路到ITS保存.md",
+    "ICSAS/虚拟化/中断处理.md",
+    "ICSAS/QEMU 热迁移架构相关代码.md",
+    "ICSAS/Guest OS 运行和迁移线程的关系.md",
     "6S081/Lecture/Lec11：Thread switching (Robert).md",
+    "6S081/Lecture/Lec10：Multiprocessors and locking (Frans).md",
     "6S081/Lecture/Lec13：Sleep & Wake up (Robert).md",
     "6S081/Lecture/Lec14：File systems (Frans).md",
     "computer basic/C 文件的编译过程.md",
@@ -305,17 +327,6 @@
     "Embedded Linux/Linux文件目录.md",
     "Embedded Linux/Linux通配符.md",
     "Embedded Linux/Linux嵌入式环境配置（全面避坑）.md",
-    "Embedded Linux/Linux环境变量.md",
-    "Embedded Linux/Linux的设备模型.md",
-    "Embedded Linux/正点原子IMX6ull网络挂载内核镜像、设备树、根文件系统.md",
-    "ICSAS/虚拟化/kvm如何捕获一些问题进行处理.md",
-    "ICSAS/虚拟化/中断处理的全流程及状态转换.md",
-    "ICSAS/虚拟化/影子页表.md",
-    "ICSAS/虚拟化/未命名 2.md",
-    "ICSAS/虚拟化/未命名 1.md",
-    "ICSAS/虚拟化/那所谓的vm exit 其实就像正常物理的切换特权级要保存一些数据一样？.md",
-    "ICSAS/虚拟化/哪些异常应该由 Guest OS 自己处理，哪些异常必须由 Hypervisor（KVM）介入处理。.md",
-    "ICSAS/RAM迁移/ram_load_precopy处理 RAM 数据接收的核心函数.md",
     "photo/【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0001.jpg",
     "photo/8dbba1deb9194076df6c568273e1f35e.png",
     " 4",
@@ -332,7 +343,6 @@
     "新建文件夹",
     "3",
     "2",
-    " 3",
     "未命名.canvas"
   ]
 }
