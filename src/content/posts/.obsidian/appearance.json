@@ -8,7 +8,12 @@
   "interfaceFontFamily": "思源黑体旧字形",
   "accentColor": "",
   "enabledCssSnippets": [
-    "AnuExtendTheme"
+    "AnuExtendTheme",
+    "预览模式优化-空白行-行间距",
+    "表格优化",
+    "yaozhuwa@CSS",
+    "段落首行缩进",
+    "网格背景"
   ],
   "nativeMenus": false,
   "showRibbon": true

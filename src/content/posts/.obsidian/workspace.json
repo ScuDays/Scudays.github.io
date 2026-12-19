@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "Linux/Linux6.6 总体调度.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -232,7 +232,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       },
       {
         "id": "688cca1a97f220e7",
@@ -256,24 +256,25 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-tag-suggest:为当前文档推荐标签": false,
       "workspaces:管理工作区布局": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
-      "canvas:新建白板": false,
+      "canvas:新建白板": true,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false,
-      "obsidian-day-planner:Open Timeline": false,
-      "obsidian-day-planner:Open Multi-Day View": false,
+      "bases:新建数据库": true,
+      "obsidian-day-planner:Open Timeline": true,
+      "obsidian-day-planner:Open Multi-Day View": true,
       "templater-obsidian:Templater": false,
-      "obsidian-tag-suggest:为当前文档推荐标签": false,
-      "obsidian-git:Open Git source control": false,
-      "file-tree-alternative:File Tree Alternative Plugin": false
+      "obsidian-git:Open Git source control": true,
+      "file-tree-alternative:File Tree Alternative Plugin": true
     }
   },
-  "active": "42e2bd06130c017f",
+  "active": "ff3fd51a7656f08d",
   "lastOpenFiles": [
+    "Linux/Linux6.6 总体调度.md",
     "Linux/Linux5.0 总体调度.md",
     "ICSAS/虚拟化/内存管理/内存虚拟化.md",
     "未命名 7.base",
@@ -284,7 +285,6 @@
     "未命名 2.base",
     "未命名 1.base",
     "未命名.base",
-    "Linux/Linux6.6 总体调度.md",
     "RISCV/RISCV-Svvptc 扩展.md",
     "RISCV/RISC-V--Svadu-Svade.md",
     "ICSAS/ITS 表保存/ITS 表保存到客户机内存的时机.md",

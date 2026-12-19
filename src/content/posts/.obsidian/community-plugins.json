@@ -1,7 +1,6 @@
 [
   "typing-assistant",
   "obsidian-style-settings",
-  "mysnippets-plugin",
   "recent-files-obsidian",
   "attachment-flow-plugin",
   "calendar",
@@ -20,5 +19,6 @@
   "obsidian-git",
   "file-tree-alternative",
   "contribution-graph",
-  "cmdr"
+  "cmdr",
+  "snipdock"
 ]
