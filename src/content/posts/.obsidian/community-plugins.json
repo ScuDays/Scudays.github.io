@@ -2,7 +2,6 @@
   "typing-assistant",
   "obsidian-style-settings",
   "mysnippets-plugin",
-  "obsidian-admonition",
   "recent-files-obsidian",
   "attachment-flow-plugin",
   "calendar",
@@ -10,7 +9,6 @@
   "obsidian-day-planner",
   "dataview",
   "templater-obsidian",
-  "obsidian-wakatime",
   "obsidian-linter",
   "obsidian-better-command-palette",
   "easy-typing-obsidian",
@@ -19,5 +17,8 @@
   "obsidian-tag-suggest",
   "floating-toc",
   "obsidian-image-auto-upload-plugin",
-  "obsidian-git"
+  "obsidian-git",
+  "file-tree-alternative",
+  "contribution-graph",
+  "cmdr"
 ]

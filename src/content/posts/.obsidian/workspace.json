@@ -1,70 +1,56 @@
 {
   "main": {
-    "id": "289f3d889f1c788a",
+    "id": "f2cb88900c15b91a",
     "type": "split",
     "children": [
       {
-        "id": "f4eaee225a234f6c",
+        "id": "29dedc682fc5e332",
         "type": "tabs",
         "children": [
           {
-            "id": "1ce8d79448e5c5aa",
+            "id": "ff3fd51a7656f08d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ICSAS/虚拟化/内存管理/内存虚拟化.md",
+                "file": "Linux/Linux6.6 总体调度.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "内存虚拟化"
-            }
-          },
-          {
-            "id": "3fc24f1e5ab0a8a2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RISCV/SFENCE.VMA.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "SFENCE.VMA"
+              "title": "Linux6.6 总体调度"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "eb14fd2a3d6b2caa",
+    "id": "b5ce4453b2add301",
     "type": "split",
     "children": [
       {
-        "id": "2e4d6e1c1a844d48",
+        "id": "383501af114412d8",
         "type": "tabs",
-        "dimension": 68,
         "children": [
           {
-            "id": "3f45112cc345577f",
+            "id": "a41fc7c542419264",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
             }
           },
           {
-            "id": "8e80887455ffc6e2",
+            "id": "ba4ca39e3e8bdb54",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -81,63 +67,55 @@
             }
           },
           {
-            "id": "d9be50b7aa279ab0",
+            "id": "155a927f9f17ca57",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "书签"
             }
-          }
-        ]
-      },
-      {
-        "id": "0e38d9a2cdce5106",
-        "type": "tabs",
-        "dimension": 32,
-        "children": [
+          },
           {
-            "id": "244316fd25f1296f",
+            "id": "531d30711b7408e4",
             "type": "leaf",
             "state": {
               "type": "recent-files",
               "state": {},
               "icon": "clock",
-              "title": "Recent Files"
-            }
-          }
-        ]
-      }
-    ],
-    "direction": "horizontal",
-    "width": 200
-  },
-  "right": {
-    "id": "bfc5138eefd19587",
-    "type": "split",
-    "children": [
-      {
-        "id": "936d023ca1951574",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "a8f31c4c438ee9b2",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "RISCV/SFENCE.VMA.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "SFENCE.VMA 的大纲"
+              "title": "Recent files"
             }
           },
           {
-            "id": "b51bce920599be50",
+            "id": "4ca357ec3b72bb91",
+            "type": "leaf",
+            "state": {
+              "type": "file-tree-view",
+              "state": {},
+              "icon": "sheets-in-box",
+              "title": "File Tree"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 383.5
+  },
+  "right": {
+    "id": "5e3167ffb77c48e0",
+    "type": "split",
+    "children": [
+      {
+        "id": "1ea971544d0b782f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "db5b027bf8aceb23",
             "type": "leaf",
             "state": {
               "type": "quiet-outline",
@@ -147,46 +125,13 @@
             }
           },
           {
-            "id": "fcb1c5f6affa587d",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "RISCV/SFENCE.VMA.md",
-                "collapseAll": true,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": false
-              },
-              "icon": "links-coming-in",
-              "title": "SFENCE.VMA 的反向链接列表"
-            }
-          },
-          {
-            "id": "76a63c6c05bc0951",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "6S081/Lecture/Lec11：Thread switching (Robert).md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Lec11：Thread switching (Robert) 的出链列表"
-            }
-          },
-          {
-            "id": "6104ce1eb3174e18",
+            "id": "63a5591f6f2388b5",
             "type": "leaf",
             "state": {
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": false,
+                "useHierarchy": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -195,17 +140,7 @@
             }
           },
           {
-            "id": "4d860b861a5a1635",
-            "type": "leaf",
-            "state": {
-              "type": "planner-timeline",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Timeline"
-            }
-          },
-          {
-            "id": "08446f6bfce5b98f",
+            "id": "c568d97e46255a94",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -219,19 +154,42 @@
             }
           },
           {
-            "id": "b01e949d6fc89a49",
+            "id": "0ed204ef2c2cc2b3",
             "type": "leaf",
             "state": {
-              "type": "file-properties",
+              "type": "outline",
               "state": {
-                "file": "RISCV/SFENCE.VMA.md"
+                "file": "Linux/Linux6.6 总体调度.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
-              "icon": "lucide-info",
-              "title": "SFENCE.VMA的笔记属性"
+              "icon": "lucide-list",
+              "title": "大纲"
             }
           },
           {
-            "id": "a58b05247bbf6903",
+            "id": "dfcb24c3ad54e14c",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "aa3530683489584a",
+            "type": "leaf",
+            "state": {
+              "type": "planner-time-tracker",
+              "state": {},
+              "icon": "timer",
+              "title": "Time Tracker"
+            }
+          },
+          {
+            "id": "fc5d6e7b676c611c",
             "type": "leaf",
             "state": {
               "type": "planner-timeline",
@@ -241,27 +199,47 @@
             }
           },
           {
-            "id": "03d5037b706034c7",
+            "id": "6d1d0d30fe9b7cc9",
             "type": "leaf",
             "state": {
-              "type": "planner-timeline",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Timeline"
+              "type": "backlink",
+              "state": {
+                "file": "Linux/Linux6.6 总体调度.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
             }
           },
           {
-            "id": "af505c63083b42c1",
+            "id": "a1b4b5e035bb22da",
             "type": "leaf",
             "state": {
-              "type": "planner-timeline",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Timeline"
+              "type": "outgoing-link",
+              "state": {
+                "file": "Linux/Linux6.6 总体调度.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
             }
-          },
+          }
+        ],
+        "currentTab": 7
+      },
+      {
+        "id": "688cca1a97f220e7",
+        "type": "tabs",
+        "children": [
           {
-            "id": "7e746919357d0073",
+            "id": "42e2bd06130c017f",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -270,94 +248,50 @@
               "title": "Source Control"
             }
           }
-        ],
-        "currentTab": 11
-      },
-      {
-        "id": "29e9d161c85f19a4",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "0dbb7a320a458d55",
-            "type": "leaf",
-            "state": {
-              "type": "calendar",
-              "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
-            }
-          }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 435.5
+    "width": 443.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:创建新数据库": false,
+      "workspaces:管理工作区布局": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "workspaces:管理工作区布局": false,
+      "bases:新建数据库": false,
       "obsidian-day-planner:Open Timeline": false,
       "obsidian-day-planner:Open Multi-Day View": false,
       "templater-obsidian:Templater": false,
       "obsidian-tag-suggest:为当前文档推荐标签": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "file-tree-alternative:File Tree Alternative Plugin": false
     }
   },
-  "active": "a58b05247bbf6903",
+  "active": "42e2bd06130c017f",
   "lastOpenFiles": [
-    "RISCV/SFENCE.VMA和fence的区别.md",
-    "RISCV/SFENCE.VMA.md",
-    "RISCV/RISCV-Svvptc 扩展.md",
-    "().md",
-    "RISCV/RISC-V--Svadu-Svade.md",
-    "Tools/Astro配置与解析.md",
+    "Linux/Linux5.0 总体调度.md",
     "ICSAS/虚拟化/内存管理/内存虚拟化.md",
+    "未命名 7.base",
+    "未命名 6.base",
+    "未命名 5.base",
+    "未命名 4.base",
+    "未命名 3.base",
+    "未命名 2.base",
+    "未命名 1.base",
     "未命名.base",
-    "ICSAS/虚拟化/内存管理/DBM--arm64硬件脏页控制.md",
-    "ICSAS/虚拟化/内存管理/SFENCE.VMA.md",
-    "_模板/RISCV.md",
-    "_模板/常用命令.md",
-    "RISCV",
-    "ICSAS/虚拟化/kvm 如何捕获问题处理.md",
-    "ICSAS/虚拟化/中断处理的全流程及状态转换.md",
-    "ICSAS/虚拟化/虚拟化中断处理.md",
-    "ICSAS/虚拟化/影子页表.md",
-    "ICSAS/虚拟化/哪些异常应该由 Guest OS 自己处理，哪些异常必须由 Hypervisor（KVM）介入处理。.md",
-    "ICSAS/虚拟化/vm exit 与 特权级切换.md",
+    "Linux/Linux6.6 总体调度.md",
+    "RISCV/RISCV-Svvptc 扩展.md",
+    "RISCV/RISC-V--Svadu-Svade.md",
     "ICSAS/ITS 表保存/ITS 表保存到客户机内存的时机.md",
     "ICSAS/ITS 表保存/ITS表保存操作触发时机.md",
-    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/x86和arm64架构实现-逐渐以小块方式启用脏日志.md",
-    "ICSAS/虚拟化/内存管理",
-    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/kvm_set_memslot-虚拟机内存修改函数.md",
-    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志/从热迁移启动到位图内存分配的完整过程.md",
-    "ICSAS/RAM迁移/ram_load_precopy处理 RAM 数据接收的核心函数.md",
-    "ICSAS/预拷贝 + 停机拷贝.md",
-    "ICSAS/完整的热迁移调用通路到ITS保存.md",
-    "ICSAS/调用mark_page_dirty_in_slot的函数路径.md",
-    "ICSAS/RISC-V KVM热迁移优化 part3： 以小块逐步启用脏页日志",
-    "4",
-    "photo/【正点原子】I.MX6U网络环境TFTP&amp;amp;NFS搭建手册V1.1_page-0054.jpg",
-    "photo/【正点原子】I.MX6U嵌入式Linux驱动开发指南V1.81-164-169_page-0001.jpg",
-    "photo/8dbba1deb9194076df6c568273e1f35e.png",
-    " 4",
-    "/ 4",
-    "photo/318f6a93de2bbe1d815bea163d5e638f.jpeg",
-    "photo/202412230022851.png",
-    "photo/202412220059501.png",
-    "photo/20251001152115.png",
-    "photo/20250227102021.png",
-    "photo/20250218100125.png",
-    "photo/20250201154343.png",
-    "photo/MyImg",
-    "photo",
-    "新建文件夹",
-    "未命名.canvas"
+    "ICSAS/Guest OS 运行和迁移线程的关系.md",
+    "ICSAS/QEMU 的双重状态保存机制.md",
+    "ICSAS/QEMU 热迁移架构相关代码.md",
+    "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md"
   ]
 }

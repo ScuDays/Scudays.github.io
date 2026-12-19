@@ -13,8 +13,8 @@ var __commonJS = (cb, mod) => function __require() {
   return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
 };
 var __export = (target, all) => {
-  for (var name in all)
-    __defProp(target, name, { get: all[name], enumerable: true });
+  for (var name2 in all)
+    __defProp(target, name2, { get: all[name2], enumerable: true });
 };
 var __copyProps = (to, from, except, desc) => {
   if (from && typeof from === "object" || typeof from === "function") {
@@ -115,78 +115,9 @@ __export(main_exports, {
   default: () => TypingAsstPlugin
 });
 module.exports = __toCommonJS(main_exports);
-var import_obsidian7 = require("obsidian");
-
-// src/components/command-menu.ts
-var import_obsidian = require("obsidian");
+var import_obsidian8 = require("obsidian");
 
 // src/constants.ts
-var ICON_MAP = {
-  ["text"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"  ><path d="M484.053333 789.333333l-55.018666-159.573333H199.893333L144.448 789.333333H48.64L265.706667 188.074667h100.416L583.210667 789.333333h-99.178667z m-172.928-492.074666l-87.509333 254.165333h181.674667l-87.082667-254.165333h-7.082667z m466.922667 424.149333c67.498667 0 117.504-42.901333 117.504-99.157333v-37.909334l-110.848 7.082667c-62.506667 4.16-90.837333 25.408-90.837333 65.408 0 40.832 35.413333 64.576 84.181333 64.576z m-22.933333 75.434667c-87.488 0-151.253333-52.906667-151.253334-135.850667 0-81.664 60.842667-128.746667 168.746667-135.402667l122.944-7.082666v-39.168c0-47.914667-31.68-75.008-92.928-75.008-50.005333 0-84.586667 18.346667-94.592 50.410666h-86.656c9.173333-77.909333 82.496-127.914667 185.408-127.914666 113.749333 0 177.92 56.682667 177.92 152.512V789.333333h-86.250667v-63.744h-7.082666c-27.093333 45.418667-76.672 71.253333-136.256 71.253334z" fill="#14181F" ></path></svg>',
-  ["heading1"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M835.626667 349.397333A42.666667 42.666667 0 0 1 853.333333 384v426.666667a42.666667 42.666667 0 0 1-85.333333 0v-367.488l-71.850667 23.978666a42.666667 42.666667 0 0 1-26.965333-80.981333l128-42.666667a42.666667 42.666667 0 0 1 38.4 5.888zM128 170.666667a42.666667 42.666667 0 0 1 42.666667 42.666666v256h256V213.333333a42.666667 42.666667 0 1 1 85.333333 0v597.333334a42.666667 42.666667 0 1 1-85.333333 0v-256H170.666667v256a42.666667 42.666667 0 1 1-85.333334 0V213.333333a42.666667 42.666667 0 0 1 42.666667-42.666666z" fill="#14181F" ></path></svg>',
-  ["heading2"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M768 426.666667a85.333333 85.333333 0 0 0-85.333333 85.333333v21.333333a42.666667 42.666667 0 1 1-85.333334 0V512a170.666667 170.666667 0 0 1 170.666667-170.666667h7.338667a163.328 163.328 0 0 1 115.498666 278.869334L742.997333 768H896a42.666667 42.666667 0 1 1 0 85.333333h-256a42.666667 42.666667 0 0 1-30.165333-72.832l220.672-220.672A77.994667 77.994667 0 0 0 775.338667 426.666667H768zM128 170.666667a42.666667 42.666667 0 0 1 42.666667 42.666666v256h256V213.333333a42.666667 42.666667 0 1 1 85.333333 0v597.333334a42.666667 42.666667 0 1 1-85.333333 0v-256H170.666667v256a42.666667 42.666667 0 1 1-85.333334 0V213.333333a42.666667 42.666667 0 0 1 42.666667-42.666666z" fill="#14181F"></path></svg>',
-  ["heading3"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M597.333333 384a42.666667 42.666667 0 0 1 42.666667-42.666667h256a42.666667 42.666667 0 0 1 30.165333 72.832l-105.941333 105.984A170.752 170.752 0 0 1 768 853.333333a170.666667 170.666667 0 0 1-160.938667-113.877333 42.666667 42.666667 0 0 1 80.469334-28.373333A85.333333 85.333333 0 1 0 768 597.333333h-42.666667a42.666667 42.666667 0 0 1-30.165333-72.832L793.002667 426.666667H640a42.666667 42.666667 0 0 1-42.666667-42.666667zM128 170.666667a42.666667 42.666667 0 0 1 42.666667 42.666666v256h256V213.333333a42.666667 42.666667 0 1 1 85.333333 0v597.333334a42.666667 42.666667 0 1 1-85.333333 0v-256H170.666667v256a42.666667 42.666667 0 1 1-85.333334 0V213.333333a42.666667 42.666667 0 0 1 42.666667-42.666666z" fill="#14181F" ></path></svg>',
-  ["heading4"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M780.714667 343.296a42.666667 42.666667 0 0 1 28.032 53.418667L719.36 682.666667H896a42.666667 42.666667 0 1 1 0 85.333333h-234.666667a42.666667 42.666667 0 0 1-40.704-55.381333l106.666667-341.333334a42.666667 42.666667 0 0 1 53.418667-27.989333z" fill="#14181F" ></path><path d="M853.333333 554.666667a42.666667 42.666667 0 0 1 42.666667 42.666666v213.333334a42.666667 42.666667 0 1 1-85.333333 0v-213.333334a42.666667 42.666667 0 0 1 42.666666-42.666666zM128 170.666667a42.666667 42.666667 0 0 1 42.666667 42.666666v256h256V213.333333a42.666667 42.666667 0 1 1 85.333333 0v597.333334a42.666667 42.666667 0 1 1-85.333333 0v-256H170.666667v256a42.666667 42.666667 0 1 1-85.333334 0V213.333333a42.666667 42.666667 0 0 1 42.666667-42.666666z" fill="#14181F"></path></svg>',
-  ["heading5"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M683.946667 373.674667A42.666667 42.666667 0 0 1 725.333333 341.333333h170.666667a42.666667 42.666667 0 1 1 0 85.333334h-137.301333l-22.016 88.234666A170.666667 170.666667 0 1 1 640 795.562667a42.666667 42.666667 0 1 1 64-56.448 85.333333 85.333333 0 1 0 0-112.896 42.666667 42.666667 0 0 1-73.386667-38.528l53.333334-214.016zM128 170.666667a42.666667 42.666667 0 0 1 42.666667 42.666666v256h256V213.333333a42.666667 42.666667 0 1 1 85.333333 0v597.333334a42.666667 42.666667 0 1 1-85.333333 0v-256H170.666667v256a42.666667 42.666667 0 1 1-85.333334 0V213.333333a42.666667 42.666667 0 0 1 42.666667-42.666666z" fill="#14181F" ></path></svg>',
-  ["heading6"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M831.274667 303.957333a42.666667 42.666667 0 0 1 16.725333 57.984l-83.498667 151.466667a170.453333 170.453333 0 0 1 88.746667 22.741333 169.557333 169.557333 0 0 1 62.506667 232.277334 171.093333 171.093333 0 0 1-232.96 62.165333 169.557333 169.557333 0 0 1-62.805334-231.850667l153.301334-278.016a42.666667 42.666667 0 0 1 57.984-16.768z m-20.48 306.176a85.76 85.76 0 0 0-116.736 31.018667 84.224 84.224 0 0 0 31.189333 115.456 85.76 85.76 0 0 0 116.736-31.018667 84.224 84.224 0 0 0-31.232-115.456zM128 170.666667a42.666667 42.666667 0 0 1 42.666667 42.666666v256h256V213.333333a42.666667 42.666667 0 1 1 85.333333 0v597.333334a42.666667 42.666667 0 1 1-85.333333 0v-256H170.666667v256a42.666667 42.666667 0 1 1-85.333334 0V213.333333a42.666667 42.666667 0 0 1 42.666667-42.666666z" fill="#14181F" ></path></svg>',
-  ["todoList"]: '<svg  viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg"><path d="M977.2 782.8v-736H46.8v930.4h889.1v-76H122.8V122.8h778.4v660z" fill="#454545" p-id="1500"></path><path d="M274.8 459.8L227.2 519l244.2 196 385.1-373.3-52.9-54.6-336.9 326.7z" fill="#454545" p-id="1501"></path></svg>',
-  ["linkBookMark"]: '<svg  viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="meet"><path d="M26.2401 16.373L17.1001 7.23303C14.4388 4.57168 10.0653 4.6303 7.33158 7.36397C4.59791 10.0976 4.53929 14.4712 7.20064 17.1325L15.1359 25.0678" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M32.9027 23.0031L40.838 30.9384C43.4994 33.5998 43.4407 37.9733 40.7071 40.707C37.9734 43.4407 33.5999 43.4993 30.9385 40.8379L21.7985 31.6979" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M26.1093 26.1416C28.843 23.4079 28.9016 19.0344 26.2403 16.373" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21.7989 21.7984C19.0652 24.5321 19.0066 28.9056 21.6679 31.5669" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/></svg>',
-  ["bulletList"]: '<svg  viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="meet"><path d="M9 42C11.2091 42 13 40.2091 13 38C13 35.7909 11.2091 34 9 34C6.79086 34 5 35.7909 5 38C5 40.2091 6.79086 42 9 42Z" stroke="#333" stroke-width="4" stroke-linejoin="round"/><path d="M9 14C11.2091 14 13 12.2092 13 10C13 7.79086 11.2091 6 9 6C6.79086 6 5 7.79086 5 10C5 12.2092 6.79086 14 9 14Z" stroke="#333" stroke-width="4" stroke-linejoin="round"/><path d="M9 28C11.2091 28 13 26.2092 13 24C13 21.7908 11.2091 20 9 20C6.79086 20 5 21.7908 5 24C5 26.2092 6.79086 28 9 28Z" stroke="#333" stroke-width="4" stroke-linejoin="round"/><path d="M21 24H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21 38H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21 10H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/></svg>',
-  ["numberList"]: '<svg  viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="meet" ><path d="M9 4V13" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M12 13H6" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M12 27H6" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M6 19.9998C6 19.9998 9 16.9998 11 19.9998C13 22.9999 6 26.9998 6 26.9998" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M6.00016 34.5001C6.00016 34.5001 8.00016 31.5 11.0002 33.5C14.0002 35.5 11.0002 38 11.0002 38C11.0002 38 14.0002 40.5 11.0002 42.5C8.00015 44.5 6.00015 41.5 6.00015 41.5" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M11 38H9" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M9 4L6 6" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21 24H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21 38H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21 10H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/></svg>',
-  ["bold"]: '<svg t="1697275107362" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M128 128c0-35.4 28.6-64 64-64h384c141.4 0 256 114.6 256 256 0 62.6-22.6 120.2-60 164.6 74.2 44.8 124 126.2 124 219.4 0 141.4-114.6 256-256 256H192c-35.4 0-64-28.6-64-64s28.6-64 64-64h32V192H192C156.6 192 128 163.4 128 128z m448 320c70.6 0 128-57.4 128-128s-57.4-128-128-128H352v256h224z m-224 128v256h288c70.6 0 128-57.4 128-128s-57.4-128-128-128H352z" ></path></svg>',
-  ["strikethrough"]: '<svg  viewBox="0 0 1024 1024"  xmlns="http://www.w3.org/2000/svg" ><path d="M1005.714286 512q8 0 13.142857 5.142857t5.142857 13.142857v36.571429q0 8-5.142857 13.142857t-13.142857 5.142857H18.285714q-8 0-13.142857-5.142857t-5.142857-13.142857v-36.571429q0-8 5.142857-13.142857t13.142857-5.142857h987.428572zM276 475.428571q-16-20-29.142857-45.714285-27.428571-55.428571-27.428572-107.428572 0-103.428571 76.571429-176.571428 76-72.571429 224.571429-72.571429 28.571429 0 95.428571 10.857143 37.714286 6.857143 101.142857 27.428571 5.714286 21.714286 12 67.428572 8 70.285714 8 104.571428 0 10.285714-2.857143 25.714286l-6.857143 1.714286-48-3.428572-8-1.142857q-28.571429-85.142857-58.857142-117.142857-50.285714-52-120-52-65.142857 0-104 33.714286-38.285714 33.142857-38.285715 83.428571 0 41.714286 37.714286 80t159.428571 73.714286q39.428571 11.428571 98.857143 37.714286 33.142857 16 54.285715 29.714285H276z m289.714286 146.285715h234.857143q4 22.285714 4 52.571428 0 63.428571-23.428572 121.142857-13.142857 31.428571-40.571428 59.428572-21.142857 20-62.285715 46.285714-45.714286 27.428571-87.428571 37.714286-45.714286 12-116 12-65.142857 0-111.428572-13.142857l-80-22.857143q-32.571429-9.142857-41.142857-16-4.571429-4.571429-4.571428-12.571429v-7.428571q0-61.714286-1.142857-89.142857-0.571429-17.142857 0-38.857143l1.142857-21.142857v-25.142857l58.285714-1.142858q8.571429 19.428571 17.142857 40.571429t12.857143 32 7.142857 15.428571q20 32.571429 45.714286 53.714286 24.571429 20.571429 60 32.571429 33.714286 12.571429 75.428571 12.571428 36.571429 0 79.428572-15.428571 44-14.857143 69.714285-49.142857 26.857143-34.857143 26.857143-73.714286 0-48-46.285714-89.714286-19.428571-16.571429-78.285714-40.571428z" ></path></svg>',
-  ["italics"]: '<svg preserveAspectRatio="meet"  viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill="#14181F" d="M20 6H36" stroke="#14181F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 42H28" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 5.95215L19 41.9998" stroke="#333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-  ["underline"]: '<svg preserveAspectRatio="meet" viewBox="0 0 1024 1024"  xmlns="http://www.w3.org/2000/svg" ><path d="M934.4 978.432H89.6a46.08 46.08 0 0 1-46.912-46.976 46.08 46.08 0 0 1 46.912-46.912h844.8a46.08 46.08 0 0 1 46.912 46.912 46.08 46.08 0 0 1-46.912 46.976zM512 828.224a332.48 332.48 0 0 1-333.248-333.248V88.32a46.08 46.08 0 0 1 46.976-46.912 46.08 46.08 0 0 1 46.912 46.912v406.72A240.384 240.384 0 0 0 512 734.336a239.36 239.36 0 0 0 239.36-239.36V88.32a46.08 46.08 0 0 1 46.912-46.912 46.08 46.08 0 0 1 46.976 46.912v406.72A333.504 333.504 0 0 1 512 828.224z" fill="#14181F" ></path></svg>',
-  ["code"]: '<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" ><path d="M240.496 272c-13.504 0-25.664 5.632-34.384 14.608l-0.048-0.048L16.848 475.76A47.664 47.664 0 0 0 0 512c0 13.504 5.616 25.664 14.592 34.368l-0.032 0.064 192 192 0.048-0.064A47.68 47.68 0 0 0 240 752a48 48 0 0 0 48-48c0-12.992-5.216-24.752-13.616-33.392l0.048-0.048-158.304-158.32 157.808-157.808-0.048-0.048A47.808 47.808 0 0 0 288.496 320a48 48 0 0 0-48-48z m784 240c0-14.56-6.608-27.44-16.848-36.24L818.432 286.56l-0.032 0.048A47.872 47.872 0 0 0 784 272a48 48 0 0 0-48 48c0 13.504 5.632 25.664 14.608 34.384l-0.048 0.048 157.808 157.808-158.32 158.32 0.048 0.048A47.808 47.808 0 0 0 736.48 704a48 48 0 0 0 48 48c12.992 0 24.752-5.216 33.408-13.632l0.048 0.064 192-192-0.048-0.064A47.68 47.68 0 0 0 1024.496 512zM640 128c-20.8 0-38.496 13.232-45.168 31.712L339.2 830.784a48 48 0 0 0 89.968 33.504L684.8 193.216A48 48 0 0 0 640 128z" fill="#14181F" p-id="15138"></path></svg>',
-  ["divide"]: '<svg  viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="meet"><path d="M5 24H43" stroke="#14181F" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21 38H27" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M37 38H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M21 10H27" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M5 38H11" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M5 10H11" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/><path d="M37 10H43" stroke="#333" stroke-width="4" stroke-linecap="square" stroke-linejoin="round"/></svg>',
-  ["quote"]: '<svg  viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="meet"><path fill-rule="evenodd" clip-rule="evenodd" d="M18.8533 9.11587C11.3227 13.9521 7.13913 19.5811 6.30256 26.0028C5.00021 35.9999 13.9404 40.8932 18.4703 36.4966C23.0002 32.1 20.2848 26.5195 17.0047 24.9941C13.7246 23.4686 11.7187 23.9999 12.0686 21.9614C12.4185 19.923 17.0851 14.2712 21.1849 11.6391C21.4569 11.4078 21.5604 10.959 21.2985 10.6185C21.1262 10.3946 20.7883 9.95545 20.2848 9.30102C19.8445 8.72875 19.4227 8.75017 18.8533 9.11587Z" fill="#14181F"/><path fill-rule="evenodd" clip-rule="evenodd" d="M38.6789 9.11587C31.1484 13.9521 26.9648 19.5811 26.1282 26.0028C24.8259 35.9999 33.7661 40.8932 38.296 36.4966C42.8259 32.1 40.1105 26.5195 36.8304 24.9941C33.5503 23.4686 31.5443 23.9999 31.8943 21.9614C32.2442 19.923 36.9108 14.2712 41.0106 11.6391C41.2826 11.4078 41.3861 10.959 41.1241 10.6185C40.9519 10.3946 40.614 9.95545 40.1105 9.30102C39.6702 8.72875 39.2484 8.75017 38.6789 9.11587Z" fill="#14181F"/></svg>',
-  ["link"]: '<svg  viewBox="0 0 1024 1024"  xmlns="http://www.w3.org/2000/svg"><path d="M725.333333 42.666667q50.346667 0 97.152 18.986667t83.84 55.978667 56.021333 83.84 18.986667 97.152q0 50.005333-19.157333 97.152t-55.850667 83.84l-128 128q-3.669333 3.669333-11.008 10.325333-35.669333 31.658667-79.658667 48.170667t-90.325333 16.512q-58.325333 0-110.336-25.002667-38.997333-18.346667-70.656-50.005333t-50.005333-70.656q25.002667-25.002667 60.330667-25.002667 12.330667 0 25.002667 3.669333 21.674667 34.986667 56.661333 56.661333 41.002667 25.002667 89.002667 25.002667 33.322667 0 64.682667-12.672t56.021333-37.333333l128-128q24.661333-24.661333 37.333333-56.021333t12.672-64.682667-12.672-64.682667-37.333333-56.021333-56.021333-37.333333-64.682667-12.672-64.682667 12.672-56.021333 37.333333l-89.685333 89.685333q-42.666667-11.648-88.32-11.648-7.338667 0-20.650667 0.682667 6.656-7.338667 10.325333-11.008l128-128q36.650667-36.650667 83.84-55.850667t97.152-19.157333zM426.666667 341.333333q58.325333 0 110.336 25.002667 38.997333 18.346667 70.656 50.005333t50.005333 70.656q-25.002667 25.002667-60.330667 25.002667-12.330667 0-25.002667-3.669333-21.674667-34.986667-56.661333-56.661333-41.002667-25.002667-89.002667-25.002667-33.322667 0-64.682667 12.672t-56.021333 37.333333l-128 128q-24.661333 24.661333-37.333333 56.021333t-12.672 64.682667 12.672 64.682667 37.333333 56.021333 56.021333 37.333333 64.682667 12.672 64.682667-12.672 56.021333-37.333333l89.685333-89.685333q42.666667 11.648 88.32 11.648 7.338667 0 20.650667-0.682667-6.656 7.338667-10.325333 11.008l-128 128q-36.992 36.992-83.84 56.021333t-97.152 18.986667q-50.005333 0-97.152-19.157333t-83.84-55.850667q-36.992-36.992-56.021333-83.84t-18.986667-97.152 18.986667-97.152 56.021333-83.84l128-128q3.669333-3.669333 11.008-10.325333 35.669333-31.658667 79.658667-48.170667t90.325333-16.512z"  fill="#14181F"></path></svg>',
-  ["math"]: '<svg viewBox="0 0 1024 1024"  xmlns="http://www.w3.org/2000/svg"><path d="M358.4 298.666667a85.333333 85.333333 0 0 1 85.333333-85.333334h85.333334a42.666667 42.666667 0 0 0 42.666666-42.666666 42.666667 42.666667 0 0 0-42.666666-42.666667h-85.333334a170.666667 170.666667 0 0 0-170.666666 170.666667v597.333333a42.666667 42.666667 0 0 0 42.666666 42.666667 42.666667 42.666667 0 0 0 42.666667-42.666667z" fill="#14181F" p-id="13347"></path><path d="M145.066667 426.666667m42.666666 0l298.666667 0q42.666667 0 42.666667 42.666666l0 0q0 42.666667-42.666667 42.666667l-298.666667 0q-42.666667 0-42.666666-42.666667l0 0q0-42.666667 42.666666-42.666666Z" fill="#666666" p-id="13348"></path><path d="M865.706667 426.666667a42.666667 42.666667 0 0 0-37.12 21.333333l-85.333334 149.333333-85.333333-149.333333a42.666667 42.666667 0 0 0-37.12-21.333333 42.666667 42.666667 0 0 0-36.693333 64l110.933333 192-110.933333 192a42.666667 42.666667 0 0 0 36.693333 64 42.666667 42.666667 0 0 0 37.12-21.333334l85.333333-149.333333 85.333334 149.333333a42.666667 42.666667 0 0 0 37.12 21.333334 42.666667 42.666667 0 0 0 36.693333-64l-110.933333-192 110.933333-192a42.666667 42.666667 0 0 0-36.693333-64z" fill="#666666" p-id="13349"></path></svg>',
-  ["highlight"]: '<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" ><path d="M576 182.656l-128 32V341.333333h128V182.656zM661.333333 341.333333V155.306667a64 64 0 0 0-79.530666-62.08l-170.666667 42.666666A64 64 0 0 0 362.666667 197.973333V341.333333h-42.666667a64 64 0 0 0-64 64v128h-42.666667a64 64 0 0 0-64 64v320h85.333334V618.666667h106.666666v-192h341.333334v192h106.666666v298.666666h85.333334V597.333333a64 64 0 0 0-64-64h-42.666667v-128a64 64 0 0 0-64-64h-42.666667z" fill="#14181F" p-id="8832"></path></svg>',
-  ["note-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000""><path d="M4.333 16.048L16.57 3.81a2.56 2.56 0 0 1 3.62 3.619L7.951 19.667a2 2 0 0 1-1.022.547L3 21l.786-3.93a2 2 0 0 1 .547-1.022z"/><path d="M14.5 6.5l3 3"/></svg>',
-  ["abstract-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M4 4v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.342a2 2 0 0 0-.602-1.43l-4.44-4.342A2 2 0 0 0 13.56 2H6a2 2 0 0 0-2 2z"/><path d="M9 13h6"/><path d="M9 17h3"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>',
-  ["info-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><circle cx="12" cy="12" r="10"/><path d="M12 7h.01"/><path d="M10 11h2v5"/><path d="M10 16h4"/></svg>',
-  ["todo-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M8 12.5l3 3 5-6"/><circle cx="12" cy="12" r="10"/></svg>',
-  ["tip-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M12 22c-4.97 0-9-2.582-9-7v-.088C3 12.794 4.338 11.1 6.375 10c1.949-1.052 3.101-2.99 2.813-5l-.563-3 2.086.795c3.757 1.43 6.886 3.912 8.914 7.066A8.495 8.495 0 0 1 21 14.464V15c0 1.562-.504 2.895-1.375 3.965"/><path d="M12 22c-1.657 0-3-1.433-3-3.2 0-1.4 1.016-2.521 1.91-3.548L12 14l1.09 1.252C13.984 16.28 15 17.4 15 18.8c0 1.767-1.343 3.2-3 3.2z"/></svg>',
-  ["success-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M4 12l6 6L20 6"/></svg>',
-  ["question-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><circle cx="12" cy="12" r="10"/><path d="M10 8.484C10.5 7.494 11 7 12 7c1.246 0 2 .989 2 1.978s-.5 1.483-2 2.473V13m0 3.5v.5"/></svg>',
-  ["warning-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M12 9v5"/><path d="M12 17.5v.5"/><path d="M2.232 19.016L10.35 3.052c.713-1.403 2.59-1.403 3.302 0l8.117 15.964C22.45 20.36 21.544 22 20.116 22H3.883c-1.427 0-2.334-1.64-1.65-2.984z"/></svg>',
-  ["failure-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M20 20L4 4m16 0L4 20"/></svg>',
-  ["danger-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M17.684 3.603c.521-.659.03-1.603-.836-1.603h-6.716c-.375 0-.722.192-.909.502l-5.082 8.456c-.401.666.103 1.497.908 1.497h3.429l-3.23 8.065c-.467 1.02.795 1.953 1.643 1.215L20 9.331h-6.849l4.533-5.728z"/></svg>',
-  ["bug-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M5 9a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v5a7 7 0 0 1-7 7v0a7 7 0 0 1-7-7V9z"/><path d="M8 6v-.425c0-.981.384-1.96 1.326-2.238 1.525-.45 3.823-.45 5.348 0C15.616 3.615 16 4.594 16 5.575V6"/><path d="M18.5 7.5L22 4"/><path d="M5.5 7.5L2 4"/><path d="M6 18l-4 3"/><path d="M5 12H1.5"/><path d="M22.5 12H19"/><path d="M18 18l4 3"/><path d="M12 13v8"/></svg>',
-  ["example-call-out"]: '<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 24 24" fill="none" stroke="#000000"><path d="M5 6h14M5 12h14M5 18h14"/></svg>',
-  ["tag"]: '<svg  viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg"><path d="M525.249536 102.7072c9.216 0 18.0736 3.584 24.576 9.9328l461.568 450.4576c9.5744 11.264 13.9776 25.1904 12.288 39.68-1.3824 11.9808-6.3488 22.9888-16.4864 34.4576l-278.6304 268.0832a57.4976 57.4976 0 0 1-40.0384 16.2816c-14.1312 0-25.9584-5.0176-40.6528-16.2816l-8.704-6.912 48.1792-48.2304 227.1744-218.368c8.6016-9.9328 12.8512-21.8112 12.8512-35.6864a42.7008 42.7008 0 0 0-14.08-33.3824l-420.352-408.3712c-20.2752-18.944-41.216-32.3072-62.7712-40.0896-28.5184-10.24-51.5584-11.4176-43.4176-11.52h138.496zM349.070336 102.4c9.216 0 18.0736 3.584 24.576 9.9328l461.568 450.4576c9.5232 11.264 13.9776 25.1392 12.288 39.6288-1.3824 11.9808-6.3488 23.04-16.4864 34.4576l-278.6816 268.0832a57.4976 57.4976 0 0 1-40.0384 16.3328c-14.08 0-27.2384-5.0176-41.8816-16.2816L10.535936 469.2992A33.1776 33.1776 0 0 1 0.039936 445.2352V171.9296c-0.512-17.1008 3.8912-32.7168 13.824-45.568C25.639936 111.2064 43.457536 103.6288 66.548736 102.4h282.5216zM229.927936 237.9776c-45.056 0-81.5616 35.6352-81.5616 79.616 0 43.9296 36.5056 79.5648 81.5616 79.5648s81.5616-35.6352 81.5616-79.5648c0-43.9808-36.5056-79.616-81.5616-79.616z" fill="#14181F" p-id="25734"></path></svg>',
-  ["embed"]: '<svg  viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" ><path d="M122.368 165.888h778.24c-9.216 0-16.384-7.168-16.384-16.384v713.728c0-9.216 7.168-16.384 16.384-16.384h-778.24c9.216 0 16.384 7.168 16.384 16.384V150.016c0 8.192-6.656 15.872-16.384 15.872z m-32.768 684.544c0 26.112 20.992 47.104 47.104 47.104h750.08c26.112 0 47.104-20.992 47.104-47.104V162.304c0-26.112-20.992-47.104-47.104-47.104H136.704c-26.112 0-47.104 20.992-47.104 47.104v688.128z" p-id="27999" fill="#14181F"></path><path d="M597.504 300.544h230.912v49.152h-230.912zM596.992 437.76h230.912v49.152h-230.912zM210.432 574.976h617.984v49.152H210.432zM210.432 712.192h617.984v49.152H210.432zM246.784 296.448h88.064V501.76h-29.184v29.184h117.248V501.76h-29.696V296.448H481.28v29.184h29.184V238.08H217.6v87.552h29.184z" p-id="28000" fill="#14181F"></path></svg>',
-  ["table"]: '<svg  viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" ><path d="M141.074286 906.496h741.851428c89.581714 0 134.582857-44.562286 134.582857-132.845714V250.331429c0-88.283429-45.001143-132.845714-134.582857-132.845715H141.074286C51.931429 117.504 6.491429 161.645714 6.491429 250.331429V773.668571c0 88.704 45.44 132.845714 134.582857 132.845715zM75.501714 253.805714c0-44.580571 23.990857-67.291429 66.852572-67.291428h339.437714v176.566857H75.483429z m466.706286 109.275429V186.514286h339.437714c42.422857 0 66.852571 22.710857 66.852572 67.291428v109.275429z m0 237.44v-177.005714h406.290286v177.005714z m-60.416-177.005714v177.005714H75.483429v-177.005714zM881.645714 837.485714H542.208v-176.548571h406.290286v109.275428c0 44.580571-24.429714 67.291429-66.852572 67.291429z m-739.291428 0c-42.861714 0-66.852571-22.692571-66.852572-67.273143v-109.293714h406.290286v176.585143z" p-id="4271"></path></svg>'
-};
-var TEXT_MAP = {
-  ["text"]: "Text",
-  ["heading1"]: "Heading1",
-  ["heading2"]: "Heading2",
-  ["heading3"]: "Heading3",
-  ["heading4"]: "Heading4",
-  ["heading5"]: "Heading5",
-  ["heading6"]: "Heading6",
-  ["todoList"]: "To-do List",
-  ["bulletList"]: "Bulleted List",
-  ["numberList"]: "Numbered List",
-  ["code"]: "Code",
-  ["quote"]: "Quote",
-  ["linkBookMark"]: "Link Bookmark",
-  ["divide"]: "Divide",
-  ["noteCallout"]: "Note Callout",
-  ["abstractCallout"]: "Abstract Callout",
-  ["infoCallout"]: "Info Callout",
-  ["todoCallout"]: "Todo Callout",
-  ["tipCallout"]: "Tip Callout",
-  ["successCallout"]: "Success Callout",
-  ["questionCallout"]: "Question Callout",
-  ["warningCallout"]: "Warning Callout",
-  ["failureCallout"]: "Failure Callout",
-  ["dangerCallout"]: "Danger Callout",
-  ["bugCallout"]: "Bug Callout",
-  ["exampleCallout"]: "example Callout"
-};
 var CONTENT_MAP = {
   embed: "![[]]",
   noteCallout: "> [!NOTE]\n> ",
@@ -201,6 +132,7 @@ var CONTENT_MAP = {
   dangerCallout: "> [!danger]\n> ",
   bugCallout: "> [!bug]\n> ",
   exampleCallout: "> [!example]\n> ",
+  quoteCallout: "> [!quote]\n> ",
   quote: "> ",
   linkBookMark: "bookmark",
   math: "$$\n\n$$",
@@ -216,7 +148,8 @@ var CONTENT_MAP = {
   numberList: "1. ",
   divide: "***\n",
   code: "```\n\n```",
-  bookmark: "bookmark"
+  bookmark: "bookmark",
+  table: "table"
 };
 var HEADING_MENU = [
   "insert-text",
@@ -232,6 +165,7 @@ var HEADING_MENU = [
   "insert-danger-callout",
   "insert-bug-callout",
   "insert-example-callout",
+  "insert-quote-callout",
   "insert-heading1",
   "insert-heading2",
   "insert-heading3",
@@ -249,29 +183,6 @@ var HEADING_MENU = [
   "insert-code",
   "insert-divide",
   "insert-table"
-];
-var HEADING_CMDS = [
-  "set-text",
-  "set-heading1",
-  "set-heading2",
-  "set-heading3",
-  "set-heading4",
-  "set-heading5",
-  "set-heading6",
-  "set-todo",
-  "set-bulletList",
-  "set-numberList"
-];
-var SELECTION_CMDS = [
-  "heading",
-  "set-link",
-  "toggle-bold",
-  "toggle-strikethrough",
-  "toggle-italics",
-  "toggle-underline",
-  "toggle-code",
-  "toggle-math",
-  "toggle-highlight"
 ];
 var CMD_CONFIG = {
   ["insert-note-callout"]: {
@@ -333,6 +244,11 @@ var CMD_CONFIG = {
     title: "Example Callout",
     icon: "example-call-out",
     cmd: "typing-assistant:insert-example-callout"
+  },
+  ["insert-quote-callout"]: {
+    title: "Quote Callout",
+    icon: "quote-call-out",
+    cmd: "typing-assistant:insert-quote-callout"
   },
   "insert-tag": {
     title: "Tag",
@@ -517,3001 +433,7951 @@ var CMD_CONFIG = {
   "insert-table": {
     title: "Table",
     icon: "table",
-    cmd: "editor:insert-table"
+    cmd: "typing-assistant:insert-table"
   }
 };
-var config2Arr = (conf) => {
-  const arr = [];
-  for (const key in conf) {
-    arr.push({ cmd: key, title: conf[key].title });
-  }
-  return arr;
-};
-var CMD_CONFIG_ARR = config2Arr(CMD_CONFIG);
 var CODE_LAN = "link-bookmark";
-var MENU_WIDTH = 300;
-var MAX_MENU_HEIGHT = 400;
-var COMMAD_ITEM_EIGHT = 46;
-var MENU_MARGIN = 6;
-var VALID_URL_REG = /^(http|https):\/\/[a-z0-9]+([\-\.]{1}[a-z0-9]+)*\.[a-z]{2,5}(:[0-9]{1,5})?(\/.*)?$/;
 
-// src/components/command-menu.ts
-var import_fuzzy = __toESM(require_fuzzy());
-var CommandMenu = class {
-  constructor(props) {
-    this.display = function() {
-      var _a, _b;
-      const range = (_a = window == null ? void 0 : window.getSelection()) == null ? void 0 : _a.getRangeAt(0);
-      const rect = range == null ? void 0 : range.getBoundingClientRect();
-      const scroll = this.scrollArea.getBoundingClientRect();
-      if (!rect)
-        return;
-      let { height, top, left } = rect;
-      top += height + this.scrollArea.scrollTop;
-      top -= scroll.top;
-      left -= scroll.left;
-      const rightDis = left + MENU_WIDTH - scroll.width;
-      if (rightDis > 0) {
-        left -= rightDis;
-      }
-      const upDis = top + this.menuHieght + MENU_MARGIN - this.scrollArea.scrollTop - this.scrollArea.clientHeight;
-      if (upDis > 0) {
-        this.scrollArea.scrollTo(0, this.scrollArea.scrollTop + upDis);
-      }
-      this.menu.style = `top:${top}px;left:${left}px`;
-      if (!this.isVisible()) {
-        this.menu.removeClass("display-none");
-      }
-      (_b = this.scrollArea) == null ? void 0 : _b.addClass("scroll-disable");
-      this.search("");
-    };
-    this.search = function(str) {
-      let _cmds = [];
-      if (!str) {
-        _cmds = this.defaultCmds;
-      } else {
-        _cmds = import_fuzzy.default.filter(str || "", CMD_CONFIG_ARR, { extract: (e) => e.title }).map((e) => e.original.cmd).filter((e) => HEADING_MENU.includes(e));
-      }
-      this.generateMenu(_cmds);
-    };
-    this.generateMenu = function(_cmds) {
-      if (_cmds.length === 0) {
-        this.hide();
-      }
-      while (this.menu.firstChild) {
-        this.menu.firstChild.remove();
-      }
-      const _this = this;
-      _cmds.forEach((item, idx) => {
-        const btn = createDiv({
-          parent: this.menu,
-          cls: "command-option",
-          attr: { tabindex: -1, commandType: item }
-        });
-        const IconDiv = createDiv({ parent: btn });
-        (0, import_obsidian.setIcon)(IconDiv, CMD_CONFIG[item].icon);
-        btn.createSpan({ text: CMD_CONFIG[item].title });
-        btn.onclick = function() {
-          _this.callback(item);
-        };
-        btn.onmouseenter = function() {
-          if (_this.mouseMoved) {
-            btn.focus();
-          }
-          _this.mouseMoved = false;
-        };
-      });
-      setTimeout(() => {
-        var _a, _b, _c;
-        (_c = (_b = (_a = this.menu.children) == null ? void 0 : _a[0]) == null ? void 0 : _b.focus) == null ? void 0 : _c.call(_b);
-      });
-      this.menu.onmousemove = function() {
-        _this.mouseMoved = true;
-      };
-      this.menu.onkeydown = function(e) {
-        const { key } = e;
-        if (key === "ArrowUp" || key === "ArrowDown" || key === "ArrowLeft" || key === "ArrowRight" || key === "Enter") {
-          const focusEle = document.activeElement;
-          const cmd = focusEle == null ? void 0 : focusEle.getAttribute("commandType");
-          if (!cmd)
-            return;
-          e == null ? void 0 : e.preventDefault();
-          e == null ? void 0 : e.stopPropagation();
-          if (key === "Enter") {
-            _this.callback(cmd);
-            _this.hide();
-          }
-          let nextFocusEle = focusEle;
-          if (key === "ArrowUp" || key === "ArrowLeft") {
-            nextFocusEle = focusEle == null ? void 0 : focusEle.previousElementSibling;
-            if (!nextFocusEle) {
-              nextFocusEle = this == null ? void 0 : this.lastElementChild;
-            }
-          } else if (key === "ArrowDown" || key === "ArrowRight") {
-            nextFocusEle = focusEle == null ? void 0 : focusEle.nextElementSibling;
-            if (!nextFocusEle) {
-              nextFocusEle = this == null ? void 0 : this.firstElementChild;
-            }
-          }
-          nextFocusEle == null ? void 0 : nextFocusEle.focus();
-        }
-      };
-    };
-    this.hide = function() {
-      var _a;
-      this.menu.addClass("display-none");
-      (_a = this.scrollArea) == null ? void 0 : _a.removeClass("scroll-disable");
-    };
-    this.isVisible = function() {
-      return !this.menu.hasClass("display-none");
-    };
-    this.remove = function() {
-      this.scrollArea.removeChild(this.menu);
-    };
-    this.menu = createDiv({ cls: "command", attr: { id: "command-menu" } });
-    this.mouseMoved = false;
-    this.defaultCmds = props.defaultCmds;
-    this.scrollArea = props.scrollArea;
-    this.menuHieght = Math.min(COMMAD_ITEM_EIGHT * props.defaultCmds.length, MAX_MENU_HEIGHT);
-    this.callback = props.onMenu;
-    this.scrollArea.appendChild(this.menu);
-    this.hide();
-  }
-};
+// src/command-order.ts
+var MIN_VISIBLE_COMMANDS = 5;
+function normalizeCommandOrder(settings, custom = []) {
+  var _a2;
+  const initialMenu = HEADING_MENU.filter((cmd) => cmd === "insert-note-callout" || !cmd.includes("callout"));
+  const allCommands = [...HEADING_MENU, ...custom.map((command) => command.id)];
+  const known = new Set(allCommands);
+  const validCommands = (value) => Array.isArray(value) ? value.filter((cmd) => known.has(cmd)) : [];
+  const enabled = validCommands((_a2 = settings.cmdsSorting) != null ? _a2 : initialMenu);
+  const hidden = validCommands(settings.disabledCmdsSorting);
+  const commandOrder = [.../* @__PURE__ */ new Set([
+    ...validCommands(settings.commandOrder),
+    ...enabled,
+    ...hidden,
+    ...allCommands
+  ])];
+  const enabledSet = new Set(enabled);
+  return {
+    commandOrder,
+    // Retain the old fields as ordered projections for existing installations.
+    cmdsSorting: commandOrder.filter((cmd) => enabledSet.has(cmd)),
+    disabledCmdsSorting: commandOrder.filter((cmd) => !enabledSet.has(cmd))
+  };
+}
 
-// src/components/link-input-modal.ts
-var import_obsidian2 = require("obsidian");
-var InsertLinkModal = class extends import_obsidian2.Modal {
-  constructor(app, onSubmit) {
-    super(app);
-    this.checkUrl = (0, import_obsidian2.debounce)((url) => {
-      if (VALID_URL_REG.test(url)) {
-        this.close();
-        this.onSubmit(url);
-      } else {
-        new import_obsidian2.Notice("Please input a valid url");
-      }
-    }, 10);
-    this.onSubmit = onSubmit;
-    this.isOpen = false;
-  }
-  onOpen() {
-    this.isOpen = true;
-    const { contentEl } = this;
-    this.linkUrl = "";
-    contentEl.createEl("h1", { text: "Insert a link bookmark" });
-    new import_obsidian2.Setting(contentEl).setName("Link URL").addText(
-      (text) => text.setValue(this.linkUrl).onChange((value) => {
-        this.linkUrl = value;
-      })
-    ).setClass("link-input");
-    new import_obsidian2.Setting(contentEl).addButton(
-      (btn) => btn.setButtonText("Insert").setCta().onClick(() => {
-        this.checkUrl(this.linkUrl);
-      })
-    );
-    this.containerEl.addEventListener("keydown", (evt) => {
-      if (evt.key === "Enter") {
-        this.checkUrl(this.linkUrl);
-      }
-    });
-  }
-  onClose() {
-    const { contentEl } = this;
-    contentEl.empty();
-    this.isOpen = false;
-  }
-};
+// src/selection-order.ts
+var TOOLBAR_COLUMNS = 4;
+var DEFAULT_TOOLBAR_ORDER = [
+  "highlight",
+  "bold",
+  "italic",
+  "underline",
+  "link",
+  "strike",
+  "code",
+  "math"
+];
+function normalizeToolbarOrder(value) {
+  const known = Array.isArray(value) ? value.filter((id) => DEFAULT_TOOLBAR_ORDER.includes(id)) : [];
+  return [.../* @__PURE__ */ new Set([...known, ...DEFAULT_TOOLBAR_ORDER])];
+}
 
-// src/components/selection-menu.ts
-var import_obsidian3 = require("obsidian");
-var SelectionBtns = class {
-  constructor(props) {
-    this.display = function(lineStyleText) {
-      var _a;
-      const range = (_a = window == null ? void 0 : window.getSelection()) == null ? void 0 : _a.getRangeAt(0);
-      const rect = range == null ? void 0 : range.getBoundingClientRect();
-      const scroll = this.scrollArea.getBoundingClientRect();
-      if (!rect)
-        return;
-      let { height, top, left } = rect;
-      top += MENU_MARGIN + height + this.scrollArea.scrollTop - scroll.top;
-      left -= scroll.left;
-      const upDis = top + 56 - this.scrollArea.scrollTop - this.scrollArea.clientHeight;
-      if (upDis > 0) {
-        this.scrollArea.scrollTo(0, this.scrollArea.scrollTop + upDis);
-      }
-      const rightDis = left + MENU_WIDTH - this.scrollArea.clientWidth;
-      if (rightDis > 0) {
-        left -= rightDis;
-      }
-      this.menu.firstElementChild.firstElementChild.textContent = lineStyleText;
-      if (top < this.headerHeight + 16) {
-        top = -999;
-      }
-      this.menu.style = `top:${top}px;left:${left}px`;
-      this.menu.removeClass("display-none");
-      this.menu.children[0].focus();
-    };
-    this.hide = function() {
-      this.menu.addClass("display-none");
-      this.hideHeading();
-    };
-    this.showHeading = function() {
-      var _a;
-      const rect = (_a = this.menu) == null ? void 0 : _a.getBoundingClientRect();
-      const contentRect = this.scrollArea.getBoundingClientRect();
-      const topOffset = rect.top + rect.height + 430 - this.scrollArea.clientHeight - contentRect.top + MENU_MARGIN;
-      const containerTopBorder = topOffset <= 0 ? 36 : 36 - topOffset;
-      this.lineMenu.style = `top:${containerTopBorder}px`;
-    };
-    this.hideHeading = function() {
-      this.lineMenu.style = "display:none";
-    };
-    this.isVisible = function() {
-      return !!document.querySelector(".selection");
-    };
-    this.remove = function() {
-      this.scrollArea.removeChild(this.menu);
-    };
-    this.menu = createDiv({
-      cls: "selection",
-      attr: { id: "selection-menu" }
-    });
-    this.scrollArea = props.scrollArea;
-    this.headerHeight = props.headerHeight;
-    const _this = this;
-    const menu_content = createDiv({ cls: "selection-content" });
-    SELECTION_CMDS.forEach((item, idx) => {
-      const btn = createDiv({
-        cls: "selection-btn",
-        attr: { commandType: idx }
-      });
-      if (idx === 0) {
-        btn.createSpan(TEXT_MAP["text"]);
-      } else {
-        (0, import_obsidian3.setIcon)(btn, CMD_CONFIG[item].icon);
-      }
-      btn.onclick = function(e) {
-        if (idx === 0) {
-          e.preventDefault();
-          e.stopPropagation();
-          _this.showHeading();
-        } else {
-          props.onAction(item, false);
-        }
-      };
-      menu_content.appendChild(btn);
-    });
-    this.menu.appendChild(menu_content);
-    this.lineMenu = createDiv({ cls: "linemenu" });
-    this.hideHeading();
-    HEADING_CMDS.forEach((item, idx) => {
-      const btn = createDiv({
-        cls: "linemenu-option",
-        attr: { commandType: idx }
-      });
-      const IconDiv = createDiv({
-        parent: btn,
-        cls: "linemenu-option-svg"
-      });
-      (0, import_obsidian3.setIcon)(IconDiv, CMD_CONFIG[item].icon);
-      btn.createSpan({ text: CMD_CONFIG[item].title });
-      btn.onclick = function() {
-        props.onAction(item, true);
-      };
-      this.lineMenu.appendChild(btn);
-    });
-    this.menu.appendChild(this.lineMenu);
-    this.scrollArea.appendChild(this.menu);
-    this.hide();
+// src/custom-command.ts
+function isCustomCommandId(id) {
+  return /^custom:[a-z0-9-]+$/i.test(id);
+}
+function newCustomCommandId(ownerWindow) {
+  var _a2, _b, _c;
+  return `custom:${(_c = (_b = (_a2 = ownerWindow == null ? void 0 : ownerWindow.crypto) == null ? void 0 : _a2.randomUUID) == null ? void 0 : _b.call(_a2)) != null ? _c : Date.now().toString(36) + "-" + Math.random().toString(36).slice(2)}`;
+}
+function normalizeCustomCommands(value) {
+  if (!Array.isArray(value))
+    return [];
+  const commands = /* @__PURE__ */ new Map();
+  for (const entry of value) {
+    if (typeof (entry == null ? void 0 : entry.id) !== "string" || !isCustomCommandId(entry.id) || commands.has(entry.id) || typeof entry.name !== "string" || !entry.name.trim() || typeof entry.text !== "string" || !entry.text.length)
+      continue;
+    commands.set(entry.id, { id: entry.id, name: entry.name.trim(), text: entry.text });
   }
-};
+  return [...commands.values()];
+}
 
 // src/components/plugin-setting.ts
 var import_obsidian4 = require("obsidian");
 
-// node_modules/sortablejs/modular/sortable.esm.js
-function ownKeys(object, enumerableOnly) {
-  var keys = Object.keys(object);
-  if (Object.getOwnPropertySymbols) {
-    var symbols = Object.getOwnPropertySymbols(object);
-    if (enumerableOnly) {
-      symbols = symbols.filter(function(sym) {
-        return Object.getOwnPropertyDescriptor(object, sym).enumerable;
-      });
-    }
-    keys.push.apply(keys, symbols);
-  }
-  return keys;
-}
-function _objectSpread2(target) {
-  for (var i = 1; i < arguments.length; i++) {
-    var source = arguments[i] != null ? arguments[i] : {};
-    if (i % 2) {
-      ownKeys(Object(source), true).forEach(function(key) {
-        _defineProperty(target, key, source[key]);
-      });
-    } else if (Object.getOwnPropertyDescriptors) {
-      Object.defineProperties(target, Object.getOwnPropertyDescriptors(source));
-    } else {
-      ownKeys(Object(source)).forEach(function(key) {
-        Object.defineProperty(target, key, Object.getOwnPropertyDescriptor(source, key));
-      });
-    }
-  }
-  return target;
-}
-function _typeof(obj) {
-  "@babel/helpers - typeof";
-  if (typeof Symbol === "function" && typeof Symbol.iterator === "symbol") {
-    _typeof = function(obj2) {
-      return typeof obj2;
-    };
-  } else {
-    _typeof = function(obj2) {
-      return obj2 && typeof Symbol === "function" && obj2.constructor === Symbol && obj2 !== Symbol.prototype ? "symbol" : typeof obj2;
-    };
-  }
-  return _typeof(obj);
-}
-function _defineProperty(obj, key, value) {
-  if (key in obj) {
-    Object.defineProperty(obj, key, {
-      value,
-      enumerable: true,
-      configurable: true,
-      writable: true
-    });
-  } else {
-    obj[key] = value;
-  }
-  return obj;
-}
-function _extends() {
-  _extends = Object.assign || function(target) {
-    for (var i = 1; i < arguments.length; i++) {
-      var source = arguments[i];
-      for (var key in source) {
-        if (Object.prototype.hasOwnProperty.call(source, key)) {
-          target[key] = source[key];
-        }
-      }
-    }
-    return target;
-  };
-  return _extends.apply(this, arguments);
-}
-function _objectWithoutPropertiesLoose(source, excluded) {
-  if (source == null)
-    return {};
-  var target = {};
-  var sourceKeys = Object.keys(source);
-  var key, i;
-  for (i = 0; i < sourceKeys.length; i++) {
-    key = sourceKeys[i];
-    if (excluded.indexOf(key) >= 0)
-      continue;
-    target[key] = source[key];
-  }
-  return target;
-}
-function _objectWithoutProperties(source, excluded) {
-  if (source == null)
-    return {};
-  var target = _objectWithoutPropertiesLoose(source, excluded);
-  var key, i;
-  if (Object.getOwnPropertySymbols) {
-    var sourceSymbolKeys = Object.getOwnPropertySymbols(source);
-    for (i = 0; i < sourceSymbolKeys.length; i++) {
-      key = sourceSymbolKeys[i];
-      if (excluded.indexOf(key) >= 0)
-        continue;
-      if (!Object.prototype.propertyIsEnumerable.call(source, key))
-        continue;
-      target[key] = source[key];
-    }
-  }
-  return target;
-}
-var version = "1.15.2";
-function userAgent(pattern) {
-  if (typeof window !== "undefined" && window.navigator) {
-    return !!/* @__PURE__ */ navigator.userAgent.match(pattern);
-  }
-}
-var IE11OrLess = userAgent(/(?:Trident.*rv[ :]?11\.|msie|iemobile|Windows Phone)/i);
-var Edge = userAgent(/Edge/i);
-var FireFox = userAgent(/firefox/i);
-var Safari = userAgent(/safari/i) && !userAgent(/chrome/i) && !userAgent(/android/i);
-var IOS = userAgent(/iP(ad|od|hone)/i);
-var ChromeForAndroid = userAgent(/chrome/i) && userAgent(/android/i);
-var captureMode = {
-  capture: false,
-  passive: false
+// src/editor/icons.ts
+var import_obsidian = require("obsidian");
+var icons = {
+  text: "type",
+  todo: "list-checks",
+  todoList: "list-checks",
+  bulletList: "list",
+  numberList: "list-ordered",
+  linkBookMark: "bookmark",
+  highlight: "highlighter",
+  strike: "strikethrough",
+  italic: "italic",
+  italics: "italic",
+  underline: "underline",
+  math: "sigma",
+  divide: "minus",
+  code: "code",
+  table: "table",
+  embed: "file-input",
+  tag: "tag",
+  quote: "quote"
 };
-function on(el, event, fn) {
-  el.addEventListener(event, fn, !IE11OrLess && captureMode);
+function icon(el, name2, label = "\u2022") {
+  var _a2;
+  const id = (_a2 = icons[name2]) != null ? _a2 : (/-call-out$/.test(name2) ? "message-square" : name2).replace(/^heading(\d)$/, "heading-$1");
+  (0, import_obsidian.setIcon)(el, `lucide-${id}`);
+  if (!el.querySelector("svg"))
+    (0, import_obsidian.setIcon)(el, id);
+  if (!el.querySelector("svg"))
+    el.textContent = label;
+  el.setAttribute("aria-hidden", "true");
 }
-function off(el, event, fn) {
-  el.removeEventListener(event, fn, !IE11OrLess && captureMode);
-}
-function matches(el, selector) {
-  if (!selector)
-    return;
-  selector[0] === ">" && (selector = selector.substring(1));
-  if (el) {
-    try {
-      if (el.matches) {
-        return el.matches(selector);
-      } else if (el.msMatchesSelector) {
-        return el.msMatchesSelector(selector);
-      } else if (el.webkitMatchesSelector) {
-        return el.webkitMatchesSelector(selector);
-      }
-    } catch (_) {
-      return false;
-    }
+
+// src/i18n.ts
+var import_obsidian2 = require("obsidian");
+
+// src/i18n/catalog.ts
+var sharedCommandMessages = {
+  "insert-text": "plainText",
+  "insert-todo": "toDoList",
+  "insert-bulletList": "bulletedList",
+  "insert-numberList": "numberedList"
+};
+
+// src/i18n/en.ts
+var en = {
+  paragraphIndentName: "Paragraph indent",
+  insertSpecialCharacters: "Insert special characters",
+  indentCharacters: "Indent characters (two spaces wide)",
+  fullWidthSpace: "Full-width space",
+  tabCharacter: "Tab character",
+  nonBreakingSpace: "Non-breaking space",
+  customCommandCharactersPresent: "Special characters in text: {characters}",
+  customCommandIntro: "Enter a name and the text you want to reuse, then save. In a note, type / and search for the name to insert the text at the cursor with its spaces and line breaks.",
+  insertAtCursor: "Insert {command} at cursor",
+  insertAtCursorAction: "Insert at cursor",
+  addCustomCommand: "Add custom command",
+  editCustomCommandTitle: "Edit custom command",
+  editCustomCommand: "Edit {command}",
+  customCommandName: "Name",
+  customCommandText: "Text to insert",
+  deleteCustomCommand: "Delete",
+  deleteNamedCustomCommand: "Delete {command}",
+  confirmCustomCommandDelete: "Delete the custom command \u201C{command}\u201D?",
+  cancel: "Cancel",
+  customCommandNameRequired: "Enter a command name.",
+  customCommandTextRequired: "Enter the text to insert.",
+  customCommandDuplicate: "A custom command already has this name.",
+  customCommandDeleteBlocked: "Show another command first to keep at least five visible.",
+  customCommandSaveFailed: "Saving failed. Try again.",
+  insert: "Insert {command}",
+  insertBelow: "Insert {command} below",
+  convertTo: "Convert to {command}",
+  insertBelowAction: "Insert below",
+  convertBlockAction: "Convert current block",
+  slashMenu: "Insert or convert",
+  noMatches: "No matches. Keep typing or press Backspace to try again.",
+  unsupportedConversion: "This block cannot be converted.",
+  multilineBlock: "Cannot convert multiline paragraphs or list items.",
+  listWithContinuation: "Cannot convert list items with multiple paragraphs.",
+  listWithChildren: "Cannot convert list items that contain child blocks.",
+  thematicBreak: "Cannot convert horizontal rules.",
+  insertUnsupported: "Cannot insert in this block.",
+  actionUnsupported: "This action is unavailable here.",
+  crossBlock: "Select text within one block to convert it.",
+  selectionUnsupported: "This action is unavailable for the current selection.",
+  linkTargetChanged: "The note or selection changed. Select the text again to add a link.",
+  bookmarkTargetChanged: "The note or cursor moved. Insert the bookmark again.",
+  selectionToolbar: "Selection formatting",
+  convertBlockType: "Convert block type",
+  unsupportedBlockType: "Unsupported block type",
+  nestedListConversion: "Nested list items can only be converted to other list types.",
+  plainText: "Plain text",
+  heading: "Heading {level}",
+  toDoList: "To-do List",
+  bulletedList: "Bulleted List",
+  numberedList: "Numbered List",
+  highlight: "Highlight",
+  bold: "Bold",
+  italic: "Italic",
+  underline: "Underline",
+  link: "Link",
+  strike: "Strikethrough",
+  code: "Inline code",
+  math: "Inline math",
+  mixedFormat: "{format} (mixed formatting; click to apply to all)",
+  disabledFormat: "{format} (unavailable for this selection)",
+  addBookmark: "Insert web bookmark",
+  editLink: "Edit link",
+  addLink: "Add link",
+  invalidUrl: "Enter a valid link address.",
+  linkUrl: "Link address",
+  save: "Save",
+  tableColumn: "Column {number}",
+  projectCommunity: "Get involved",
+  shareFeedback: "Share feedback",
+  starOnGitHub: "Star on GitHub",
+  blankLineOnly: "Non-empty Line Disabled",
+  blankLineOnlyDescription: "Open the slash menu only when you type / at the start of a blank line.",
+  typingPlaceholder: "Typing Placeholder",
+  typingPlaceholderDescription: "Show a hint on blank lines to type / for more commands.",
+  emptyLineHint: "\u{1F4A1} Type / for more commands\u2026",
+  selectionOptions: "Selection Options",
+  selectionOptionsDescription: "Show the formatting toolbar when you select text.",
+  selectionToolbarOrder: "Selection toolbar order",
+  resetToolbarOrder: "Reset order",
+  commandsMenu: "Commands Menu",
+  editorPreferences: "Editor preferences",
+  visibleCommands: "{visible} of {total} shown in the / menu",
+  backToSettings: "Back to settings",
+  findCommand: "Find a command",
+  clearToReorder: "You can change visibility here. Keep at least five commands visible. Clear the search to reorder.",
+  moveUp: "Move {command} up",
+  moveDown: "Move {command} down",
+  noCommandMatches: "No matching commands.",
+  commandsMenuDescription: "Drag or use the arrows to reorder the menu and search results. Keep at least five commands visible in the / menu. Hidden commands are still searchable.",
+  showInInitialMenu: "Show in the initial / menu",
+  toggleUnderline: "Underline / Cancel underline"
+};
+
+// src/i18n/de.ts
+var de = {
+  messages: {
+    paragraphIndentName: "Absatzeinzug",
+    insertSpecialCharacters: "Sonderzeichen einf\xFCgen",
+    indentCharacters: "Einr\xFCckungszeichen (zwei Zeichen breit)",
+    fullWidthSpace: "Leerzeichen in voller Breite",
+    tabCharacter: "Tabulatorzeichen",
+    nonBreakingSpace: "Gesch\xFCtztes Leerzeichen",
+    customCommandCharactersPresent: "Sonderzeichen im Text: {characters}",
+    customCommandIntro: "Gib einen Namen und den Text ein, den du wiederverwenden m\xF6chtest, und speichere den Befehl. Tippe in einer Notiz / und suche nach dem Namen, um den Text mit allen Leerzeichen und Zeilenumbr\xFCchen an der Cursorposition einzuf\xFCgen.",
+    insertAtCursor: "{command} an der Cursorposition einf\xFCgen",
+    insertAtCursorAction: "An der Cursorposition einf\xFCgen",
+    addCustomCommand: "Benutzerdefinierten Befehl hinzuf\xFCgen",
+    editCustomCommandTitle: "Benutzerdefinierten Befehl bearbeiten",
+    editCustomCommand: "{command} bearbeiten",
+    customCommandName: "Name",
+    customCommandText: "Einzuf\xFCgender Text",
+    deleteCustomCommand: "L\xF6schen",
+    deleteNamedCustomCommand: "{command} l\xF6schen",
+    confirmCustomCommandDelete: "Den benutzerdefinierten Befehl \u201E{command}\u201C l\xF6schen?",
+    cancel: "Abbrechen",
+    customCommandNameRequired: "Gib einen Befehlsnamen ein.",
+    customCommandTextRequired: "Gib den einzuf\xFCgenden Text ein.",
+    customCommandDuplicate: "Ein benutzerdefinierter Befehl hat bereits diesen Namen.",
+    customCommandDeleteBlocked: "Blende erst einen anderen Befehl ein, damit mindestens f\xFCnf sichtbar bleiben.",
+    customCommandSaveFailed: "Speichern fehlgeschlagen. Versuche es erneut.",
+    insert: "{command} einf\xFCgen",
+    insertBelow: "{command} darunter einf\xFCgen",
+    convertTo: "In {command} umwandeln",
+    insertBelowAction: "Darunter einf\xFCgen",
+    convertBlockAction: "Aktuellen Block umwandeln",
+    slashMenu: "Einf\xFCgen oder umwandeln",
+    noMatches: "Keine Treffer. Weiter tippen oder mit der R\xFCcktaste korrigieren.",
+    unsupportedConversion: "Dieser Block kann nicht umgewandelt werden.",
+    multilineBlock: "Mehrzeilige Abs\xE4tze oder Listeneintr\xE4ge k\xF6nnen nicht umgewandelt werden.",
+    listWithContinuation: "Listeneintr\xE4ge mit mehreren Abs\xE4tzen k\xF6nnen nicht umgewandelt werden.",
+    listWithChildren: "Listeneintr\xE4ge mit untergeordneten Bl\xF6cken k\xF6nnen nicht umgewandelt werden.",
+    thematicBreak: "Horizontale Trennlinien k\xF6nnen nicht umgewandelt werden.",
+    insertUnsupported: "In diesem Block ist Einf\xFCgen nicht m\xF6glich.",
+    actionUnsupported: "Diese Aktion ist hier nicht verf\xFCgbar.",
+    crossBlock: "W\xE4hle Text innerhalb eines Blocks aus, um ihn umzuwandeln.",
+    selectionUnsupported: "Diese Aktion ist f\xFCr die aktuelle Auswahl nicht verf\xFCgbar.",
+    linkTargetChanged: "Die Notiz oder Auswahl hat sich ge\xE4ndert. W\xE4hle den Text erneut aus, um einen Link hinzuzuf\xFCgen.",
+    bookmarkTargetChanged: "Die Notiz oder die Cursorposition hat sich ge\xE4ndert. F\xFCge das Lesezeichen erneut ein.",
+    selectionToolbar: "Ausgew\xE4hlten Text formatieren",
+    convertBlockType: "Blocktyp \xE4ndern",
+    unsupportedBlockType: "Nicht unterst\xFCtzter Blocktyp",
+    nestedListConversion: "Verschachtelte Listeneintr\xE4ge k\xF6nnen nur in andere Listentypen umgewandelt werden.",
+    plainText: "Normaler Text",
+    heading: "\xDCberschrift {level}",
+    toDoList: "Aufgabenliste",
+    bulletedList: "Aufz\xE4hlung",
+    numberedList: "Nummerierte Liste",
+    highlight: "Hervorheben",
+    bold: "Fett",
+    italic: "Kursiv",
+    underline: "Unterstreichen",
+    link: "Link",
+    strike: "Durchstreichen",
+    code: "Inline-Code",
+    math: "Inline-Formel",
+    mixedFormat: "{format} (gemischte Formatierung, auf die ganze Auswahl anwenden)",
+    disabledFormat: "{format} (f\xFCr diese Auswahl nicht verf\xFCgbar)",
+    addBookmark: "Web-Lesezeichen einf\xFCgen",
+    editLink: "Link bearbeiten",
+    addLink: "Link hinzuf\xFCgen",
+    invalidUrl: "Gib eine g\xFCltige Linkadresse ein.",
+    linkUrl: "Linkadresse",
+    save: "Speichern",
+    tableColumn: "Spalte {number}",
+    projectCommunity: "Mitmachen",
+    shareFeedback: "Feedback geben",
+    starOnGitHub: "Auf GitHub einen Stern geben",
+    blankLineOnly: "Nur in leeren Zeilen \xF6ffnen",
+    blankLineOnlyDescription: "\xD6ffnet das Men\xFC nur, wenn du / am Anfang einer leeren Zeile eingibst.",
+    typingPlaceholder: "Eingabehinweis",
+    typingPlaceholderDescription: "Zeigt in leeren Zeilen einen Hinweis auf das Men\xFC mit / an.",
+    emptyLineHint: "\u{1F4A1} Tippe / f\xFCr weitere Befehle \u2026",
+    selectionOptions: "Formatierungsleiste",
+    selectionOptionsDescription: "Zeigt die Formatierungsleiste an, wenn du Text ausw\xE4hlst.",
+    selectionToolbarOrder: "Reihenfolge in der Formatierungsleiste",
+    resetToolbarOrder: "Reihenfolge zur\xFCcksetzen",
+    commandsMenu: "Befehlsmen\xFC",
+    editorPreferences: "Editoreinstellungen",
+    visibleCommands: "Im /-Men\xFC sichtbar: {visible} von {total}",
+    backToSettings: "Zur\xFCck zu den Einstellungen",
+    findCommand: "Befehl suchen",
+    clearToReorder: "Du kannst die Sichtbarkeit \xE4ndern. Mindestens f\xFCnf Befehle m\xFCssen sichtbar bleiben. Leere das Suchfeld zum Sortieren.",
+    moveUp: "{command} nach oben verschieben",
+    moveDown: "{command} nach unten verschieben",
+    noCommandMatches: "Keine passenden Befehle.",
+    commandsMenuDescription: "\xC4ndere die Reihenfolge im Men\xFC und in den Suchergebnissen durch Ziehen oder mit den Pfeilen. Mindestens f\xFCnf Befehle bleiben im /-Men\xFC sichtbar. Ausgeblendete Befehle sind \xFCber die Suche erreichbar.",
+    showInInitialMenu: "Im anf\xE4nglichen /-Men\xFC anzeigen",
+    toggleUnderline: "Unterstreichung ein- oder ausschalten"
+  },
+  commands: {
+    "insert-note-callout": "Hinweis-Callout",
+    "insert-abstract-callout": "Zusammenfassungs-Callout",
+    "insert-info-callout": "Info-Callout",
+    "insert-todo-callout": "Aufgaben-Callout",
+    "insert-tip-callout": "Tipp-Callout",
+    "insert-success-callout": "Erfolgs-Callout",
+    "insert-question-callout": "Frage-Callout",
+    "insert-warning-callout": "Warnungs-Callout",
+    "insert-failure-callout": "Fehler-Callout",
+    "insert-danger-callout": "Gefahren-Callout",
+    "insert-bug-callout": "Bug-Callout",
+    "insert-example-callout": "Beispiel-Callout",
+    "insert-quote-callout": "Zitat-Callout",
+    "insert-tag": "Schlagwort",
+    "insert-math": "Formelblock",
+    "insert-quote": "Zitat",
+    "insert-embed": "Einbettung",
+    "bookmark": "Web-Lesezeichen",
+    "insert-code": "Codeblock",
+    "insert-divide": "Horizontale Trennlinie",
+    "insert-table": "Tabelle"
+  },
+  searchAliases: {
+    "insert-todo": ["Kontrollk\xE4stchen", "Checkliste"],
+    "insert-tag": ["Tag"]
   }
-  return false;
-}
-function getParentOrHost(el) {
-  return el.host && el !== document && el.host.nodeType ? el.host : el.parentNode;
-}
-function closest(el, selector, ctx, includeCTX) {
-  if (el) {
-    ctx = ctx || document;
-    do {
-      if (selector != null && (selector[0] === ">" ? el.parentNode === ctx && matches(el, selector) : matches(el, selector)) || includeCTX && el === ctx) {
-        return el;
-      }
-      if (el === ctx)
-        break;
-    } while (el = getParentOrHost(el));
+};
+
+// src/i18n/es.ts
+var es = {
+  messages: {
+    paragraphIndentName: "Sangr\xEDa de p\xE1rrafo",
+    insertSpecialCharacters: "Insertar caracteres especiales",
+    indentCharacters: "Caracteres de sangr\xEDa (dos espacios de ancho)",
+    fullWidthSpace: "Espacio de ancho completo",
+    tabCharacter: "Car\xE1cter de tabulaci\xF3n",
+    nonBreakingSpace: "Espacio de no separaci\xF3n",
+    customCommandCharactersPresent: "Caracteres especiales en el texto: {characters}",
+    customCommandIntro: "Escribe un nombre y el texto que quieras reutilizar y guarda el comando. En una nota, escribe / y busca el nombre para insertar el texto en el cursor, con sus espacios y saltos de l\xEDnea.",
+    insertAtCursor: "Insertar {command} en el cursor",
+    insertAtCursorAction: "Insertar en el cursor",
+    addCustomCommand: "A\xF1adir comando personalizado",
+    editCustomCommandTitle: "Editar comando personalizado",
+    editCustomCommand: "Editar {command}",
+    customCommandName: "Nombre",
+    customCommandText: "Texto que se insertar\xE1",
+    deleteCustomCommand: "Eliminar",
+    deleteNamedCustomCommand: "Eliminar {command}",
+    confirmCustomCommandDelete: "\xBFEliminar el comando personalizado \xAB{command}\xBB?",
+    cancel: "Cancelar",
+    customCommandNameRequired: "Introduce un nombre para el comando.",
+    customCommandTextRequired: "Introduce el texto que se insertar\xE1.",
+    customCommandDuplicate: "Ya existe un comando personalizado con ese nombre.",
+    customCommandDeleteBlocked: "Muestra primero otro comando para mantener al menos cinco visibles.",
+    customCommandSaveFailed: "No se pudo guardar. Vuelve a intentarlo.",
+    insert: "Insertar {command}",
+    insertBelow: "Insertar {command} debajo",
+    convertTo: "Convertir a {command}",
+    insertBelowAction: "Insertar debajo",
+    convertBlockAction: "Convertir bloque actual",
+    slashMenu: "Insertar o convertir",
+    noMatches: "No hay resultados. Sigue escribiendo o pulsa Retroceso para volver a intentarlo.",
+    unsupportedConversion: "Este bloque no se puede convertir.",
+    multilineBlock: "No se pueden convertir p\xE1rrafos ni elementos de lista de varias l\xEDneas.",
+    listWithContinuation: "No se pueden convertir elementos de lista con varios p\xE1rrafos.",
+    listWithChildren: "No se pueden convertir elementos de lista que contienen bloques secundarios.",
+    thematicBreak: "No se pueden convertir las l\xEDneas divisorias.",
+    insertUnsupported: "No se puede insertar en este bloque.",
+    actionUnsupported: "Esta acci\xF3n no est\xE1 disponible aqu\xED.",
+    crossBlock: "Selecciona texto dentro de un solo bloque para convertirlo.",
+    selectionUnsupported: "Esta acci\xF3n no est\xE1 disponible para la selecci\xF3n actual.",
+    linkTargetChanged: "La nota o la selecci\xF3n ha cambiado. Selecciona el texto de nuevo para a\xF1adir un enlace.",
+    bookmarkTargetChanged: "La nota o el cursor ha cambiado. Vuelve a insertar el marcador.",
+    selectionToolbar: "Formato del texto seleccionado",
+    convertBlockType: "Cambiar el tipo de bloque",
+    unsupportedBlockType: "Tipo de bloque no compatible",
+    nestedListConversion: "Los elementos de lista anidados solo se pueden convertir a otros tipos de lista.",
+    plainText: "Texto normal",
+    heading: "Encabezado {level}",
+    toDoList: "Lista de tareas",
+    bulletedList: "Lista con vi\xF1etas",
+    numberedList: "Lista numerada",
+    highlight: "Resaltado",
+    bold: "Negrita",
+    italic: "Cursiva",
+    underline: "Subrayado",
+    link: "Enlace",
+    strike: "Tachado",
+    code: "C\xF3digo en l\xEDnea",
+    math: "F\xF3rmula en l\xEDnea",
+    mixedFormat: "{format} (formato mixto, haz clic para aplicarlo a toda la selecci\xF3n)",
+    disabledFormat: "{format} (no disponible para esta selecci\xF3n)",
+    addBookmark: "Insertar marcador web",
+    editLink: "Editar enlace",
+    addLink: "A\xF1adir enlace",
+    invalidUrl: "Introduce una direcci\xF3n de enlace v\xE1lida.",
+    linkUrl: "Direcci\xF3n del enlace",
+    save: "Guardar",
+    tableColumn: "Columna {number}",
+    projectCommunity: "Participa",
+    shareFeedback: "Comparte tus comentarios",
+    starOnGitHub: "Dar una estrella en GitHub",
+    blankLineOnly: "Solo en l\xEDneas vac\xEDas",
+    blankLineOnlyDescription: "Abre el men\xFA solo al escribir / al principio de una l\xEDnea vac\xEDa.",
+    typingPlaceholder: "Sugerencia de escritura",
+    typingPlaceholderDescription: "Muestra en las l\xEDneas vac\xEDas una sugerencia para abrir el men\xFA con /.",
+    emptyLineHint: "\u{1F4A1} Escribe / para ver m\xE1s comandos\u2026",
+    selectionOptions: "Barra de formato",
+    selectionOptionsDescription: "Muestra la barra de formato al seleccionar texto.",
+    selectionToolbarOrder: "Orden de la barra de formato",
+    resetToolbarOrder: "Restablecer el orden",
+    commandsMenu: "Men\xFA de comandos",
+    editorPreferences: "Preferencias del editor",
+    visibleCommands: "Visibles en el men\xFA /: {visible} de {total}",
+    backToSettings: "Volver a los ajustes",
+    findCommand: "Buscar un comando",
+    clearToReorder: "Puedes cambiar la visibilidad. Mant\xE9n al menos cinco comandos visibles. Borra la b\xFAsqueda para reordenar.",
+    moveUp: "Subir {command}",
+    moveDown: "Bajar {command}",
+    noCommandMatches: "No hay comandos que coincidan.",
+    commandsMenuDescription: "Arrastra los comandos o usa las flechas para ordenar el men\xFA y los resultados de b\xFAsqueda. Mant\xE9n al menos cinco comandos visibles en el men\xFA /. Los comandos ocultos siguen disponibles en la b\xFAsqueda.",
+    showInInitialMenu: "Mostrar en el men\xFA inicial de /",
+    toggleUnderline: "Activar o quitar el subrayado"
+  },
+  commands: {
+    "insert-note-callout": "Recuadro de nota",
+    "insert-abstract-callout": "Recuadro de resumen",
+    "insert-info-callout": "Recuadro informativo",
+    "insert-todo-callout": "Recuadro de tareas",
+    "insert-tip-callout": "Recuadro de consejo",
+    "insert-success-callout": "Recuadro de \xE9xito",
+    "insert-question-callout": "Recuadro de pregunta",
+    "insert-warning-callout": "Recuadro de advertencia",
+    "insert-failure-callout": "Recuadro de fallo",
+    "insert-danger-callout": "Recuadro de peligro",
+    "insert-bug-callout": "Recuadro de error",
+    "insert-example-callout": "Recuadro de ejemplo",
+    "insert-quote-callout": "Recuadro de cita",
+    "insert-tag": "Etiqueta",
+    "insert-math": "Bloque de f\xF3rmula",
+    "insert-quote": "Cita",
+    "insert-embed": "Contenido incrustado",
+    "bookmark": "Marcador web",
+    "insert-code": "Bloque de c\xF3digo",
+    "insert-divide": "L\xEDnea divisoria",
+    "insert-table": "Tabla"
+  },
+  searchAliases: {
+    "insert-todo": ["Casilla de verificaci\xF3n", "Pendientes"]
   }
-  return null;
+};
+
+// src/i18n/fr.ts
+var fr = {
+  messages: {
+    paragraphIndentName: "Retrait de paragraphe",
+    insertSpecialCharacters: "Ins\xE9rer des caract\xE8res sp\xE9ciaux",
+    indentCharacters: "Caract\xE8res de retrait (deux espaces de large)",
+    fullWidthSpace: "Espace pleine chasse",
+    tabCharacter: "Caract\xE8re de tabulation",
+    nonBreakingSpace: "Espace ins\xE9cable",
+    customCommandCharactersPresent: "Caract\xE8res sp\xE9ciaux dans le texte\xA0: {characters}",
+    customCommandIntro: "Saisissez un nom et le texte que vous souhaitez r\xE9utiliser, puis enregistrez. Dans une note, tapez / et recherchez ce nom pour ins\xE9rer le texte au curseur, avec ses espaces et ses sauts de ligne.",
+    insertAtCursor: "Ins\xE9rer {command} au curseur",
+    insertAtCursorAction: "Ins\xE9rer au curseur",
+    addCustomCommand: "Ajouter une commande personnalis\xE9e",
+    editCustomCommandTitle: "Modifier la commande personnalis\xE9e",
+    editCustomCommand: "Modifier {command}",
+    customCommandName: "Nom",
+    customCommandText: "Texte \xE0 ins\xE9rer",
+    deleteCustomCommand: "Supprimer",
+    deleteNamedCustomCommand: "Supprimer {command}",
+    confirmCustomCommandDelete: "Supprimer la commande personnalis\xE9e \xAB {command} \xBB ?",
+    cancel: "Annuler",
+    customCommandNameRequired: "Saisissez un nom pour la commande.",
+    customCommandTextRequired: "Saisissez le texte \xE0 ins\xE9rer.",
+    customCommandDuplicate: "Une commande personnalis\xE9e porte d\xE9j\xE0 ce nom.",
+    customCommandDeleteBlocked: "Affichez d\u2019abord une autre commande pour en garder au moins cinq visibles.",
+    customCommandSaveFailed: "\xC9chec de l\u2019enregistrement. R\xE9essayez.",
+    insert: "Ins\xE9rer {command}",
+    insertBelow: "Ins\xE9rer {command} en dessous",
+    convertTo: "Convertir en {command}",
+    insertBelowAction: "Ins\xE9rer en dessous",
+    convertBlockAction: "Convertir le bloc actuel",
+    slashMenu: "Ins\xE9rer ou convertir",
+    noMatches: "Aucun r\xE9sultat. Continuez \xE0 saisir du texte ou appuyez sur Retour arri\xE8re pour r\xE9essayer.",
+    unsupportedConversion: "Ce bloc ne peut pas \xEAtre converti.",
+    multilineBlock: "Les paragraphes et \xE9l\xE9ments de liste sur plusieurs lignes ne peuvent pas \xEAtre convertis.",
+    listWithContinuation: "Les \xE9l\xE9ments de liste comportant plusieurs paragraphes ne peuvent pas \xEAtre convertis.",
+    listWithChildren: "Les \xE9l\xE9ments de liste contenant des blocs enfants ne peuvent pas \xEAtre convertis.",
+    thematicBreak: "Les s\xE9parateurs horizontaux ne peuvent pas \xEAtre convertis.",
+    insertUnsupported: "Impossible d\u2019ins\xE9rer dans ce bloc.",
+    actionUnsupported: "Cette action est indisponible ici.",
+    crossBlock: "S\xE9lectionnez du texte dans un seul bloc pour le convertir.",
+    selectionUnsupported: "Cette action est indisponible pour la s\xE9lection actuelle.",
+    linkTargetChanged: "La note ou la s\xE9lection a chang\xE9. S\xE9lectionnez de nouveau le texte pour ajouter un lien.",
+    bookmarkTargetChanged: "La note ou le curseur a chang\xE9. Ins\xE9rez de nouveau le signet.",
+    selectionToolbar: "Mise en forme de la s\xE9lection",
+    convertBlockType: "Changer le type de bloc",
+    unsupportedBlockType: "Type de bloc non pris en charge",
+    nestedListConversion: "Les \xE9l\xE9ments de liste imbriqu\xE9s peuvent seulement \xEAtre convertis en d\u2019autres types de listes.",
+    plainText: "Texte brut",
+    heading: "Titre {level}",
+    toDoList: "Liste de t\xE2ches",
+    bulletedList: "Liste \xE0 puces",
+    numberedList: "Liste num\xE9rot\xE9e",
+    highlight: "Surlignage",
+    bold: "Gras",
+    italic: "Italique",
+    underline: "Soulignement",
+    link: "Lien",
+    strike: "Barr\xE9",
+    code: "Code en ligne",
+    math: "Formule en ligne",
+    mixedFormat: "{format} (mise en forme mixte, cliquez pour l\u2019appliquer \xE0 toute la s\xE9lection)",
+    disabledFormat: "{format} (indisponible pour cette s\xE9lection)",
+    addBookmark: "Ins\xE9rer un signet web",
+    editLink: "Modifier le lien",
+    addLink: "Ajouter un lien",
+    invalidUrl: "Saisissez une adresse de lien valide.",
+    linkUrl: "Adresse du lien",
+    save: "Enregistrer",
+    tableColumn: "Colonne {number}",
+    projectCommunity: "Participer",
+    shareFeedback: "Partager un retour",
+    starOnGitHub: "Donner une \xE9toile sur GitHub",
+    blankLineOnly: "Uniquement sur une ligne vide",
+    blankLineOnlyDescription: "Ouvre le menu uniquement quand vous saisissez / au d\xE9but d\u2019une ligne vide.",
+    typingPlaceholder: "Indication de saisie",
+    typingPlaceholderDescription: "Affiche sur les lignes vides une indication pour ouvrir le menu avec /.",
+    emptyLineHint: "\u{1F4A1} Saisissez / pour afficher plus de commandes\u2026",
+    selectionOptions: "Barre de mise en forme",
+    selectionOptionsDescription: "Affiche la barre de mise en forme lorsque vous s\xE9lectionnez du texte.",
+    selectionToolbarOrder: "Ordre des boutons de la barre de mise en forme",
+    resetToolbarOrder: "R\xE9tablir l\u2019ordre par d\xE9faut",
+    commandsMenu: "Menu des commandes",
+    editorPreferences: "Pr\xE9f\xE9rences de l\u2019\xE9diteur",
+    visibleCommands: "Commandes visibles dans le menu / : {visible} sur {total}",
+    backToSettings: "Revenir aux r\xE9glages",
+    findCommand: "Rechercher une commande",
+    clearToReorder: "Vous pouvez modifier la visibilit\xE9. Gardez au moins cinq commandes visibles. Effacez la recherche pour les r\xE9organiser.",
+    moveUp: "D\xE9placer {command} vers le haut",
+    moveDown: "D\xE9placer {command} vers le bas",
+    noCommandMatches: "Aucune commande correspondante.",
+    commandsMenuDescription: "Faites glisser les commandes ou utilisez les fl\xE8ches pour r\xE9organiser le menu et les r\xE9sultats de recherche. Gardez au moins cinq commandes visibles dans le menu /. Les commandes masqu\xE9es restent accessibles par la recherche.",
+    showInInitialMenu: "Afficher dans le menu initial de /",
+    toggleUnderline: "Activer ou d\xE9sactiver le soulignement"
+  },
+  commands: {
+    "insert-note-callout": "Encadr\xE9 de note",
+    "insert-abstract-callout": "Encadr\xE9 de r\xE9sum\xE9",
+    "insert-info-callout": "Encadr\xE9 d\u2019information",
+    "insert-todo-callout": "Encadr\xE9 de t\xE2ches",
+    "insert-tip-callout": "Encadr\xE9 d\u2019astuce",
+    "insert-success-callout": "Encadr\xE9 de r\xE9ussite",
+    "insert-question-callout": "Encadr\xE9 de question",
+    "insert-warning-callout": "Encadr\xE9 d\u2019avertissement",
+    "insert-failure-callout": "Encadr\xE9 d\u2019\xE9chec",
+    "insert-danger-callout": "Encadr\xE9 de danger",
+    "insert-bug-callout": "Encadr\xE9 de bogue",
+    "insert-example-callout": "Encadr\xE9 d\u2019exemple",
+    "insert-quote-callout": "Encadr\xE9 de citation",
+    "insert-tag": "\xC9tiquette",
+    "insert-math": "Bloc de formule",
+    "insert-quote": "Citation",
+    "insert-embed": "Contenu int\xE9gr\xE9",
+    "bookmark": "Signet web",
+    "insert-code": "Bloc de code",
+    "insert-divide": "S\xE9parateur horizontal",
+    "insert-table": "Tableau"
+  },
+  searchAliases: {
+    "insert-todo": ["Case \xE0 cocher", "\xC0 faire"]
+  }
+};
+
+// src/i18n/it.ts
+var it = {
+  messages: {
+    paragraphIndentName: "Rientro di paragrafo",
+    insertSpecialCharacters: "Inserisci caratteri speciali",
+    indentCharacters: "Caratteri di rientro (due spazi di larghezza)",
+    fullWidthSpace: "Spazio a larghezza intera",
+    tabCharacter: "Carattere di tabulazione",
+    nonBreakingSpace: "Spazio unificatore",
+    customCommandCharactersPresent: "Caratteri speciali nel testo: {characters}",
+    customCommandIntro: "Inserisci un nome e il testo da riutilizzare, poi salva. In una nota, digita / e cerca il nome per inserire il testo al cursore, conservando spazi e interruzioni di riga.",
+    insertAtCursor: "Inserisci {command} al cursore",
+    insertAtCursorAction: "Inserisci al cursore",
+    addCustomCommand: "Aggiungi comando personalizzato",
+    editCustomCommandTitle: "Modifica comando personalizzato",
+    editCustomCommand: "Modifica {command}",
+    customCommandName: "Nome",
+    customCommandText: "Testo da inserire",
+    deleteCustomCommand: "Elimina",
+    deleteNamedCustomCommand: "Elimina {command}",
+    confirmCustomCommandDelete: "Eliminare il comando personalizzato \xAB{command}\xBB?",
+    cancel: "Annulla",
+    customCommandNameRequired: "Inserisci un nome per il comando.",
+    customCommandTextRequired: "Inserisci il testo da aggiungere.",
+    customCommandDuplicate: "Esiste gi\xE0 un comando personalizzato con questo nome.",
+    customCommandDeleteBlocked: "Mostra prima un altro comando per mantenerne almeno cinque visibili.",
+    customCommandSaveFailed: "Salvataggio non riuscito. Riprova.",
+    insert: "Inserisci {command}",
+    insertBelow: "Inserisci {command} sotto",
+    convertTo: "Converti in {command}",
+    insertBelowAction: "Inserisci sotto",
+    convertBlockAction: "Converti blocco corrente",
+    slashMenu: "Inserisci o converti",
+    noMatches: "Nessun risultato. Continua a digitare o premi Backspace per riprovare.",
+    unsupportedConversion: "Impossibile convertire questo blocco.",
+    multilineBlock: "Impossibile convertire paragrafi o elementi di elenco su pi\xF9 righe.",
+    listWithContinuation: "Impossibile convertire elementi di elenco con pi\xF9 paragrafi.",
+    listWithChildren: "Impossibile convertire elementi di elenco che contengono blocchi annidati.",
+    thematicBreak: "Impossibile convertire le linee orizzontali.",
+    insertUnsupported: "Impossibile inserire in questo blocco.",
+    actionUnsupported: "Questa azione non \xE8 disponibile qui.",
+    crossBlock: "Seleziona il testo all\u2019interno di un solo blocco per convertirlo.",
+    selectionUnsupported: "Questa azione non \xE8 disponibile per la selezione corrente.",
+    linkTargetChanged: "La nota o la selezione \xE8 cambiata. Seleziona di nuovo il testo per aggiungere un link.",
+    bookmarkTargetChanged: "La nota o la posizione del cursore \xE8 cambiata. Inserisci di nuovo il segnalibro.",
+    selectionToolbar: "Formattazione della selezione",
+    convertBlockType: "Cambia tipo di blocco",
+    unsupportedBlockType: "Tipo di blocco non supportato",
+    nestedListConversion: "Gli elementi di elenco annidati si possono convertire solo in altri tipi di elenco.",
+    plainText: "Testo normale",
+    heading: "Titolo {level}",
+    toDoList: "Elenco di attivit\xE0",
+    bulletedList: "Elenco puntato",
+    numberedList: "Elenco numerato",
+    highlight: "Evidenzia",
+    bold: "Grassetto",
+    italic: "Corsivo",
+    underline: "Sottolineato",
+    link: "Link",
+    strike: "Barrato",
+    code: "Codice in linea",
+    math: "Formula in linea",
+    mixedFormat: "{format} (formattazione mista, fai clic per applicarla a tutta la selezione)",
+    disabledFormat: "{format} (non disponibile per questa selezione)",
+    addBookmark: "Inserisci segnalibro web",
+    editLink: "Modifica link",
+    addLink: "Aggiungi link",
+    invalidUrl: "Inserisci un indirizzo valido.",
+    linkUrl: "Indirizzo del link",
+    save: "Salva",
+    tableColumn: "Colonna {number}",
+    projectCommunity: "Partecipa",
+    shareFeedback: "Condividi un feedback",
+    starOnGitHub: "Dai una stella su GitHub",
+    blankLineOnly: "Apri solo sulle righe vuote",
+    blankLineOnlyDescription: "Apre il menu solo quando digiti / all\u2019inizio di una riga vuota.",
+    typingPlaceholder: "Suggerimento di digitazione",
+    typingPlaceholderDescription: "Mostra sulle righe vuote un suggerimento per aprire il menu con /.",
+    emptyLineHint: "\u{1F4A1} Digita / per vedere altri comandi\u2026",
+    selectionOptions: "Barra di formattazione",
+    selectionOptionsDescription: "Mostra la barra di formattazione quando selezioni del testo.",
+    selectionToolbarOrder: "Ordine dei pulsanti della barra di formattazione",
+    resetToolbarOrder: "Ripristina l\u2019ordine",
+    commandsMenu: "Menu dei comandi",
+    editorPreferences: "Preferenze dell\u2019editor",
+    visibleCommands: "Comandi visibili nel menu /: {visible} su {total}",
+    backToSettings: "Torna alle impostazioni",
+    findCommand: "Cerca un comando",
+    clearToReorder: "Puoi cambiare la visibilit\xE0. Lascia almeno cinque comandi visibili. Cancella la ricerca per riordinarli.",
+    moveUp: "Sposta {command} in alto",
+    moveDown: "Sposta {command} in basso",
+    noCommandMatches: "Nessun comando corrispondente.",
+    commandsMenuDescription: "Trascina i comandi o usa le frecce per ordinare il menu e i risultati di ricerca. Mantieni almeno cinque comandi visibili nel menu /. Puoi cercare anche i comandi nascosti.",
+    showInInitialMenu: "Mostra nel menu iniziale di /",
+    toggleUnderline: "Applica o rimuovi la sottolineatura"
+  },
+  commands: {
+    "insert-note-callout": "Riquadro nota",
+    "insert-abstract-callout": "Riquadro riepilogo",
+    "insert-info-callout": "Riquadro informazioni",
+    "insert-todo-callout": "Riquadro attivit\xE0",
+    "insert-tip-callout": "Riquadro suggerimento",
+    "insert-success-callout": "Riquadro successo",
+    "insert-question-callout": "Riquadro domanda",
+    "insert-warning-callout": "Riquadro avviso",
+    "insert-failure-callout": "Riquadro esito negativo",
+    "insert-danger-callout": "Riquadro pericolo",
+    "insert-bug-callout": "Riquadro errore",
+    "insert-example-callout": "Riquadro esempio",
+    "insert-quote-callout": "Riquadro citazione",
+    "insert-tag": "Tag",
+    "insert-math": "Blocco di formula",
+    "insert-quote": "Citazione",
+    "insert-embed": "Contenuto incorporato",
+    "bookmark": "Segnalibro web",
+    "insert-code": "Blocco di codice",
+    "insert-divide": "Linea orizzontale",
+    "insert-table": "Tabella"
+  },
+  searchAliases: {
+    "insert-todo": ["Casella di spunta", "Da fare"]
+  }
+};
+
+// src/i18n/ja.ts
+var ja = {
+  messages: {
+    paragraphIndentName: "\u6BB5\u843D\u306E\u5B57\u4E0B\u3052",
+    insertSpecialCharacters: "\u7279\u6B8A\u6587\u5B57\u3092\u633F\u5165",
+    indentCharacters: "\u5B57\u4E0B\u3052\u6587\u5B57\uFF08\u5168\u89D22\u6587\u5B57\u5206\uFF09",
+    fullWidthSpace: "\u5168\u89D2\u30B9\u30DA\u30FC\u30B9",
+    tabCharacter: "\u30BF\u30D6\u6587\u5B57",
+    nonBreakingSpace: "\u6539\u884C\u3057\u306A\u3044\u30B9\u30DA\u30FC\u30B9",
+    customCommandCharactersPresent: "\u30C6\u30AD\u30B9\u30C8\u5185\u306E\u7279\u6B8A\u6587\u5B57\uFF1A{characters}",
+    customCommandIntro: "\u540D\u524D\u3068\u518D\u5229\u7528\u3059\u308B\u30C6\u30AD\u30B9\u30C8\u3092\u5165\u529B\u3057\u3066\u4FDD\u5B58\u3057\u307E\u3059\u3002\u30CE\u30FC\u30C8\u3067 / \u3092\u5165\u529B\u3057\u3001\u540D\u524D\u3067\u691C\u7D22\u3059\u308B\u3068\u3001\u7A7A\u767D\u3084\u6539\u884C\u3092\u4FDD\u3063\u305F\u307E\u307E\u30AB\u30FC\u30BD\u30EB\u4F4D\u7F6E\u306B\u633F\u5165\u3067\u304D\u307E\u3059\u3002",
+    insertAtCursor: "\u30AB\u30FC\u30BD\u30EB\u4F4D\u7F6E\u306B{command}\u3092\u633F\u5165",
+    insertAtCursorAction: "\u30AB\u30FC\u30BD\u30EB\u4F4D\u7F6E\u306B\u633F\u5165",
+    addCustomCommand: "\u30AB\u30B9\u30BF\u30E0\u30B3\u30DE\u30F3\u30C9\u3092\u8FFD\u52A0",
+    editCustomCommandTitle: "\u30AB\u30B9\u30BF\u30E0\u30B3\u30DE\u30F3\u30C9\u3092\u7DE8\u96C6",
+    editCustomCommand: "{command}\u3092\u7DE8\u96C6",
+    customCommandName: "\u540D\u524D",
+    customCommandText: "\u633F\u5165\u3059\u308B\u30C6\u30AD\u30B9\u30C8",
+    deleteCustomCommand: "\u524A\u9664",
+    deleteNamedCustomCommand: "{command}\u3092\u524A\u9664",
+    confirmCustomCommandDelete: "\u30AB\u30B9\u30BF\u30E0\u30B3\u30DE\u30F3\u30C9\u300C{command}\u300D\u3092\u524A\u9664\u3057\u307E\u3059\u304B\uFF1F",
+    cancel: "\u30AD\u30E3\u30F3\u30BB\u30EB",
+    customCommandNameRequired: "\u30B3\u30DE\u30F3\u30C9\u540D\u3092\u5165\u529B\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    customCommandTextRequired: "\u633F\u5165\u3059\u308B\u30C6\u30AD\u30B9\u30C8\u3092\u5165\u529B\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    customCommandDuplicate: "\u540C\u3058\u540D\u524D\u306E\u30AB\u30B9\u30BF\u30E0\u30B3\u30DE\u30F3\u30C9\u304C\u3059\u3067\u306B\u3042\u308A\u307E\u3059\u3002",
+    customCommandDeleteBlocked: "\u8868\u793A\u3059\u308B\u30B3\u30DE\u30F3\u30C9\u304C5\u500B\u4EE5\u4E0A\u306B\u306A\u308B\u3088\u3046\u3001\u5148\u306B\u5225\u306E\u30B3\u30DE\u30F3\u30C9\u3092\u8868\u793A\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    customCommandSaveFailed: "\u4FDD\u5B58\u3067\u304D\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u3082\u3046\u4E00\u5EA6\u304A\u8A66\u3057\u304F\u3060\u3055\u3044\u3002",
+    insert: "{command}\u3092\u633F\u5165",
+    insertBelow: "\u4E0B\u306B{command}\u3092\u633F\u5165",
+    convertTo: "{command}\u306B\u5909\u63DB",
+    insertBelowAction: "\u4E0B\u306B\u633F\u5165",
+    convertBlockAction: "\u73FE\u5728\u306E\u30D6\u30ED\u30C3\u30AF\u3092\u5909\u63DB",
+    slashMenu: "\u633F\u5165\u307E\u305F\u306F\u5909\u63DB",
+    noMatches: "\u4E00\u81F4\u3059\u308B\u9805\u76EE\u304C\u3042\u308A\u307E\u305B\u3093\u3002\u5165\u529B\u3092\u7D9A\u3051\u308B\u304B\u3001Backspace \u30AD\u30FC\u3067\u4FEE\u6B63\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    unsupportedConversion: "\u3053\u306E\u30D6\u30ED\u30C3\u30AF\u306F\u5909\u63DB\u3067\u304D\u307E\u305B\u3093\u3002",
+    multilineBlock: "\u8907\u6570\u884C\u306E\u6BB5\u843D\u3084\u30EA\u30B9\u30C8\u9805\u76EE\u306F\u5909\u63DB\u3067\u304D\u307E\u305B\u3093\u3002",
+    listWithContinuation: "\u8907\u6570\u306E\u6BB5\u843D\u3092\u542B\u3080\u30EA\u30B9\u30C8\u9805\u76EE\u306F\u5909\u63DB\u3067\u304D\u307E\u305B\u3093\u3002",
+    listWithChildren: "\u5B50\u30D6\u30ED\u30C3\u30AF\u3092\u542B\u3080\u30EA\u30B9\u30C8\u9805\u76EE\u306F\u5909\u63DB\u3067\u304D\u307E\u305B\u3093\u3002",
+    thematicBreak: "\u6C34\u5E73\u7DDA\u306F\u5909\u63DB\u3067\u304D\u307E\u305B\u3093\u3002",
+    insertUnsupported: "\u3053\u306E\u30D6\u30ED\u30C3\u30AF\u306B\u306F\u633F\u5165\u3067\u304D\u307E\u305B\u3093\u3002",
+    actionUnsupported: "\u3053\u306E\u4F4D\u7F6E\u3067\u306F\u64CD\u4F5C\u3067\u304D\u307E\u305B\u3093\u3002",
+    crossBlock: "\u5909\u63DB\u3059\u308B\u30C6\u30AD\u30B9\u30C8\u306F1\u3064\u306E\u30D6\u30ED\u30C3\u30AF\u5185\u3067\u9078\u629E\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    selectionUnsupported: "\u73FE\u5728\u306E\u9078\u629E\u7BC4\u56F2\u306B\u306F\u3053\u306E\u64CD\u4F5C\u3092\u9069\u7528\u3067\u304D\u307E\u305B\u3093\u3002",
+    linkTargetChanged: "\u30CE\u30FC\u30C8\u307E\u305F\u306F\u9078\u629E\u7BC4\u56F2\u304C\u5909\u66F4\u3055\u308C\u307E\u3057\u305F\u3002\u30EA\u30F3\u30AF\u3092\u8FFD\u52A0\u3059\u308B\u306B\u306F\u30C6\u30AD\u30B9\u30C8\u3092\u9078\u629E\u3057\u76F4\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    bookmarkTargetChanged: "\u30CE\u30FC\u30C8\u307E\u305F\u306F\u30AB\u30FC\u30BD\u30EB\u4F4D\u7F6E\u304C\u5909\u308F\u308A\u307E\u3057\u305F\u3002\u30D6\u30C3\u30AF\u30DE\u30FC\u30AF\u3092\u633F\u5165\u3057\u76F4\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    selectionToolbar: "\u9078\u629E\u7BC4\u56F2\u306E\u66F8\u5F0F\u8A2D\u5B9A",
+    convertBlockType: "\u30D6\u30ED\u30C3\u30AF\u306E\u7A2E\u985E\u3092\u5909\u66F4",
+    unsupportedBlockType: "\u5BFE\u5FDC\u3057\u3066\u3044\u306A\u3044\u30D6\u30ED\u30C3\u30AF\u306E\u7A2E\u985E",
+    nestedListConversion: "\u5165\u308C\u5B50\u306E\u30EA\u30B9\u30C8\u9805\u76EE\u306F\u5225\u306E\u30EA\u30B9\u30C8\u5F62\u5F0F\u306B\u306E\u307F\u5909\u63DB\u3067\u304D\u307E\u3059\u3002",
+    plainText: "\u6A19\u6E96\u30C6\u30AD\u30B9\u30C8",
+    heading: "\u898B\u51FA\u3057 {level}",
+    toDoList: "\u30BF\u30B9\u30AF\u30EA\u30B9\u30C8",
+    bulletedList: "\u7B87\u6761\u66F8\u304D\u30EA\u30B9\u30C8",
+    numberedList: "\u756A\u53F7\u4ED8\u304D\u30EA\u30B9\u30C8",
+    highlight: "\u30CF\u30A4\u30E9\u30A4\u30C8",
+    bold: "\u592A\u5B57",
+    italic: "\u659C\u4F53",
+    underline: "\u4E0B\u7DDA",
+    link: "\u30EA\u30F3\u30AF",
+    strike: "\u53D6\u308A\u6D88\u3057\u7DDA",
+    code: "\u30A4\u30F3\u30E9\u30A4\u30F3\u30B3\u30FC\u30C9",
+    math: "\u30A4\u30F3\u30E9\u30A4\u30F3\u6570\u5F0F",
+    mixedFormat: "{format}\uFF08\u66F8\u5F0F\u304C\u6DF7\u5728\u3057\u3066\u3044\u307E\u3059\u3002\u30AF\u30EA\u30C3\u30AF\u3059\u308B\u3068\u9078\u629E\u7BC4\u56F2\u5168\u4F53\u306B\u9069\u7528\u3057\u307E\u3059\uFF09",
+    disabledFormat: "{format}\uFF08\u3053\u306E\u9078\u629E\u7BC4\u56F2\u306B\u306F\u9069\u7528\u3067\u304D\u307E\u305B\u3093\uFF09",
+    addBookmark: "\u30A6\u30A7\u30D6\u30D6\u30C3\u30AF\u30DE\u30FC\u30AF\u3092\u633F\u5165",
+    editLink: "\u30EA\u30F3\u30AF\u3092\u7DE8\u96C6",
+    addLink: "\u30EA\u30F3\u30AF\u3092\u8FFD\u52A0",
+    invalidUrl: "\u6709\u52B9\u306A\u30EA\u30F3\u30AF\u5148\u3092\u5165\u529B\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
+    linkUrl: "\u30EA\u30F3\u30AF\u5148",
+    save: "\u4FDD\u5B58",
+    tableColumn: "\u5217 {number}",
+    projectCommunity: "\u4E00\u7DD2\u306B\u6539\u5584\u3059\u308B",
+    shareFeedback: "\u3054\u610F\u898B\u30FB\u3054\u63D0\u6848",
+    starOnGitHub: "GitHub \u3067\u30B9\u30BF\u30FC\u3092\u4ED8\u3051\u308B",
+    blankLineOnly: "\u7A7A\u884C\u3067\u306E\u307F\u958B\u304F",
+    blankLineOnlyDescription: "\u7A7A\u884C\u306E\u5148\u982D\u3067 / \u3092\u5165\u529B\u3057\u305F\u3068\u304D\u3060\u3051\u30E1\u30CB\u30E5\u30FC\u3092\u958B\u304D\u307E\u3059\u3002",
+    typingPlaceholder: "\u5165\u529B\u30D2\u30F3\u30C8",
+    typingPlaceholderDescription: "\u7A7A\u884C\u306B / \u3067\u30E1\u30CB\u30E5\u30FC\u3092\u958B\u304F\u30D2\u30F3\u30C8\u3092\u8868\u793A\u3057\u307E\u3059\u3002",
+    emptyLineHint: "\u{1F4A1} / \u3092\u5165\u529B\u3057\u3066\u30B3\u30DE\u30F3\u30C9\u3092\u8868\u793A\u2026",
+    selectionOptions: "\u66F8\u5F0F\u8A2D\u5B9A\u30C4\u30FC\u30EB\u30D0\u30FC",
+    selectionOptionsDescription: "\u30C6\u30AD\u30B9\u30C8\u3092\u9078\u629E\u3059\u308B\u3068\u66F8\u5F0F\u8A2D\u5B9A\u30C4\u30FC\u30EB\u30D0\u30FC\u3092\u8868\u793A\u3057\u307E\u3059\u3002",
+    selectionToolbarOrder: "\u66F8\u5F0F\u8A2D\u5B9A\u30C4\u30FC\u30EB\u30D0\u30FC\u306E\u30DC\u30BF\u30F3\u9806",
+    resetToolbarOrder: "\u65E2\u5B9A\u306E\u9806\u5E8F\u306B\u623B\u3059",
+    commandsMenu: "\u30B3\u30DE\u30F3\u30C9\u30E1\u30CB\u30E5\u30FC",
+    editorPreferences: "\u30A8\u30C7\u30A3\u30BF\u30FC\u8A2D\u5B9A",
+    visibleCommands: "/ \u30E1\u30CB\u30E5\u30FC\u306B {total} \u4EF6\u4E2D {visible} \u4EF6\u3092\u8868\u793A",
+    backToSettings: "\u8A2D\u5B9A\u306B\u623B\u308B",
+    findCommand: "\u30B3\u30DE\u30F3\u30C9\u3092\u691C\u7D22",
+    clearToReorder: "\u8868\u793A\u306E\u5207\u308A\u66FF\u3048\u304C\u3067\u304D\u307E\u3059\u3002\u5C11\u306A\u304F\u3068\u3082 5 \u4EF6\u306F\u8868\u793A\u3057\u3066\u304F\u3060\u3055\u3044\u3002\u691C\u7D22\u6B04\u3092\u7A7A\u306B\u3059\u308B\u3068\u4E26\u3079\u66FF\u3048\u3089\u308C\u307E\u3059\u3002",
+    moveUp: "{command}\u3092\u4E0A\u3078\u79FB\u52D5",
+    moveDown: "{command}\u3092\u4E0B\u3078\u79FB\u52D5",
+    noCommandMatches: "\u4E00\u81F4\u3059\u308B\u30B3\u30DE\u30F3\u30C9\u306F\u3042\u308A\u307E\u305B\u3093\u3002",
+    commandsMenuDescription: "\u30C9\u30E9\u30C3\u30B0\u307E\u305F\u306F\u77E2\u5370\u3067\u30E1\u30CB\u30E5\u30FC\u3068\u691C\u7D22\u7D50\u679C\u306E\u9806\u5E8F\u3092\u5909\u66F4\u3067\u304D\u307E\u3059\u3002/ \u30E1\u30CB\u30E5\u30FC\u306B\u306F 5 \u4EF6\u4EE5\u4E0A\u8868\u793A\u3057\u3066\u304F\u3060\u3055\u3044\u3002\u975E\u8868\u793A\u306E\u30B3\u30DE\u30F3\u30C9\u3082\u691C\u7D22\u3067\u304D\u307E\u3059\u3002",
+    showInInitialMenu: "/ \u306E\u521D\u671F\u30E1\u30CB\u30E5\u30FC\u306B\u8868\u793A",
+    toggleUnderline: "\u4E0B\u7DDA\u3092\u4ED8\u3051\u308B\u30FB\u5916\u3059"
+  },
+  commands: {
+    "insert-note-callout": "\u30CE\u30FC\u30C8\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-abstract-callout": "\u6982\u8981\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-info-callout": "\u60C5\u5831\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-todo-callout": "\u30BF\u30B9\u30AF\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-tip-callout": "\u30D2\u30F3\u30C8\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-success-callout": "\u6210\u529F\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-question-callout": "\u8CEA\u554F\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-warning-callout": "\u8B66\u544A\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-failure-callout": "\u5931\u6557\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-danger-callout": "\u5371\u967A\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-bug-callout": "\u30D0\u30B0\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-example-callout": "\u4F8B\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-quote-callout": "\u5F15\u7528\u306E\u30B3\u30FC\u30EB\u30A2\u30A6\u30C8",
+    "insert-tag": "\u30BF\u30B0",
+    "insert-math": "\u6570\u5F0F\u30D6\u30ED\u30C3\u30AF",
+    "insert-quote": "\u5F15\u7528",
+    "insert-embed": "\u57CB\u3081\u8FBC\u307F",
+    "bookmark": "\u30A6\u30A7\u30D6\u30D6\u30C3\u30AF\u30DE\u30FC\u30AF",
+    "insert-code": "\u30B3\u30FC\u30C9\u30D6\u30ED\u30C3\u30AF",
+    "insert-divide": "\u6C34\u5E73\u7DDA",
+    "insert-table": "\u8868"
+  },
+  searchAliases: {
+    "insert-todo": ["\u30C1\u30A7\u30C3\u30AF\u30DC\u30C3\u30AF\u30B9", "\u30C1\u30A7\u30C3\u30AF\u30EA\u30B9\u30C8"]
+  }
+};
+
+// src/i18n/ko.ts
+var ko = {
+  messages: {
+    paragraphIndentName: "\uBB38\uB2E8 \uB4E4\uC5EC\uC4F0\uAE30",
+    insertSpecialCharacters: "\uD2B9\uC218 \uBB38\uC790 \uC0BD\uC785",
+    indentCharacters: "\uB4E4\uC5EC\uC4F0\uAE30 \uBB38\uC790 (\uC804\uAC01 \uB450 \uCE78)",
+    fullWidthSpace: "\uC804\uAC01 \uACF5\uBC31",
+    tabCharacter: "\uD0ED \uBB38\uC790",
+    nonBreakingSpace: "\uC904 \uBC14\uAFC8 \uC5C6\uB294 \uACF5\uBC31",
+    customCommandCharactersPresent: "\uD14D\uC2A4\uD2B8\uC5D0 \uD3EC\uD568\uB41C \uD2B9\uC218 \uBB38\uC790: {characters}",
+    customCommandIntro: "\uC774\uB984\uACFC \uB2E4\uC2DC \uC0AC\uC6A9\uD560 \uD14D\uC2A4\uD2B8\uB97C \uC785\uB825\uD558\uACE0 \uC800\uC7A5\uD558\uC138\uC694. \uB178\uD2B8\uC5D0\uC11C /\uB97C \uC785\uB825\uD558\uACE0 \uC774\uB984\uC744 \uAC80\uC0C9\uD558\uBA74 \uACF5\uBC31\uACFC \uC904\uBC14\uAFC8\uC744 \uC720\uC9C0\uD55C \uCC44 \uCEE4\uC11C \uC704\uCE58\uC5D0 \uD14D\uC2A4\uD2B8\uB97C \uC0BD\uC785\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
+    insertAtCursor: "\uCEE4\uC11C \uC704\uCE58\uC5D0 {command} \uC0BD\uC785",
+    insertAtCursorAction: "\uCEE4\uC11C \uC704\uCE58\uC5D0 \uC0BD\uC785",
+    addCustomCommand: "\uC0AC\uC6A9\uC790 \uC9C0\uC815 \uBA85\uB839 \uCD94\uAC00",
+    editCustomCommandTitle: "\uC0AC\uC6A9\uC790 \uC9C0\uC815 \uBA85\uB839 \uD3B8\uC9D1",
+    editCustomCommand: "{command} \uD3B8\uC9D1",
+    customCommandName: "\uC774\uB984",
+    customCommandText: "\uC0BD\uC785\uD560 \uD14D\uC2A4\uD2B8",
+    deleteCustomCommand: "\uC0AD\uC81C",
+    deleteNamedCustomCommand: "{command} \uC0AD\uC81C",
+    confirmCustomCommandDelete: "\uC0AC\uC6A9\uC790 \uC9C0\uC815 \uBA85\uB839 \u2018{command}\u2019\uC744 \uC0AD\uC81C\uD560\uAE4C\uC694?",
+    cancel: "\uCDE8\uC18C",
+    customCommandNameRequired: "\uBA85\uB839 \uC774\uB984\uC744 \uC785\uB825\uD558\uC138\uC694.",
+    customCommandTextRequired: "\uC0BD\uC785\uD560 \uD14D\uC2A4\uD2B8\uB97C \uC785\uB825\uD558\uC138\uC694.",
+    customCommandDuplicate: "\uAC19\uC740 \uC774\uB984\uC758 \uC0AC\uC6A9\uC790 \uC9C0\uC815 \uBA85\uB839\uC774 \uC774\uBBF8 \uC788\uC2B5\uB2C8\uB2E4.",
+    customCommandDeleteBlocked: "\uBA85\uB839\uC774 \uCD5C\uC18C 5\uAC1C \uD45C\uC2DC\uB418\uB3C4\uB85D \uBA3C\uC800 \uB2E4\uB978 \uBA85\uB839\uC744 \uD45C\uC2DC\uD558\uC138\uC694.",
+    customCommandSaveFailed: "\uC800\uC7A5\uD558\uC9C0 \uBABB\uD588\uC2B5\uB2C8\uB2E4. \uB2E4\uC2DC \uC2DC\uB3C4\uD558\uC138\uC694.",
+    insert: "{command} \uC0BD\uC785",
+    insertBelow: "\uC544\uB798\uC5D0 {command} \uC0BD\uC785",
+    convertTo: "{command}(\uC73C)\uB85C \uBCC0\uD658",
+    insertBelowAction: "\uC544\uB798\uC5D0 \uC0BD\uC785",
+    convertBlockAction: "\uD604\uC7AC \uBE14\uB85D \uBCC0\uD658",
+    slashMenu: "\uC0BD\uC785 \uB610\uB294 \uBCC0\uD658",
+    noMatches: "\uC77C\uCE58\uD558\uB294 \uD56D\uBAA9\uC774 \uC5C6\uC2B5\uB2C8\uB2E4. \uB354 \uC785\uB825\uD558\uAC70\uB098 \uBC31\uC2A4\uD398\uC774\uC2A4\uB85C \uC218\uC815\uD558\uC138\uC694.",
+    unsupportedConversion: "\uC774 \uBE14\uB85D\uC740 \uBCC0\uD658\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    multilineBlock: "\uC5EC\uB7EC \uC904\uC5D0 \uAC78\uCE5C \uBB38\uB2E8\uC774\uB098 \uBAA9\uB85D \uD56D\uBAA9\uC740 \uBCC0\uD658\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    listWithContinuation: "\uBB38\uB2E8\uC774 \uC5EC\uB7EC \uAC1C \uC788\uB294 \uBAA9\uB85D \uD56D\uBAA9\uC740 \uBCC0\uD658\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    listWithChildren: "\uD558\uC704 \uBE14\uB85D\uC774 \uC788\uB294 \uBAA9\uB85D \uD56D\uBAA9\uC740 \uBCC0\uD658\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    thematicBreak: "\uAC00\uB85C \uAD6C\uBD84\uC120\uC740 \uBCC0\uD658\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    insertUnsupported: "\uC774 \uBE14\uB85D\uC5D0\uB294 \uC0BD\uC785\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    actionUnsupported: "\uC774 \uC704\uCE58\uC5D0\uC11C\uB294 \uC774 \uC791\uC5C5\uC744 \uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    crossBlock: "\uBCC0\uD658\uD560 \uD14D\uC2A4\uD2B8\uB97C \uD55C \uBE14\uB85D \uC548\uC5D0\uC11C \uC120\uD0DD\uD558\uC138\uC694.",
+    selectionUnsupported: "\uD604\uC7AC \uC120\uD0DD \uC601\uC5ED\uC5D0\uB294 \uC774 \uC791\uC5C5\uC744 \uC801\uC6A9\uD560 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    linkTargetChanged: "\uB178\uD2B8 \uB610\uB294 \uC120\uD0DD \uC601\uC5ED\uC774 \uBCC0\uACBD\uB418\uC5C8\uC2B5\uB2C8\uB2E4. \uB9C1\uD06C\uB97C \uCD94\uAC00\uD558\uB824\uBA74 \uD14D\uC2A4\uD2B8\uB97C \uB2E4\uC2DC \uC120\uD0DD\uD558\uC138\uC694.",
+    bookmarkTargetChanged: "\uB178\uD2B8 \uB610\uB294 \uCEE4\uC11C \uC704\uCE58\uAC00 \uBCC0\uACBD\uB418\uC5C8\uC2B5\uB2C8\uB2E4. \uBD81\uB9C8\uD06C\uB97C \uB2E4\uC2DC \uC0BD\uC785\uD558\uC138\uC694.",
+    selectionToolbar: "\uC120\uD0DD \uC601\uC5ED \uC11C\uC2DD \uC9C0\uC815",
+    convertBlockType: "\uBE14\uB85D \uC720\uD615 \uBCC0\uACBD",
+    unsupportedBlockType: "\uC9C0\uC6D0\uD558\uC9C0 \uC54A\uB294 \uBE14\uB85D \uC720\uD615",
+    nestedListConversion: "\uC911\uCCA9\uB41C \uBAA9\uB85D \uD56D\uBAA9\uC740 \uB2E4\uB978 \uBAA9\uB85D \uC720\uD615\uC73C\uB85C\uB9CC \uBCC0\uD658\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
+    plainText: "\uC77C\uBC18 \uD14D\uC2A4\uD2B8",
+    heading: "\uC81C\uBAA9 {level}",
+    toDoList: "\uD560 \uC77C \uBAA9\uB85D",
+    bulletedList: "\uAE00\uBA38\uB9AC \uAE30\uD638 \uBAA9\uB85D",
+    numberedList: "\uBC88\uD638 \uB9E4\uAE30\uAE30 \uBAA9\uB85D",
+    highlight: "\uAC15\uC870 \uD45C\uC2DC",
+    bold: "\uAD75\uAC8C",
+    italic: "\uAE30\uC6B8\uC784\uAF34",
+    underline: "\uBC11\uC904",
+    link: "\uB9C1\uD06C",
+    strike: "\uCDE8\uC18C\uC120",
+    code: "\uC778\uB77C\uC778 \uCF54\uB4DC",
+    math: "\uC778\uB77C\uC778 \uC218\uC2DD",
+    mixedFormat: "{format} (\uD63C\uD569 \uC11C\uC2DD, \uD074\uB9AD\uD558\uBA74 \uC120\uD0DD \uC601\uC5ED \uC804\uCCB4\uC5D0 \uC801\uC6A9)",
+    disabledFormat: "{format} (\uC774 \uC120\uD0DD \uC601\uC5ED\uC5D0 \uC801\uC6A9\uD560 \uC218 \uC5C6\uC74C)",
+    addBookmark: "\uC6F9 \uBD81\uB9C8\uD06C \uC0BD\uC785",
+    editLink: "\uB9C1\uD06C \uD3B8\uC9D1",
+    addLink: "\uB9C1\uD06C \uCD94\uAC00",
+    invalidUrl: "\uC720\uD6A8\uD55C \uB9C1\uD06C \uC8FC\uC18C\uB97C \uC785\uB825\uD558\uC138\uC694.",
+    linkUrl: "\uB9C1\uD06C \uC8FC\uC18C",
+    save: "\uC800\uC7A5",
+    tableColumn: "\uC5F4 {number}",
+    projectCommunity: "\uD568\uAED8 \uAC1C\uC120\uD558\uAE30",
+    shareFeedback: "\uC758\uACAC \uBCF4\uB0B4\uAE30",
+    starOnGitHub: "GitHub\uC5D0\uC11C \uC2A4\uD0C0 \uB204\uB974\uAE30",
+    blankLineOnly: "\uBE48 \uC904\uC5D0\uC11C\uB9CC \uC5F4\uAE30",
+    blankLineOnlyDescription: "\uBE48 \uC904\uC758 \uC2DC\uC791\uC5D0\uC11C /\uB97C \uC785\uB825\uD560 \uB54C\uB9CC \uBA54\uB274\uB97C \uC5FD\uB2C8\uB2E4.",
+    typingPlaceholder: "\uC785\uB825 \uC548\uB0B4",
+    typingPlaceholderDescription: "\uBE48 \uC904\uC5D0 /\uB85C \uBA54\uB274\uB97C \uC5EC\uB294 \uBC29\uBC95\uC744 \uC548\uB0B4\uD569\uB2C8\uB2E4.",
+    emptyLineHint: "\u{1F4A1} \uB354 \uB9CE\uC740 \uBA85\uB839\uC744 \uBCF4\uB824\uBA74 /\uB97C \uC785\uB825\uD558\uC138\uC694\u2026",
+    selectionOptions: "\uC11C\uC2DD \uB3C4\uAD6C \uBAA8\uC74C",
+    selectionOptionsDescription: "\uD14D\uC2A4\uD2B8\uB97C \uC120\uD0DD\uD558\uBA74 \uC11C\uC2DD \uB3C4\uAD6C \uBAA8\uC74C\uC744 \uD45C\uC2DC\uD569\uB2C8\uB2E4.",
+    selectionToolbarOrder: "\uC11C\uC2DD \uB3C4\uAD6C \uBAA8\uC74C \uBC84\uD2BC \uC21C\uC11C",
+    resetToolbarOrder: "\uAE30\uBCF8 \uC21C\uC11C\uB85C \uBCF5\uC6D0",
+    commandsMenu: "\uBA85\uB839 \uBA54\uB274",
+    editorPreferences: "\uD3B8\uC9D1\uAE30 \uC124\uC815",
+    visibleCommands: "/ \uBA54\uB274\uC5D0 {total}\uAC1C \uC911 {visible}\uAC1C \uD45C\uC2DC",
+    backToSettings: "\uC124\uC815\uC73C\uB85C \uB3CC\uC544\uAC00\uAE30",
+    findCommand: "\uBA85\uB839 \uAC80\uC0C9",
+    clearToReorder: "\uD45C\uC2DC \uC5EC\uBD80\uB97C \uBC14\uAFC0 \uC218 \uC788\uC2B5\uB2C8\uB2E4. \uBA85\uB839\uC744 5\uAC1C \uC774\uC0C1 \uD45C\uC2DC\uD574\uC57C \uD569\uB2C8\uB2E4. \uAC80\uC0C9\uC5B4\uB97C \uC9C0\uC6B0\uBA74 \uC815\uB82C\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
+    moveUp: "{command} \uC704\uB85C \uC774\uB3D9",
+    moveDown: "{command} \uC544\uB798\uB85C \uC774\uB3D9",
+    noCommandMatches: "\uC77C\uCE58\uD558\uB294 \uBA85\uB839\uC774 \uC5C6\uC2B5\uB2C8\uB2E4.",
+    commandsMenuDescription: "\uB04C\uAC70\uB098 \uD654\uC0B4\uD45C\uB97C \uB20C\uB7EC \uBA54\uB274\uC640 \uAC80\uC0C9 \uACB0\uACFC\uC758 \uC21C\uC11C\uB97C \uBC14\uAFC0 \uC218 \uC788\uC2B5\uB2C8\uB2E4. / \uBA54\uB274\uC5D0\uB294 \uBA85\uB839\uC744 5\uAC1C \uC774\uC0C1 \uD45C\uC2DC\uD574\uC57C \uD569\uB2C8\uB2E4. \uC228\uAE34 \uBA85\uB839\uB3C4 \uAC80\uC0C9\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.",
+    showInInitialMenu: "\uCD08\uAE30 / \uBA54\uB274\uC5D0 \uD45C\uC2DC",
+    toggleUnderline: "\uBC11\uC904 \uC801\uC6A9 \uB610\uB294 \uD574\uC81C"
+  },
+  commands: {
+    "insert-note-callout": "\uCC38\uACE0 \uCF5C\uC544\uC6C3",
+    "insert-abstract-callout": "\uC694\uC57D \uCF5C\uC544\uC6C3",
+    "insert-info-callout": "\uC815\uBCF4 \uCF5C\uC544\uC6C3",
+    "insert-todo-callout": "\uD560 \uC77C \uCF5C\uC544\uC6C3",
+    "insert-tip-callout": "\uD301 \uCF5C\uC544\uC6C3",
+    "insert-success-callout": "\uC131\uACF5 \uCF5C\uC544\uC6C3",
+    "insert-question-callout": "\uC9C8\uBB38 \uCF5C\uC544\uC6C3",
+    "insert-warning-callout": "\uACBD\uACE0 \uCF5C\uC544\uC6C3",
+    "insert-failure-callout": "\uC2E4\uD328 \uCF5C\uC544\uC6C3",
+    "insert-danger-callout": "\uC704\uD5D8 \uCF5C\uC544\uC6C3",
+    "insert-bug-callout": "\uBC84\uADF8 \uCF5C\uC544\uC6C3",
+    "insert-example-callout": "\uC608\uC2DC \uCF5C\uC544\uC6C3",
+    "insert-quote-callout": "\uC778\uC6A9 \uCF5C\uC544\uC6C3",
+    "insert-tag": "\uD0DC\uADF8",
+    "insert-math": "\uC218\uC2DD \uBE14\uB85D",
+    "insert-quote": "\uC778\uC6A9\uBB38",
+    "insert-embed": "\uC784\uBCA0\uB4DC",
+    "bookmark": "\uC6F9 \uBD81\uB9C8\uD06C",
+    "insert-code": "\uCF54\uB4DC \uBE14\uB85D",
+    "insert-divide": "\uAC00\uB85C \uAD6C\uBD84\uC120",
+    "insert-table": "\uD45C"
+  },
+  searchAliases: {
+    "insert-todo": ["\uCCB4\uD06C\uBC15\uC2A4", "\uCCB4\uD06C\uB9AC\uC2A4\uD2B8"]
+  }
+};
+
+// src/i18n/pt-BR.ts
+var ptBR = {
+  messages: {
+    paragraphIndentName: "Recuo de par\xE1grafo",
+    insertSpecialCharacters: "Inserir caracteres especiais",
+    indentCharacters: "Caracteres de recuo (dois espa\xE7os de largura)",
+    fullWidthSpace: "Espa\xE7o de largura inteira",
+    tabCharacter: "Caractere de tabula\xE7\xE3o",
+    nonBreakingSpace: "Espa\xE7o insepar\xE1vel",
+    customCommandCharactersPresent: "Caracteres especiais no texto: {characters}",
+    customCommandIntro: "Digite um nome e o texto que deseja reutilizar e salve. Em uma nota, digite / e busque pelo nome para inserir o texto na posi\xE7\xE3o do cursor, preservando espa\xE7os e quebras de linha.",
+    insertAtCursor: "Inserir {command} na posi\xE7\xE3o do cursor",
+    insertAtCursorAction: "Inserir na posi\xE7\xE3o do cursor",
+    addCustomCommand: "Adicionar comando personalizado",
+    editCustomCommandTitle: "Editar comando personalizado",
+    editCustomCommand: "Editar {command}",
+    customCommandName: "Nome",
+    customCommandText: "Texto a inserir",
+    deleteCustomCommand: "Excluir",
+    deleteNamedCustomCommand: "Excluir {command}",
+    confirmCustomCommandDelete: "Excluir o comando personalizado \u201C{command}\u201D?",
+    cancel: "Cancelar",
+    customCommandNameRequired: "Digite um nome para o comando.",
+    customCommandTextRequired: "Digite o texto a inserir.",
+    customCommandDuplicate: "J\xE1 existe um comando personalizado com esse nome.",
+    customCommandDeleteBlocked: "Mostre outro comando primeiro para manter pelo menos cinco vis\xEDveis.",
+    customCommandSaveFailed: "Falha ao salvar. Tente novamente.",
+    insert: "Inserir {command}",
+    insertBelow: "Inserir {command} abaixo",
+    convertTo: "Converter em {command}",
+    insertBelowAction: "Inserir abaixo",
+    convertBlockAction: "Converter bloco atual",
+    slashMenu: "Inserir ou converter",
+    noMatches: "Nenhum resultado. Continue digitando ou pressione Backspace para tentar novamente.",
+    unsupportedConversion: "N\xE3o \xE9 poss\xEDvel converter este bloco.",
+    multilineBlock: "N\xE3o \xE9 poss\xEDvel converter par\xE1grafos ou itens de lista com v\xE1rias linhas.",
+    listWithContinuation: "N\xE3o \xE9 poss\xEDvel converter itens de lista com v\xE1rios par\xE1grafos.",
+    listWithChildren: "N\xE3o \xE9 poss\xEDvel converter itens de lista que cont\xEAm blocos filhos.",
+    thematicBreak: "N\xE3o \xE9 poss\xEDvel converter linhas horizontais.",
+    insertUnsupported: "N\xE3o \xE9 poss\xEDvel inserir neste bloco.",
+    actionUnsupported: "Esta a\xE7\xE3o n\xE3o est\xE1 dispon\xEDvel aqui.",
+    crossBlock: "Selecione texto dentro de um \xFAnico bloco para convert\xEA-lo.",
+    selectionUnsupported: "Esta a\xE7\xE3o n\xE3o est\xE1 dispon\xEDvel para a sele\xE7\xE3o atual.",
+    linkTargetChanged: "A nota ou a sele\xE7\xE3o mudou. Selecione o texto novamente para adicionar um link.",
+    bookmarkTargetChanged: "A nota ou a posi\xE7\xE3o do cursor mudou. Insira o favorito novamente.",
+    selectionToolbar: "Formata\xE7\xE3o da sele\xE7\xE3o",
+    convertBlockType: "Alterar tipo de bloco",
+    unsupportedBlockType: "Tipo de bloco n\xE3o compat\xEDvel",
+    nestedListConversion: "Itens de listas aninhadas s\xF3 podem ser convertidos em outros tipos de lista.",
+    plainText: "Texto normal",
+    heading: "T\xEDtulo {level}",
+    toDoList: "Lista de tarefas",
+    bulletedList: "Lista com marcadores",
+    numberedList: "Lista numerada",
+    highlight: "Realce",
+    bold: "Negrito",
+    italic: "It\xE1lico",
+    underline: "Sublinhado",
+    link: "Link",
+    strike: "Tachado",
+    code: "C\xF3digo em linha",
+    math: "F\xF3rmula em linha",
+    mixedFormat: "{format} (formata\xE7\xE3o mista, clique para aplicar \xE0 sele\xE7\xE3o inteira)",
+    disabledFormat: "{format} (indispon\xEDvel para esta sele\xE7\xE3o)",
+    addBookmark: "Inserir favorito da web",
+    editLink: "Editar link",
+    addLink: "Adicionar link",
+    invalidUrl: "Insira um endere\xE7o de link v\xE1lido.",
+    linkUrl: "Endere\xE7o do link",
+    save: "Salvar",
+    tableColumn: "Coluna {number}",
+    projectCommunity: "Participe",
+    shareFeedback: "Envie seu feedback",
+    starOnGitHub: "D\xEA uma estrela no GitHub",
+    blankLineOnly: "Abrir apenas em linhas vazias",
+    blankLineOnlyDescription: "Abre o menu apenas ao digitar / no in\xEDcio de uma linha vazia.",
+    typingPlaceholder: "Dica de digita\xE7\xE3o",
+    typingPlaceholderDescription: "Mostra em linhas vazias uma dica para abrir o menu com /.",
+    emptyLineHint: "\u{1F4A1} Digite / para ver mais comandos\u2026",
+    selectionOptions: "Barra de formata\xE7\xE3o",
+    selectionOptionsDescription: "Mostra a barra de formata\xE7\xE3o ao selecionar texto.",
+    selectionToolbarOrder: "Ordem dos bot\xF5es da barra de formata\xE7\xE3o",
+    resetToolbarOrder: "Restaurar ordem padr\xE3o",
+    commandsMenu: "Menu de comandos",
+    editorPreferences: "Prefer\xEAncias do editor",
+    visibleCommands: "Vis\xEDveis no menu /: {visible} de {total}",
+    backToSettings: "Voltar \xE0s configura\xE7\xF5es",
+    findCommand: "Buscar comando",
+    clearToReorder: "Voc\xEA pode alterar a visibilidade. Mantenha pelo menos cinco comandos vis\xEDveis. Limpe a busca para reordenar.",
+    moveUp: "Mover {command} para cima",
+    moveDown: "Mover {command} para baixo",
+    noCommandMatches: "Nenhum comando encontrado.",
+    commandsMenuDescription: "Arraste os comandos ou use as setas para ordenar o menu e os resultados da busca. Mantenha pelo menos cinco comandos vis\xEDveis no menu /. Os comandos ocultos continuam dispon\xEDveis na busca.",
+    showInInitialMenu: "Mostrar no menu inicial de /",
+    toggleUnderline: "Aplicar ou remover sublinhado"
+  },
+  commands: {
+    "insert-note-callout": "Caixa de nota",
+    "insert-abstract-callout": "Caixa de resumo",
+    "insert-info-callout": "Caixa de informa\xE7\xF5es",
+    "insert-todo-callout": "Caixa de tarefas",
+    "insert-tip-callout": "Caixa de dica",
+    "insert-success-callout": "Caixa de sucesso",
+    "insert-question-callout": "Caixa de pergunta",
+    "insert-warning-callout": "Caixa de aviso",
+    "insert-failure-callout": "Caixa de falha",
+    "insert-danger-callout": "Caixa de perigo",
+    "insert-bug-callout": "Caixa de erro",
+    "insert-example-callout": "Caixa de exemplo",
+    "insert-quote-callout": "Caixa de cita\xE7\xE3o",
+    "insert-tag": "Etiqueta",
+    "insert-math": "Bloco de f\xF3rmula",
+    "insert-quote": "Cita\xE7\xE3o",
+    "insert-embed": "Conte\xFAdo incorporado",
+    "bookmark": "Favorito da web",
+    "insert-code": "Bloco de c\xF3digo",
+    "insert-divide": "Linha horizontal",
+    "insert-table": "Tabela"
+  },
+  searchAliases: {
+    "insert-todo": ["Caixa de sele\xE7\xE3o", "Checklist"],
+    "insert-tag": ["Tag"]
+  }
+};
+
+// src/i18n/ru.ts
+var ru = {
+  messages: {
+    paragraphIndentName: "\u0410\u0431\u0437\u0430\u0446\u043D\u044B\u0439 \u043E\u0442\u0441\u0442\u0443\u043F",
+    insertSpecialCharacters: "\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0441\u043F\u0435\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B",
+    indentCharacters: "\u0421\u0438\u043C\u0432\u043E\u043B\u044B \u043E\u0442\u0441\u0442\u0443\u043F\u0430 (\u0434\u0432\u0430 \u043F\u0440\u043E\u0431\u0435\u043B\u0430 \u0432 \u0448\u0438\u0440\u0438\u043D\u0443)",
+    fullWidthSpace: "\u041F\u043E\u043B\u043D\u043E\u0448\u0438\u0440\u0438\u043D\u043D\u044B\u0439 \u043F\u0440\u043E\u0431\u0435\u043B",
+    tabCharacter: "\u0421\u0438\u043C\u0432\u043E\u043B \u0442\u0430\u0431\u0443\u043B\u044F\u0446\u0438\u0438",
+    nonBreakingSpace: "\u041D\u0435\u0440\u0430\u0437\u0440\u044B\u0432\u043D\u044B\u0439 \u043F\u0440\u043E\u0431\u0435\u043B",
+    customCommandCharactersPresent: "\u0421\u043F\u0435\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B \u0432 \u0442\u0435\u043A\u0441\u0442\u0435: {characters}",
+    customCommandIntro: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u0438 \u0442\u0435\u043A\u0441\u0442 \u0434\u043B\u044F \u043F\u043E\u0432\u0442\u043E\u0440\u043D\u043E\u0433\u043E \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u043D\u0438\u044F, \u0437\u0430\u0442\u0435\u043C \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443. \u0412 \u0437\u0430\u043C\u0435\u0442\u043A\u0435 \u0432\u0432\u0435\u0434\u0438\u0442\u0435 / \u0438 \u043D\u0430\u0439\u0434\u0438\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u0443 \u043F\u043E \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u044E, \u0447\u0442\u043E\u0431\u044B \u0432\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0442\u0435\u043A\u0441\u0442 \u0432 \u043F\u043E\u0437\u0438\u0446\u0438\u0438 \u043A\u0443\u0440\u0441\u043E\u0440\u0430 \u0441 \u0441\u043E\u0445\u0440\u0430\u043D\u0435\u043D\u0438\u0435\u043C \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432 \u0438 \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u043E\u0432 \u0441\u0442\u0440\u043E\u043A.",
+    insertAtCursor: "\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C \xAB{command}\xBB \u0432 \u043F\u043E\u0437\u0438\u0446\u0438\u044E \u043A\u0443\u0440\u0441\u043E\u0440\u0430",
+    insertAtCursorAction: "\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0432 \u043F\u043E\u0437\u0438\u0446\u0438\u044E \u043A\u0443\u0440\u0441\u043E\u0440\u0430",
+    addCustomCommand: "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0443\u044E \u043A\u043E\u043C\u0430\u043D\u0434\u0443",
+    editCustomCommandTitle: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0443\u044E \u043A\u043E\u043C\u0430\u043D\u0434\u0443",
+    editCustomCommand: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \xAB{command}\xBB",
+    customCommandName: "\u041D\u0430\u0437\u0432\u0430\u043D\u0438\u0435",
+    customCommandText: "\u0422\u0435\u043A\u0441\u0442 \u0434\u043B\u044F \u0432\u0441\u0442\u0430\u0432\u043A\u0438",
+    deleteCustomCommand: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C",
+    deleteNamedCustomCommand: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \xAB{command}\xBB",
+    confirmCustomCommandDelete: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0443\u044E \u043A\u043E\u043C\u0430\u043D\u0434\u0443 \xAB{command}\xBB?",
+    cancel: "\u041E\u0442\u043C\u0435\u043D\u0430",
+    customCommandNameRequired: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u044B.",
+    customCommandTextRequired: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0435\u043A\u0441\u0442 \u0434\u043B\u044F \u0432\u0441\u0442\u0430\u0432\u043A\u0438.",
+    customCommandDuplicate: "\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u0430\u044F \u043A\u043E\u043C\u0430\u043D\u0434\u0430 \u0441 \u0442\u0430\u043A\u0438\u043C \u043D\u0430\u0437\u0432\u0430\u043D\u0438\u0435\u043C \u0443\u0436\u0435 \u0435\u0441\u0442\u044C.",
+    customCommandDeleteBlocked: "\u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u043F\u043E\u043A\u0430\u0436\u0438\u0442\u0435 \u0434\u0440\u0443\u0433\u0443\u044E \u043A\u043E\u043C\u0430\u043D\u0434\u0443, \u0447\u0442\u043E\u0431\u044B \u0432\u0438\u0434\u0438\u043C\u044B\u043C\u0438 \u043E\u0441\u0442\u0430\u0432\u0430\u043B\u0438\u0441\u044C \u0445\u043E\u0442\u044F \u0431\u044B \u043F\u044F\u0442\u044C.",
+    customCommandSaveFailed: "\u041D\u0435 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C. \u041F\u043E\u043F\u0440\u043E\u0431\u0443\u0439\u0442\u0435 \u0441\u043D\u043E\u0432\u0430.",
+    insert: "\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C \xAB{command}\xBB",
+    insertBelow: "\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C \xAB{command}\xBB \u043D\u0438\u0436\u0435",
+    convertTo: "\u041F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C \u0432 \xAB{command}\xBB",
+    insertBelowAction: "\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u043D\u0438\u0436\u0435",
+    convertBlockAction: "\u041F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C \u0442\u0435\u043A\u0443\u0449\u0438\u0439 \u0431\u043B\u043E\u043A",
+    slashMenu: "\u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0438\u043B\u0438 \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u0435",
+    noMatches: "\u0421\u043E\u0432\u043F\u0430\u0434\u0435\u043D\u0438\u0439 \u043D\u0435\u0442. \u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0439\u0442\u0435 \u0432\u0432\u043E\u0434 \u0438\u043B\u0438 \u0438\u0441\u043F\u0440\u0430\u0432\u044C\u0442\u0435 \u0437\u0430\u043F\u0440\u043E\u0441 \u043A\u043B\u0430\u0432\u0438\u0448\u0435\u0439 Backspace.",
+    unsupportedConversion: "\u042D\u0442\u043E\u0442 \u0431\u043B\u043E\u043A \u043D\u0435\u043B\u044C\u0437\u044F \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C.",
+    multilineBlock: "\u041C\u043D\u043E\u0433\u043E\u0441\u0442\u0440\u043E\u0447\u043D\u044B\u0435 \u0430\u0431\u0437\u0430\u0446\u044B \u0438 \u043F\u0443\u043D\u043A\u0442\u044B \u0441\u043F\u0438\u0441\u043A\u0430 \u043D\u0435\u043B\u044C\u0437\u044F \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C.",
+    listWithContinuation: "\u041F\u0443\u043D\u043A\u0442\u044B \u0441\u043F\u0438\u0441\u043A\u0430 \u0441 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u0438\u043C\u0438 \u0430\u0431\u0437\u0430\u0446\u0430\u043C\u0438 \u043D\u0435\u043B\u044C\u0437\u044F \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C.",
+    listWithChildren: "\u041F\u0443\u043D\u043A\u0442\u044B \u0441\u043F\u0438\u0441\u043A\u0430 \u0441 \u0432\u043B\u043E\u0436\u0435\u043D\u043D\u044B\u043C\u0438 \u0431\u043B\u043E\u043A\u0430\u043C\u0438 \u043D\u0435\u043B\u044C\u0437\u044F \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C.",
+    thematicBreak: "\u0413\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430\u043B\u044C\u043D\u044B\u0435 \u0440\u0430\u0437\u0434\u0435\u043B\u0438\u0442\u0435\u043B\u0438 \u043D\u0435\u043B\u044C\u0437\u044F \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C.",
+    insertUnsupported: "\u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0432 \u044D\u0442\u043E\u043C \u0431\u043B\u043E\u043A\u0435 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u0430.",
+    actionUnsupported: "\u042D\u0442\u043E \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u0437\u0434\u0435\u0441\u044C \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E.",
+    crossBlock: "\u0414\u043B\u044F \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u043D\u0438\u044F \u0432\u044B\u0434\u0435\u043B\u0438\u0442\u0435 \u0442\u0435\u043A\u0441\u0442 \u0432 \u043F\u0440\u0435\u0434\u0435\u043B\u0430\u0445 \u043E\u0434\u043D\u043E\u0433\u043E \u0431\u043B\u043E\u043A\u0430.",
+    selectionUnsupported: "\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E \u0434\u043B\u044F \u0442\u0435\u043A\u0443\u0449\u0435\u0433\u043E \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u044F.",
+    linkTargetChanged: "\u0417\u0430\u043C\u0435\u0442\u043A\u0430 \u0438\u043B\u0438 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0438\u0437\u043C\u0435\u043D\u0438\u043B\u0438\u0441\u044C. \u0427\u0442\u043E\u0431\u044B \u0434\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0441\u0441\u044B\u043B\u043A\u0443, \u0432\u044B\u0434\u0435\u043B\u0438\u0442\u0435 \u0442\u0435\u043A\u0441\u0442 \u0437\u0430\u043D\u043E\u0432\u043E.",
+    bookmarkTargetChanged: "\u0417\u0430\u043C\u0435\u0442\u043A\u0430 \u0438\u043B\u0438 \u043F\u043E\u043B\u043E\u0436\u0435\u043D\u0438\u0435 \u043A\u0443\u0440\u0441\u043E\u0440\u0430 \u0438\u0437\u043C\u0435\u043D\u0438\u043B\u0438\u0441\u044C. \u0412\u0441\u0442\u0430\u0432\u044C\u0442\u0435 \u0437\u0430\u043A\u043B\u0430\u0434\u043A\u0443 \u0437\u0430\u043D\u043E\u0432\u043E.",
+    selectionToolbar: "\u0424\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u043D\u043E\u0433\u043E \u0442\u0435\u043A\u0441\u0442\u0430",
+    convertBlockType: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0442\u0438\u043F \u0431\u043B\u043E\u043A\u0430",
+    unsupportedBlockType: "\u0422\u0438\u043F \u0431\u043B\u043E\u043A\u0430 \u043D\u0435 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442\u0441\u044F",
+    nestedListConversion: "\u0412\u043B\u043E\u0436\u0435\u043D\u043D\u044B\u0435 \u043F\u0443\u043D\u043A\u0442\u044B \u0441\u043F\u0438\u0441\u043A\u0430 \u043C\u043E\u0436\u043D\u043E \u043F\u0440\u0435\u043E\u0431\u0440\u0430\u0437\u043E\u0432\u0430\u0442\u044C \u0442\u043E\u043B\u044C\u043A\u043E \u0432 \u043F\u0443\u043D\u043A\u0442\u044B \u0434\u0440\u0443\u0433\u043E\u0433\u043E \u0442\u0438\u043F\u0430 \u0441\u043F\u0438\u0441\u043A\u0430.",
+    plainText: "\u041E\u0431\u044B\u0447\u043D\u044B\u0439 \u0442\u0435\u043A\u0441\u0442",
+    heading: "\u0417\u0430\u0433\u043E\u043B\u043E\u0432\u043E\u043A {level}",
+    toDoList: "\u0421\u043F\u0438\u0441\u043E\u043A \u0437\u0430\u0434\u0430\u0447",
+    bulletedList: "\u041C\u0430\u0440\u043A\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0441\u043F\u0438\u0441\u043E\u043A",
+    numberedList: "\u041D\u0443\u043C\u0435\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u0441\u043F\u0438\u0441\u043E\u043A",
+    highlight: "\u0412\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u0435 \u0446\u0432\u0435\u0442\u043E\u043C",
+    bold: "\u041F\u043E\u043B\u0443\u0436\u0438\u0440\u043D\u044B\u0439",
+    italic: "\u041A\u0443\u0440\u0441\u0438\u0432",
+    underline: "\u041F\u043E\u0434\u0447\u0451\u0440\u043A\u0438\u0432\u0430\u043D\u0438\u0435",
+    link: "\u0421\u0441\u044B\u043B\u043A\u0430",
+    strike: "\u0417\u0430\u0447\u0451\u0440\u043A\u0438\u0432\u0430\u043D\u0438\u0435",
+    code: "\u0412\u0441\u0442\u0440\u043E\u0435\u043D\u043D\u044B\u0439 \u043A\u043E\u0434",
+    math: "\u0412\u0441\u0442\u0440\u043E\u0435\u043D\u043D\u0430\u044F \u0444\u043E\u0440\u043C\u0443\u043B\u0430",
+    mixedFormat: "{format} (\u0441\u043C\u0435\u0448\u0430\u043D\u043D\u043E\u0435 \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435, \u043D\u0430\u0436\u043C\u0438\u0442\u0435 \u0434\u043B\u044F \u043F\u0440\u0438\u043C\u0435\u043D\u0435\u043D\u0438\u044F \u043A\u043E \u0432\u0441\u0435\u043C\u0443 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u044E)",
+    disabledFormat: "{format} (\u043D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E \u0434\u043B\u044F \u044D\u0442\u043E\u0433\u043E \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u044F)",
+    addBookmark: "\u0412\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0432\u0435\u0431-\u0437\u0430\u043A\u043B\u0430\u0434\u043A\u0443",
+    editLink: "\u0418\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0441\u0441\u044B\u043B\u043A\u0443",
+    addLink: "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0441\u0441\u044B\u043B\u043A\u0443",
+    invalidUrl: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0434\u043E\u043F\u0443\u0441\u0442\u0438\u043C\u044B\u0439 \u0430\u0434\u0440\u0435\u0441 \u0441\u0441\u044B\u043B\u043A\u0438.",
+    linkUrl: "\u0410\u0434\u0440\u0435\u0441 \u0441\u0441\u044B\u043B\u043A\u0438",
+    save: "\u0421\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u044C",
+    tableColumn: "\u0421\u0442\u043E\u043B\u0431\u0435\u0446 {number}",
+    projectCommunity: "\u041F\u0440\u0438\u0441\u043E\u0435\u0434\u0438\u043D\u044F\u0439\u0442\u0435\u0441\u044C",
+    shareFeedback: "\u041F\u043E\u0434\u0435\u043B\u0438\u0442\u044C\u0441\u044F \u043E\u0442\u0437\u044B\u0432\u043E\u043C",
+    starOnGitHub: "\u041F\u043E\u0441\u0442\u0430\u0432\u0438\u0442\u044C \u0437\u0432\u0435\u0437\u0434\u0443 \u043D\u0430 GitHub",
+    blankLineOnly: "\u041E\u0442\u043A\u0440\u044B\u0432\u0430\u0442\u044C \u0442\u043E\u043B\u044C\u043A\u043E \u043D\u0430 \u043F\u0443\u0441\u0442\u044B\u0445 \u0441\u0442\u0440\u043E\u043A\u0430\u0445",
+    blankLineOnlyDescription: "\u041C\u0435\u043D\u044E \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E \u043F\u0440\u0438 \u0432\u0432\u043E\u0434\u0435 / \u0432 \u043D\u0430\u0447\u0430\u043B\u0435 \u043F\u0443\u0441\u0442\u043E\u0439 \u0441\u0442\u0440\u043E\u043A\u0438.",
+    typingPlaceholder: "\u041F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430 \u043F\u0440\u0438 \u0432\u0432\u043E\u0434\u0435",
+    typingPlaceholderDescription: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442 \u043D\u0430 \u043F\u0443\u0441\u0442\u043E\u0439 \u0441\u0442\u0440\u043E\u043A\u0435 \u043F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0443 \u043E\u0431 \u043E\u0442\u043A\u0440\u044B\u0442\u0438\u0438 \u043C\u0435\u043D\u044E \u043A\u043B\u0430\u0432\u0438\u0448\u0435\u0439 /.",
+    emptyLineHint: "\u{1F4A1} \u0412\u0432\u0435\u0434\u0438\u0442\u0435 /, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043A\u0430\u0437\u0430\u0442\u044C \u043A\u043E\u043C\u0430\u043D\u0434\u044B\u2026",
+    selectionOptions: "\u041F\u0430\u043D\u0435\u043B\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F",
+    selectionOptionsDescription: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442 \u043F\u0430\u043D\u0435\u043B\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043F\u0440\u0438 \u0432\u044B\u0434\u0435\u043B\u0435\u043D\u0438\u0438 \u0442\u0435\u043A\u0441\u0442\u0430.",
+    selectionToolbarOrder: "\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u043A\u043D\u043E\u043F\u043E\u043A \u043D\u0430 \u043F\u0430\u043D\u0435\u043B\u0438 \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F",
+    resetToolbarOrder: "\u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C \u0438\u0441\u0445\u043E\u0434\u043D\u044B\u0439 \u043F\u043E\u0440\u044F\u0434\u043E\u043A",
+    commandsMenu: "\u041C\u0435\u043D\u044E \u043A\u043E\u043C\u0430\u043D\u0434",
+    editorPreferences: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0440\u0435\u0434\u0430\u043A\u0442\u043E\u0440\u0430",
+    visibleCommands: "\u0412 \u043C\u0435\u043D\u044E / \u043F\u043E\u043A\u0430\u0437\u0430\u043D\u043E {visible} \u0438\u0437 {total}",
+    backToSettings: "\u041D\u0430\u0437\u0430\u0434 \u043A \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0430\u043C",
+    findCommand: "\u041D\u0430\u0439\u0442\u0438 \u043A\u043E\u043C\u0430\u043D\u0434\u0443",
+    clearToReorder: "\u0417\u0434\u0435\u0441\u044C \u043C\u043E\u0436\u043D\u043E \u043C\u0435\u043D\u044F\u0442\u044C \u0432\u0438\u0434\u0438\u043C\u043E\u0441\u0442\u044C. \u041E\u0441\u0442\u0430\u0432\u044C\u0442\u0435 \u0432\u0438\u0434\u0438\u043C\u044B\u043C\u0438 \u0445\u043E\u0442\u044F \u0431\u044B \u043F\u044F\u0442\u044C \u043A\u043E\u043C\u0430\u043D\u0434. \u041E\u0447\u0438\u0441\u0442\u0438\u0442\u0435 \u043F\u043E\u0438\u0441\u043A, \u0447\u0442\u043E\u0431\u044B \u0438\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u043F\u043E\u0440\u044F\u0434\u043E\u043A.",
+    moveUp: "\u041F\u0435\u0440\u0435\u043C\u0435\u0441\u0442\u0438\u0442\u044C \xAB{command}\xBB \u0432\u0432\u0435\u0440\u0445",
+    moveDown: "\u041F\u0435\u0440\u0435\u043C\u0435\u0441\u0442\u0438\u0442\u044C \xAB{command}\xBB \u0432\u043D\u0438\u0437",
+    noCommandMatches: "\u041F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0438\u0445 \u043A\u043E\u043C\u0430\u043D\u0434 \u043D\u0435\u0442.",
+    commandsMenuDescription: "\u041F\u0435\u0440\u0435\u0442\u0430\u0441\u043A\u0438\u0432\u0430\u0439\u0442\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u044B \u0438\u043B\u0438 \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439\u0442\u0435 \u0441\u0442\u0440\u0435\u043B\u043A\u0438, \u0447\u0442\u043E\u0431\u044B \u043C\u0435\u043D\u044F\u0442\u044C \u043F\u043E\u0440\u044F\u0434\u043E\u043A \u0432 \u043C\u0435\u043D\u044E \u0438 \u0440\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442\u0430\u0445 \u043F\u043E\u0438\u0441\u043A\u0430. \u041E\u0441\u0442\u0430\u0432\u044C\u0442\u0435 \u0432 \u043C\u0435\u043D\u044E / \u0445\u043E\u0442\u044F \u0431\u044B \u043F\u044F\u0442\u044C \u043A\u043E\u043C\u0430\u043D\u0434. \u0421\u043A\u0440\u044B\u0442\u044B\u0435 \u043A\u043E\u043C\u0430\u043D\u0434\u044B \u043F\u043E-\u043F\u0440\u0435\u0436\u043D\u0435\u043C\u0443 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u0447\u0435\u0440\u0435\u0437 \u043F\u043E\u0438\u0441\u043A.",
+    showInInitialMenu: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u043F\u0440\u0438 \u043E\u0442\u043A\u0440\u044B\u0442\u0438\u0438 \u043C\u0435\u043D\u044E /",
+    toggleUnderline: "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0438\u043B\u0438 \u0443\u0431\u0440\u0430\u0442\u044C \u043F\u043E\u0434\u0447\u0451\u0440\u043A\u0438\u0432\u0430\u043D\u0438\u0435"
+  },
+  commands: {
+    "insert-note-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u0417\u0430\u043C\u0435\u0442\u043A\u0430\xBB",
+    "insert-abstract-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u041A\u0440\u0430\u0442\u043A\u043E\u0435 \u0441\u043E\u0434\u0435\u0440\u0436\u0430\u043D\u0438\u0435\xBB",
+    "insert-info-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u0418\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F\xBB",
+    "insert-todo-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u0417\u0430\u0434\u0430\u0447\u0430\xBB",
+    "insert-tip-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u0421\u043E\u0432\u0435\u0442\xBB",
+    "insert-success-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u0423\u0441\u043F\u0435\u0445\xBB",
+    "insert-question-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u0412\u043E\u043F\u0440\u043E\u0441\xBB",
+    "insert-warning-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u041F\u0440\u0435\u0434\u0443\u043F\u0440\u0435\u0436\u0434\u0435\u043D\u0438\u0435\xBB",
+    "insert-failure-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u041D\u0435\u0443\u0434\u0430\u0447\u0430\xBB",
+    "insert-danger-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u041E\u043F\u0430\u0441\u043D\u043E\u0441\u0442\u044C\xBB",
+    "insert-bug-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u041E\u0448\u0438\u0431\u043A\u0430\xBB",
+    "insert-example-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u041F\u0440\u0438\u043C\u0435\u0440\xBB",
+    "insert-quote-callout": "\u0412\u044B\u043D\u043E\u0441\u043A\u0430 \xAB\u0426\u0438\u0442\u0430\u0442\u0430\xBB",
+    "insert-tag": "\u0422\u0435\u0433",
+    "insert-math": "\u0411\u043B\u043E\u043A \u0444\u043E\u0440\u043C\u0443\u043B\u044B",
+    "insert-quote": "\u0426\u0438\u0442\u0430\u0442\u0430",
+    "insert-embed": "\u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0441\u043E\u0434\u0435\u0440\u0436\u0438\u043C\u043E\u0433\u043E",
+    "bookmark": "\u0412\u0435\u0431-\u0437\u0430\u043A\u043B\u0430\u0434\u043A\u0430",
+    "insert-code": "\u0411\u043B\u043E\u043A \u043A\u043E\u0434\u0430",
+    "insert-divide": "\u0413\u043E\u0440\u0438\u0437\u043E\u043D\u0442\u0430\u043B\u044C\u043D\u044B\u0439 \u0440\u0430\u0437\u0434\u0435\u043B\u0438\u0442\u0435\u043B\u044C",
+    "insert-table": "\u0422\u0430\u0431\u043B\u0438\u0446\u0430"
+  },
+  searchAliases: {
+    "insert-todo": ["\u0424\u043B\u0430\u0436\u043E\u043A", "\u0427\u0435\u043A\u0431\u043E\u043A\u0441"]
+  }
+};
+
+// src/i18n/zh.ts
+var zh = {
+  messages: {
+    paragraphIndentName: "\u6BB5\u843D\u7F29\u8FDB",
+    insertSpecialCharacters: "\u63D2\u5165\u7279\u6B8A\u5B57\u7B26",
+    indentCharacters: "\u7F29\u8FDB\u5B57\u7B26\uFF08\u4E24\u683C\uFF09",
+    fullWidthSpace: "\u5168\u89D2\u7A7A\u683C",
+    tabCharacter: "\u5236\u8868\u7B26\uFF08Tab\uFF09",
+    nonBreakingSpace: "\u4E0D\u6362\u884C\u7A7A\u683C",
+    customCommandCharactersPresent: "\u6587\u672C\u5305\u542B\uFF1A{characters}",
+    customCommandIntro: "\u586B\u5199\u547D\u4EE4\u540D\u79F0\u548C\u8981\u590D\u7528\u7684\u6587\u672C\u5E76\u4FDD\u5B58\u3002\u5728\u7B14\u8BB0\u4E2D\u8F93\u5165 / \u5E76\u641C\u7D22\u8BE5\u540D\u79F0\uFF0C\u5373\u53EF\u5728\u5149\u6807\u5904\u539F\u6837\u63D2\u5165\uFF0C\u4FDD\u7559\u7A7A\u683C\u548C\u6362\u884C\u3002",
+    insertAtCursor: "\u5728\u5149\u6807\u5904\u63D2\u5165{command}",
+    insertAtCursorAction: "\u5728\u5149\u6807\u5904\u63D2\u5165",
+    addCustomCommand: "\u6DFB\u52A0\u81EA\u5B9A\u4E49\u547D\u4EE4",
+    editCustomCommandTitle: "\u7F16\u8F91\u81EA\u5B9A\u4E49\u547D\u4EE4",
+    editCustomCommand: "\u7F16\u8F91{command}",
+    customCommandName: "\u540D\u79F0",
+    customCommandText: "\u63D2\u5165\u6587\u672C",
+    deleteCustomCommand: "\u5220\u9664",
+    deleteNamedCustomCommand: "\u5220\u9664{command}",
+    confirmCustomCommandDelete: "\u5220\u9664\u300C{command}\u300D\u8FD9\u6761\u81EA\u5B9A\u4E49\u547D\u4EE4\uFF1F",
+    cancel: "\u53D6\u6D88",
+    customCommandNameRequired: "\u8BF7\u8F93\u5165\u547D\u4EE4\u540D\u79F0\u3002",
+    customCommandTextRequired: "\u8BF7\u8F93\u5165\u8981\u63D2\u5165\u7684\u6587\u672C\u3002",
+    customCommandDuplicate: "\u5DF2\u6709\u540C\u540D\u7684\u81EA\u5B9A\u4E49\u547D\u4EE4\u3002",
+    customCommandDeleteBlocked: "\u8BF7\u5148\u663E\u793A\u53E6\u4E00\u6761\u547D\u4EE4\uFF0C\u81F3\u5C11\u4FDD\u7559 5 \u6761\u53EF\u89C1\u547D\u4EE4\u3002",
+    customCommandSaveFailed: "\u4FDD\u5B58\u5931\u8D25\uFF0C\u8BF7\u91CD\u8BD5\u3002",
+    insert: "\u63D2\u5165{command}",
+    insertBelow: "\u5728\u4E0B\u65B9\u63D2\u5165{command}",
+    convertTo: "\u8F6C\u6362\u4E3A{command}",
+    insertBelowAction: "\u5728\u4E0B\u65B9\u63D2\u5165",
+    convertBlockAction: "\u8F6C\u6362\u5F53\u524D\u5757",
+    slashMenu: "\u63D2\u5165\u6216\u8F6C\u6362",
+    noMatches: "\u6CA1\u6709\u5339\u914D\u9879\uFF0C\u7EE7\u7EED\u8F93\u5165\u6216\u9000\u683C\u91CD\u8BD5",
+    unsupportedConversion: "\u5F53\u524D\u5757\u6682\u4E0D\u652F\u6301\u6B64\u8F6C\u6362",
+    multilineBlock: "\u8DE8\u884C\u6BB5\u843D\u6216\u5217\u8868\u7EED\u884C\u6682\u4E0D\u652F\u6301\u8F6C\u6362",
+    listWithContinuation: "\u5305\u542B\u7EED\u6BB5\u7684\u5217\u8868\u9879\u6682\u4E0D\u652F\u6301\u8F6C\u6362",
+    listWithChildren: "\u5305\u542B\u5B50\u5757\u7684\u5217\u8868\u9879\u6682\u4E0D\u652F\u6301\u8F6C\u6362",
+    thematicBreak: "\u5206\u9694\u7EBF\u6682\u4E0D\u652F\u6301\u8F6C\u6362",
+    insertUnsupported: "\u6B64\u7ED3\u6784\u6682\u4E0D\u652F\u6301\u63D2\u5165",
+    actionUnsupported: "\u6B64\u4F4D\u7F6E\u6682\u4E0D\u652F\u6301\u8BE5\u64CD\u4F5C",
+    crossBlock: "\u8DE8\u5757\u9009\u533A\u6682\u4E0D\u652F\u6301\u8F6C\u6362",
+    selectionUnsupported: "\u9009\u533A\u5DF2\u5931\u6548\u6216\u6B64\u7ED3\u6784\u6682\u4E0D\u652F\u6301",
+    linkTargetChanged: "\u539F\u6587\u6863\u6216\u9009\u533A\u5DF2\u53D8\u5316\uFF0C\u8BF7\u91CD\u65B0\u9009\u62E9\u540E\u6DFB\u52A0\u94FE\u63A5",
+    bookmarkTargetChanged: "\u539F\u6587\u6863\u6216\u5149\u6807\u5DF2\u53D8\u5316\uFF0C\u4E66\u7B7E\u672A\u5199\u5165\uFF0C\u8BF7\u91CD\u65B0\u63D2\u5165",
+    selectionToolbar: "\u9009\u533A\u683C\u5F0F",
+    convertBlockType: "\u8F6C\u6362\u5757\u7C7B\u578B",
+    unsupportedBlockType: "\u5757\u7C7B\u578B\u6682\u4E0D\u652F\u6301",
+    nestedListConversion: "\u5D4C\u5957\u5217\u8868\u53EA\u652F\u6301\u5217\u8868\u7C7B\u578B\u4E92\u8F6C",
+    plainText: "\u666E\u901A\u6587\u672C",
+    heading: "\u6807\u9898 {level}",
+    toDoList: "\u5F85\u529E\u4E8B\u9879",
+    bulletedList: "\u9879\u76EE\u7B26\u53F7\u5217\u8868",
+    numberedList: "\u6709\u5E8F\u5217\u8868",
+    highlight: "\u9AD8\u4EAE",
+    bold: "\u52A0\u7C97",
+    italic: "\u659C\u4F53",
+    underline: "\u4E0B\u5212\u7EBF",
+    link: "\u94FE\u63A5",
+    strike: "\u5220\u9664\u7EBF",
+    code: "\u884C\u5185\u4EE3\u7801",
+    math: "\u884C\u5185\u516C\u5F0F",
+    mixedFormat: "{format}\uFF08\u6DF7\u5408\uFF0C\u70B9\u51FB\u7EDF\u4E00\u5E94\u7528\uFF09",
+    disabledFormat: "{format}\uFF08\u6B64\u9009\u533A\u6682\u4E0D\u652F\u6301\uFF09",
+    addBookmark: "\u63D2\u5165\u7F51\u9875\u4E66\u7B7E",
+    editLink: "\u7F16\u8F91\u94FE\u63A5",
+    addLink: "\u6DFB\u52A0\u94FE\u63A5",
+    invalidUrl: "\u8BF7\u8F93\u5165\u6709\u6548\u7684\u94FE\u63A5\u5730\u5740",
+    linkUrl: "\u94FE\u63A5\u5730\u5740",
+    save: "\u4FDD\u5B58",
+    tableColumn: "\u5217 {number}",
+    projectCommunity: "\u4E00\u8D77\u6539\u8FDB",
+    shareFeedback: "\u5EFA\u8BAE\u4E0E\u53CD\u9988",
+    starOnGitHub: "\u5728 GitHub \u70B9 Star",
+    blankLineOnly: "\u4EC5\u5728\u7A7A\u767D\u884C\u89E6\u53D1",
+    blankLineOnlyDescription: "\u4EC5\u5728\u7A7A\u767D\u884C\u5F00\u5934\u8F93\u5165 / \u65F6\u6253\u5F00\u547D\u4EE4\u83DC\u5355\u3002",
+    typingPlaceholder: "\u8F93\u5165\u63D0\u793A",
+    typingPlaceholderDescription: "\u5728\u7A7A\u767D\u884C\u663E\u793A\u8F93\u5165 / \u6253\u5F00\u547D\u4EE4\u83DC\u5355\u7684\u63D0\u793A\u3002",
+    emptyLineHint: "\u{1F4A1} \u8F93\u5165 / \u67E5\u770B\u66F4\u591A\u547D\u4EE4\u2026",
+    selectionOptions: "\u9009\u533A\u5DE5\u5177\u680F",
+    selectionOptionsDescription: "\u9009\u4E2D\u6587\u5B57\u65F6\u663E\u793A\u683C\u5F0F\u5DE5\u5177\u680F\u3002",
+    selectionToolbarOrder: "\u9009\u533A\u5DE5\u5177\u680F\u987A\u5E8F",
+    resetToolbarOrder: "\u6062\u590D\u9ED8\u8BA4\u987A\u5E8F",
+    commandsMenu: "\u547D\u4EE4\u83DC\u5355",
+    editorPreferences: "\u7F16\u8F91\u504F\u597D",
+    visibleCommands: "\u521D\u59CB / \u83DC\u5355\u663E\u793A {visible} / {total} \u9879",
+    backToSettings: "\u8FD4\u56DE\u8BBE\u7F6E",
+    findCommand: "\u67E5\u627E\u547D\u4EE4",
+    clearToReorder: "\u53EF\u5728\u8FD9\u91CC\u8C03\u6574\u53EF\u89C1\u6027\uFF0C\u81F3\u5C11\u4FDD\u7559 5 \u9879\u3002\u6E05\u7A7A\u641C\u7D22\u540E\u53EF\u6392\u5E8F\u3002",
+    moveUp: "\u4E0A\u79FB{command}",
+    moveDown: "\u4E0B\u79FB{command}",
+    noCommandMatches: "\u6CA1\u6709\u5339\u914D\u7684\u547D\u4EE4",
+    commandsMenuDescription: "\u62D6\u52A8\u624B\u67C4\u6216\u70B9\u51FB\u7BAD\u5934\u53EF\u8C03\u6574\u83DC\u5355\u548C\u641C\u7D22\u7ED3\u679C\u7684\u987A\u5E8F\u3002\u521D\u59CB / \u83DC\u5355\u81F3\u5C11\u663E\u793A 5 \u9879\uFF0C\u9690\u85CF\u7684\u547D\u4EE4\u4ECD\u53EF\u641C\u7D22\u3002",
+    showInInitialMenu: "\u5728\u521D\u59CB / \u83DC\u5355\u4E2D\u663E\u793A",
+    toggleUnderline: "\u6DFB\u52A0\u6216\u53D6\u6D88\u4E0B\u5212\u7EBF"
+  },
+  commands: {
+    "insert-note-callout": "\u7B14\u8BB0\u63D0\u793A\u5757",
+    "insert-abstract-callout": "\u6458\u8981\u63D0\u793A\u5757",
+    "insert-info-callout": "\u4FE1\u606F\u63D0\u793A\u5757",
+    "insert-todo-callout": "\u5F85\u529E\u63D0\u793A\u5757",
+    "insert-tip-callout": "\u6280\u5DE7\u63D0\u793A\u5757",
+    "insert-success-callout": "\u6210\u529F\u63D0\u793A\u5757",
+    "insert-question-callout": "\u95EE\u9898\u63D0\u793A\u5757",
+    "insert-warning-callout": "\u8B66\u544A\u63D0\u793A\u5757",
+    "insert-failure-callout": "\u5931\u8D25\u63D0\u793A\u5757",
+    "insert-danger-callout": "\u5371\u9669\u63D0\u793A\u5757",
+    "insert-bug-callout": "\u7F3A\u9677\u63D0\u793A\u5757",
+    "insert-example-callout": "\u793A\u4F8B\u63D0\u793A\u5757",
+    "insert-quote-callout": "\u5F15\u7528\u63D0\u793A\u5757",
+    "insert-tag": "\u6807\u7B7E",
+    "insert-math": "\u6570\u5B66\u516C\u5F0F\u5757",
+    "insert-quote": "\u5F15\u7528",
+    "insert-embed": "\u5D4C\u5165",
+    bookmark: "\u7F51\u9875\u4E66\u7B7E",
+    "insert-todo": "\u5F85\u529E",
+    "insert-code": "\u4EE3\u7801\u5757",
+    "insert-divide": "\u5206\u9694\u7EBF",
+    "insert-table": "\u8868\u683C"
+  },
+  searchAliases: {
+    "insert-text": ["\u6BB5\u843D"],
+    "insert-todo": ["\u4EFB\u52A1", "\u590D\u9009\u6846"],
+    "insert-bulletList": ["\u9879\u76EE\u7B26\u53F7", "\u65E0\u5E8F\u5217\u8868"],
+    "insert-numberList": ["\u7F16\u53F7", "\u7F16\u53F7\u5217\u8868"],
+    "insert-math": ["\u516C\u5F0F", "\u6570\u5B66"],
+    bookmark: ["\u4E66\u7B7E", "\u7F51\u9875"]
+  }
+};
+
+// src/i18n/zh-TW.ts
+var zhTW = {
+  messages: {
+    paragraphIndentName: "\u6BB5\u843D\u7E2E\u6392",
+    insertSpecialCharacters: "\u63D2\u5165\u7279\u6B8A\u5B57\u5143",
+    indentCharacters: "\u7E2E\u6392\u5B57\u5143\uFF08\u5169\u683C\uFF09",
+    fullWidthSpace: "\u5168\u5F62\u7A7A\u683C",
+    tabCharacter: "\u5B9A\u4F4D\u5B57\u5143\uFF08Tab\uFF09",
+    nonBreakingSpace: "\u4E0D\u63DB\u884C\u7A7A\u683C",
+    customCommandCharactersPresent: "\u6587\u5B57\u5305\u542B\uFF1A{characters}",
+    customCommandIntro: "\u586B\u5BEB\u6307\u4EE4\u540D\u7A31\u548C\u8981\u91CD\u8907\u4F7F\u7528\u7684\u6587\u5B57\u4E26\u5132\u5B58\u3002\u5728\u7B46\u8A18\u4E2D\u8F38\u5165 / \u4E26\u641C\u5C0B\u8A72\u540D\u7A31\uFF0C\u5373\u53EF\u5728\u6E38\u6A19\u8655\u63D2\u5165\u539F\u6587\uFF0C\u4FDD\u7559\u7A7A\u683C\u548C\u63DB\u884C\u3002",
+    insertAtCursor: "\u5728\u6E38\u6A19\u8655\u63D2\u5165{command}",
+    insertAtCursorAction: "\u5728\u6E38\u6A19\u8655\u63D2\u5165",
+    addCustomCommand: "\u65B0\u589E\u81EA\u8A02\u6307\u4EE4",
+    editCustomCommandTitle: "\u7DE8\u8F2F\u81EA\u8A02\u6307\u4EE4",
+    editCustomCommand: "\u7DE8\u8F2F{command}",
+    customCommandName: "\u540D\u7A31",
+    customCommandText: "\u63D2\u5165\u6587\u5B57",
+    deleteCustomCommand: "\u522A\u9664",
+    deleteNamedCustomCommand: "\u522A\u9664{command}",
+    confirmCustomCommandDelete: "\u522A\u9664\u300C{command}\u300D\u9019\u689D\u81EA\u8A02\u6307\u4EE4\uFF1F",
+    cancel: "\u53D6\u6D88",
+    customCommandNameRequired: "\u8ACB\u8F38\u5165\u6307\u4EE4\u540D\u7A31\u3002",
+    customCommandTextRequired: "\u8ACB\u8F38\u5165\u8981\u63D2\u5165\u7684\u6587\u5B57\u3002",
+    customCommandDuplicate: "\u5DF2\u6709\u540C\u540D\u7684\u81EA\u8A02\u6307\u4EE4\u3002",
+    customCommandDeleteBlocked: "\u8ACB\u5148\u986F\u793A\u53E6\u4E00\u689D\u6307\u4EE4\uFF0C\u81F3\u5C11\u4FDD\u7559 5 \u689D\u53EF\u898B\u6307\u4EE4\u3002",
+    customCommandSaveFailed: "\u5132\u5B58\u5931\u6557\uFF0C\u8ACB\u518D\u8A66\u4E00\u6B21\u3002",
+    insert: "\u63D2\u5165{command}",
+    insertBelow: "\u5728\u4E0B\u65B9\u63D2\u5165{command}",
+    convertTo: "\u8F49\u63DB\u70BA{command}",
+    insertBelowAction: "\u5728\u4E0B\u65B9\u63D2\u5165",
+    convertBlockAction: "\u8F49\u63DB\u76EE\u524D\u5340\u584A",
+    slashMenu: "\u63D2\u5165\u6216\u8F49\u63DB",
+    noMatches: "\u627E\u4E0D\u5230\u7B26\u5408\u7684\u9805\u76EE\uFF0C\u8ACB\u7E7C\u7E8C\u8F38\u5165\u6216\u6309\u9000\u683C\u9375\u4FEE\u6539",
+    unsupportedConversion: "\u6B64\u5340\u584A\u7121\u6CD5\u8F49\u63DB",
+    multilineBlock: "\u7121\u6CD5\u8F49\u63DB\u8DE8\u884C\u7684\u6BB5\u843D\u6216\u6E05\u55AE\u9805\u76EE",
+    listWithContinuation: "\u7121\u6CD5\u8F49\u63DB\u5305\u542B\u591A\u500B\u6BB5\u843D\u7684\u6E05\u55AE\u9805\u76EE",
+    listWithChildren: "\u7121\u6CD5\u8F49\u63DB\u5305\u542B\u5B50\u5340\u584A\u7684\u6E05\u55AE\u9805\u76EE",
+    thematicBreak: "\u7121\u6CD5\u8F49\u63DB\u6C34\u5E73\u5206\u9694\u7DDA",
+    insertUnsupported: "\u7121\u6CD5\u5728\u6B64\u5340\u584A\u63D2\u5165",
+    actionUnsupported: "\u6B64\u4F4D\u7F6E\u7121\u6CD5\u57F7\u884C\u6B64\u64CD\u4F5C",
+    crossBlock: "\u8ACB\u9078\u53D6\u540C\u4E00\u500B\u5340\u584A\u4E2D\u7684\u6587\u5B57\u518D\u8F49\u63DB",
+    selectionUnsupported: "\u6B64\u64CD\u4F5C\u7121\u6CD5\u5957\u7528\u65BC\u76EE\u524D\u9078\u53D6\u7BC4\u570D",
+    linkTargetChanged: "\u539F\u7B46\u8A18\u6216\u9078\u53D6\u7BC4\u570D\u5DF2\u8B8A\u66F4\uFF0C\u8ACB\u91CD\u65B0\u9078\u53D6\u6587\u5B57\u5F8C\u65B0\u589E\u9023\u7D50",
+    bookmarkTargetChanged: "\u539F\u7B46\u8A18\u6216\u6E38\u6A19\u4F4D\u7F6E\u5DF2\u8B8A\u66F4\uFF0C\u8ACB\u91CD\u65B0\u63D2\u5165\u66F8\u7C64",
+    selectionToolbar: "\u9078\u53D6\u7BC4\u570D\u683C\u5F0F",
+    convertBlockType: "\u8B8A\u66F4\u5340\u584A\u985E\u578B",
+    unsupportedBlockType: "\u4E0D\u652F\u63F4\u6B64\u5340\u584A\u985E\u578B",
+    nestedListConversion: "\u5DE2\u72C0\u6E05\u55AE\u9805\u76EE\u53EA\u80FD\u8F49\u63DB\u70BA\u5176\u4ED6\u6E05\u55AE\u985E\u578B",
+    plainText: "\u7D14\u6587\u5B57",
+    heading: "\u6A19\u984C {level}",
+    toDoList: "\u5F85\u8FA6\u4E8B\u9805",
+    bulletedList: "\u9805\u76EE\u7B26\u865F\u6E05\u55AE",
+    numberedList: "\u7DE8\u865F\u6E05\u55AE",
+    highlight: "\u9192\u76EE\u63D0\u793A",
+    bold: "\u7C97\u9AD4",
+    italic: "\u659C\u9AD4",
+    underline: "\u5E95\u7DDA",
+    link: "\u9023\u7D50",
+    strike: "\u522A\u9664\u7DDA",
+    code: "\u884C\u5167\u7A0B\u5F0F\u78BC",
+    math: "\u884C\u5167\u516C\u5F0F",
+    mixedFormat: "{format}\uFF08\u683C\u5F0F\u6DF7\u5408\uFF0C\u6309\u4E00\u4E0B\u4EE5\u5957\u7528\u81F3\u6574\u500B\u9078\u53D6\u7BC4\u570D\uFF09",
+    disabledFormat: "{format}\uFF08\u7121\u6CD5\u5957\u7528\u65BC\u76EE\u524D\u9078\u53D6\u7BC4\u570D\uFF09",
+    addBookmark: "\u63D2\u5165\u7DB2\u9801\u66F8\u7C64",
+    editLink: "\u7DE8\u8F2F\u9023\u7D50",
+    addLink: "\u65B0\u589E\u9023\u7D50",
+    invalidUrl: "\u8ACB\u8F38\u5165\u6709\u6548\u7684\u9023\u7D50\u7DB2\u5740",
+    linkUrl: "\u9023\u7D50\u7DB2\u5740",
+    save: "\u5132\u5B58",
+    tableColumn: "\u6B04 {number}",
+    projectCommunity: "\u4E00\u8D77\u6539\u9032",
+    shareFeedback: "\u5EFA\u8B70\u8207\u56DE\u994B",
+    starOnGitHub: "\u5728 GitHub \u52A0\u661F",
+    blankLineOnly: "\u50C5\u5728\u7A7A\u767D\u884C\u958B\u555F",
+    blankLineOnlyDescription: "\u50C5\u5728\u7A7A\u767D\u884C\u958B\u982D\u8F38\u5165 / \u6642\u958B\u555F\u9078\u55AE\u3002",
+    typingPlaceholder: "\u8F38\u5165\u63D0\u793A",
+    typingPlaceholderDescription: "\u5728\u7A7A\u767D\u884C\u986F\u793A\u4EE5 / \u958B\u555F\u9078\u55AE\u7684\u63D0\u793A\u3002",
+    emptyLineHint: "\u{1F4A1} \u8F38\u5165 / \u67E5\u770B\u66F4\u591A\u6307\u4EE4\u2026",
+    selectionOptions: "\u683C\u5F0F\u5DE5\u5177\u5217",
+    selectionOptionsDescription: "\u9078\u53D6\u6587\u5B57\u6642\u986F\u793A\u683C\u5F0F\u5DE5\u5177\u5217\u3002",
+    selectionToolbarOrder: "\u683C\u5F0F\u5DE5\u5177\u5217\u9806\u5E8F",
+    resetToolbarOrder: "\u9084\u539F\u9810\u8A2D\u9806\u5E8F",
+    commandsMenu: "\u6307\u4EE4\u9078\u55AE",
+    editorPreferences: "\u7DE8\u8F2F\u504F\u597D",
+    visibleCommands: "\u521D\u59CB / \u9078\u55AE\u986F\u793A {visible} / {total} \u9805",
+    backToSettings: "\u8FD4\u56DE\u8A2D\u5B9A",
+    findCommand: "\u5C0B\u627E\u6307\u4EE4",
+    clearToReorder: "\u53EF\u5728\u6B64\u8ABF\u6574\u986F\u793A\u9805\u76EE\uFF0C\u81F3\u5C11\u4FDD\u7559 5 \u9805\u3002\u6E05\u9664\u641C\u5C0B\u5F8C\u5373\u53EF\u6392\u5E8F\u3002",
+    moveUp: "\u4E0A\u79FB{command}",
+    moveDown: "\u4E0B\u79FB{command}",
+    noCommandMatches: "\u6C92\u6709\u7B26\u5408\u7684\u6307\u4EE4",
+    commandsMenuDescription: "\u62D6\u66F3\u628A\u624B\u6216\u9EDE\u9078\u7BAD\u982D\u5373\u53EF\u8ABF\u6574\u9078\u55AE\u8207\u641C\u5C0B\u7D50\u679C\u7684\u9806\u5E8F\u3002\u521D\u59CB / \u9078\u55AE\u81F3\u5C11\u986F\u793A 5 \u9805\uFF0C\u96B1\u85CF\u7684\u6307\u4EE4\u4ECD\u53EF\u641C\u5C0B\u3002",
+    showInInitialMenu: "\u986F\u793A\u65BC\u521D\u59CB / \u9078\u55AE",
+    toggleUnderline: "\u52A0\u4E0A\u6216\u79FB\u9664\u5E95\u7DDA"
+  },
+  commands: {
+    "insert-note-callout": "\u7B46\u8A18\u63D0\u793A\u5340\u584A",
+    "insert-abstract-callout": "\u6458\u8981\u63D0\u793A\u5340\u584A",
+    "insert-info-callout": "\u8CC7\u8A0A\u63D0\u793A\u5340\u584A",
+    "insert-todo-callout": "\u5F85\u8FA6\u63D0\u793A\u5340\u584A",
+    "insert-tip-callout": "\u6280\u5DE7\u63D0\u793A\u5340\u584A",
+    "insert-success-callout": "\u6210\u529F\u63D0\u793A\u5340\u584A",
+    "insert-question-callout": "\u554F\u984C\u63D0\u793A\u5340\u584A",
+    "insert-warning-callout": "\u8B66\u544A\u63D0\u793A\u5340\u584A",
+    "insert-failure-callout": "\u5931\u6557\u63D0\u793A\u5340\u584A",
+    "insert-danger-callout": "\u5371\u96AA\u63D0\u793A\u5340\u584A",
+    "insert-bug-callout": "\u932F\u8AA4\u63D0\u793A\u5340\u584A",
+    "insert-example-callout": "\u7BC4\u4F8B\u63D0\u793A\u5340\u584A",
+    "insert-quote-callout": "\u5F15\u7528\u63D0\u793A\u5340\u584A",
+    "insert-tag": "\u6A19\u7C64",
+    "insert-math": "\u6578\u5B78\u516C\u5F0F\u5340\u584A",
+    "insert-quote": "\u5F15\u7528",
+    "insert-embed": "\u5D4C\u5165",
+    "bookmark": "\u7DB2\u9801\u66F8\u7C64",
+    "insert-code": "\u7A0B\u5F0F\u78BC\u5340\u584A",
+    "insert-divide": "\u5206\u9694\u7DDA",
+    "insert-table": "\u8868\u683C"
+  },
+  searchAliases: {
+    "insert-todo": ["\u6838\u53D6\u65B9\u584A", "\u52FE\u9078\u6846"]
+  }
+};
+
+// src/i18n/locales.ts
+var defaultLocale = {
+  id: "en",
+  messages: en,
+  commands: { "insert-code": "Code Block", bookmark: "Link Bookmark" },
+  alwaysSearchable: true,
+  searchAliases: {
+    "insert-text": ["text", "paragraph"],
+    "insert-todo": ["todo", "task", "checkbox"],
+    "insert-bulletList": ["bullet", "list"],
+    "insert-numberList": ["number", "ordered", "list"],
+    "insert-code": ["codeblock"],
+    "insert-math": ["math", "equation"],
+    "insert-divide": ["divider", "horizontal rule"],
+    "insert-heading1": ["h1"],
+    "insert-heading2": ["h2"],
+    "insert-heading3": ["h3"],
+    "insert-heading4": ["h4"],
+    "insert-heading5": ["h5"],
+    "insert-heading6": ["h6"]
+  }
+};
+var locales = [
+  defaultLocale,
+  { id: "de", ...de },
+  { id: "es", ...es },
+  { id: "fr", ...fr },
+  { id: "it", ...it },
+  { id: "ja", ...ja },
+  { id: "ko", ...ko },
+  { id: "pt-BR", ...ptBR, aliases: ["pt"] },
+  { id: "ru", ...ru },
+  { id: "zh", ...zh, aliases: ["zh-Hans"], alwaysSearchable: true },
+  { id: "zh-TW", ...zhTW, aliases: ["zh-Hant", "zh-HK", "zh-MO"] }
+];
+function normalizeLanguageCode(code) {
+  return code.trim().toLowerCase().replace(/_/g, "-");
 }
-var R_SPACE = /\s+/g;
-function toggleClass(el, name, state) {
-  if (el && name) {
-    if (el.classList) {
-      el.classList[state ? "add" : "remove"](name);
-    } else {
-      var className = (" " + el.className + " ").replace(R_SPACE, " ").replace(" " + name + " ", " ");
-      el.className = (className + (state ? " " + name : "")).replace(R_SPACE, " ");
-    }
+var localeByCode = /* @__PURE__ */ new Map();
+var _a;
+for (const locale of locales) {
+  for (const code of [locale.id, ...(_a = locale.aliases) != null ? _a : []]) {
+    localeByCode.set(normalizeLanguageCode(code), locale);
   }
 }
-function css(el, prop, val) {
-  var style = el && el.style;
-  if (style) {
-    if (val === void 0) {
-      if (document.defaultView && document.defaultView.getComputedStyle) {
-        val = document.defaultView.getComputedStyle(el, "");
-      } else if (el.currentStyle) {
-        val = el.currentStyle;
-      }
-      return prop === void 0 ? val : val[prop];
-    } else {
-      if (!(prop in style) && prop.indexOf("webkit") === -1) {
-        prop = "-webkit-" + prop;
-      }
-      style[prop] = val + (typeof val === "string" ? "" : "px");
-    }
+var alwaysSearchableLocales = locales.filter((locale) => locale.alwaysSearchable);
+function resolveLocale(languageCode) {
+  const parts = normalizeLanguageCode(languageCode).split("-");
+  while (parts.length) {
+    const locale = localeByCode.get(parts.join("-"));
+    if (locale)
+      return locale;
+    parts.pop();
+  }
+  return defaultLocale;
+}
+
+// src/i18n.ts
+function hostLanguage() {
+  var _a2;
+  if (typeof import_obsidian2.getLanguage === "function")
+    return (0, import_obsidian2.getLanguage)() || "";
+  try {
+    return typeof window === "undefined" ? "" : ((_a2 = window.localStorage) == null ? void 0 : _a2.getItem("language")) || "";
+  } catch (e) {
+    return "";
   }
 }
-function matrix(el, selfOnly) {
-  var appliedTransforms = "";
-  if (typeof el === "string") {
-    appliedTransforms = el;
-  } else {
-    do {
-      var transform = css(el, "transform");
-      if (transform && transform !== "none") {
-        appliedTransforms = transform + " " + appliedTransforms;
-      }
-    } while (!selfOnly && (el = el.parentNode));
-  }
-  var matrixFn = window.DOMMatrix || window.WebKitCSSMatrix || window.CSSMatrix || window.MSCSSMatrix;
-  return matrixFn && new matrixFn(appliedTransforms);
+function activeLocale() {
+  return resolveLocale(hostLanguage());
 }
-function find(ctx, tagName, iterator) {
-  if (ctx) {
-    var list = ctx.getElementsByTagName(tagName), i = 0, n = list.length;
-    if (iterator) {
-      for (; i < n; i++) {
-        iterator(list[i], i);
-      }
-    }
-    return list;
-  }
-  return [];
-}
-function getWindowScrollingElement() {
-  var scrollingElement = document.scrollingElement;
-  if (scrollingElement) {
-    return scrollingElement;
-  } else {
-    return document.documentElement;
-  }
-}
-function getRect(el, relativeToContainingBlock, relativeToNonStaticParent, undoScale, container) {
-  if (!el.getBoundingClientRect && el !== window)
-    return;
-  var elRect, top, left, bottom, right, height, width;
-  if (el !== window && el.parentNode && el !== getWindowScrollingElement()) {
-    elRect = el.getBoundingClientRect();
-    top = elRect.top;
-    left = elRect.left;
-    bottom = elRect.bottom;
-    right = elRect.right;
-    height = elRect.height;
-    width = elRect.width;
-  } else {
-    top = 0;
-    left = 0;
-    bottom = window.innerHeight;
-    right = window.innerWidth;
-    height = window.innerHeight;
-    width = window.innerWidth;
-  }
-  if ((relativeToContainingBlock || relativeToNonStaticParent) && el !== window) {
-    container = container || el.parentNode;
-    if (!IE11OrLess) {
-      do {
-        if (container && container.getBoundingClientRect && (css(container, "transform") !== "none" || relativeToNonStaticParent && css(container, "position") !== "static")) {
-          var containerRect = container.getBoundingClientRect();
-          top -= containerRect.top + parseInt(css(container, "border-top-width"));
-          left -= containerRect.left + parseInt(css(container, "border-left-width"));
-          bottom = top + elRect.height;
-          right = left + elRect.width;
-          break;
-        }
-      } while (container = container.parentNode);
-    }
-  }
-  if (undoScale && el !== window) {
-    var elMatrix = matrix(container || el), scaleX = elMatrix && elMatrix.a, scaleY = elMatrix && elMatrix.d;
-    if (elMatrix) {
-      top /= scaleY;
-      left /= scaleX;
-      width /= scaleX;
-      height /= scaleY;
-      bottom = top + height;
-      right = left + width;
-    }
-  }
-  return {
-    top,
-    left,
-    bottom,
-    right,
-    width,
-    height
-  };
-}
-function isScrolledPast(el, elSide, parentSide) {
-  var parent = getParentAutoScrollElement(el, true), elSideVal = getRect(el)[elSide];
-  while (parent) {
-    var parentSideVal = getRect(parent)[parentSide], visible = void 0;
-    if (parentSide === "top" || parentSide === "left") {
-      visible = elSideVal >= parentSideVal;
-    } else {
-      visible = elSideVal <= parentSideVal;
-    }
-    if (!visible)
-      return parent;
-    if (parent === getWindowScrollingElement())
-      break;
-    parent = getParentAutoScrollElement(parent, false);
-  }
-  return false;
-}
-function getChild(el, childNum, options, includeDragEl) {
-  var currentChild = 0, i = 0, children = el.children;
-  while (i < children.length) {
-    if (children[i].style.display !== "none" && children[i] !== Sortable.ghost && (includeDragEl || children[i] !== Sortable.dragged) && closest(children[i], options.draggable, el, false)) {
-      if (currentChild === childNum) {
-        return children[i];
-      }
-      currentChild++;
-    }
-    i++;
-  }
-  return null;
-}
-function lastChild(el, selector) {
-  var last = el.lastElementChild;
-  while (last && (last === Sortable.ghost || css(last, "display") === "none" || selector && !matches(last, selector))) {
-    last = last.previousElementSibling;
-  }
-  return last || null;
-}
-function index(el, selector) {
-  var index2 = 0;
-  if (!el || !el.parentNode) {
-    return -1;
-  }
-  while (el = el.previousElementSibling) {
-    if (el.nodeName.toUpperCase() !== "TEMPLATE" && el !== Sortable.clone && (!selector || matches(el, selector))) {
-      index2++;
-    }
-  }
-  return index2;
-}
-function getRelativeScrollOffset(el) {
-  var offsetLeft = 0, offsetTop = 0, winScroller = getWindowScrollingElement();
-  if (el) {
-    do {
-      var elMatrix = matrix(el), scaleX = elMatrix.a, scaleY = elMatrix.d;
-      offsetLeft += el.scrollLeft * scaleX;
-      offsetTop += el.scrollTop * scaleY;
-    } while (el !== winScroller && (el = el.parentNode));
-  }
-  return [offsetLeft, offsetTop];
-}
-function indexOfObject(arr, obj) {
-  for (var i in arr) {
-    if (!arr.hasOwnProperty(i))
-      continue;
-    for (var key in obj) {
-      if (obj.hasOwnProperty(key) && obj[key] === arr[i][key])
-        return Number(i);
-    }
-  }
-  return -1;
-}
-function getParentAutoScrollElement(el, includeSelf) {
-  if (!el || !el.getBoundingClientRect)
-    return getWindowScrollingElement();
-  var elem = el;
-  var gotSelf = false;
-  do {
-    if (elem.clientWidth < elem.scrollWidth || elem.clientHeight < elem.scrollHeight) {
-      var elemCSS = css(elem);
-      if (elem.clientWidth < elem.scrollWidth && (elemCSS.overflowX == "auto" || elemCSS.overflowX == "scroll") || elem.clientHeight < elem.scrollHeight && (elemCSS.overflowY == "auto" || elemCSS.overflowY == "scroll")) {
-        if (!elem.getBoundingClientRect || elem === document.body)
-          return getWindowScrollingElement();
-        if (gotSelf || includeSelf)
-          return elem;
-        gotSelf = true;
-      }
-    }
-  } while (elem = elem.parentNode);
-  return getWindowScrollingElement();
-}
-function extend(dst, src) {
-  if (dst && src) {
-    for (var key in src) {
-      if (src.hasOwnProperty(key)) {
-        dst[key] = src[key];
-      }
-    }
-  }
-  return dst;
-}
-function isRectEqual(rect1, rect2) {
-  return Math.round(rect1.top) === Math.round(rect2.top) && Math.round(rect1.left) === Math.round(rect2.left) && Math.round(rect1.height) === Math.round(rect2.height) && Math.round(rect1.width) === Math.round(rect2.width);
-}
-var _throttleTimeout;
-function throttle(callback, ms) {
-  return function() {
-    if (!_throttleTimeout) {
-      var args = arguments, _this = this;
-      if (args.length === 1) {
-        callback.call(_this, args[0]);
-      } else {
-        callback.apply(_this, args);
-      }
-      _throttleTimeout = setTimeout(function() {
-        _throttleTimeout = void 0;
-      }, ms);
-    }
-  };
-}
-function cancelThrottle() {
-  clearTimeout(_throttleTimeout);
-  _throttleTimeout = void 0;
-}
-function scrollBy(el, x, y) {
-  el.scrollLeft += x;
-  el.scrollTop += y;
-}
-function clone(el) {
-  var Polymer = window.Polymer;
-  var $ = window.jQuery || window.Zepto;
-  if (Polymer && Polymer.dom) {
-    return Polymer.dom(el).cloneNode(true);
-  } else if ($) {
-    return $(el).clone(true)[0];
-  } else {
-    return el.cloneNode(true);
-  }
-}
-function getChildContainingRectFromElement(container, options, ghostEl2) {
-  var rect = {};
-  Array.from(container.children).forEach(function(child) {
-    var _rect$left, _rect$top, _rect$right, _rect$bottom;
-    if (!closest(child, options.draggable, container, false) || child.animated || child === ghostEl2)
-      return;
-    var childRect = getRect(child);
-    rect.left = Math.min((_rect$left = rect.left) !== null && _rect$left !== void 0 ? _rect$left : Infinity, childRect.left);
-    rect.top = Math.min((_rect$top = rect.top) !== null && _rect$top !== void 0 ? _rect$top : Infinity, childRect.top);
-    rect.right = Math.max((_rect$right = rect.right) !== null && _rect$right !== void 0 ? _rect$right : -Infinity, childRect.right);
-    rect.bottom = Math.max((_rect$bottom = rect.bottom) !== null && _rect$bottom !== void 0 ? _rect$bottom : -Infinity, childRect.bottom);
+function formatMessage(locale, key, values = {}) {
+  var _a2;
+  const message = (_a2 = locale.messages[key]) != null ? _a2 : defaultLocale.messages[key];
+  return message.replace(/\{(\w+)\}/g, (match, name2) => {
+    var _a3;
+    return String((_a3 = values[name2]) != null ? _a3 : match);
   });
-  rect.width = rect.right - rect.left;
-  rect.height = rect.bottom - rect.top;
-  rect.x = rect.left;
-  rect.y = rect.top;
-  return rect;
 }
-var expando = "Sortable" + new Date().getTime();
-function AnimationStateManager() {
-  var animationStates = [], animationCallbackId;
-  return {
-    captureAnimationState: function captureAnimationState() {
-      animationStates = [];
-      if (!this.options.animation)
+function t(key, values) {
+  return formatMessage(activeLocale(), key, values);
+}
+var sharedLabels = sharedCommandMessages;
+function commandLabel(id, locale = activeLocale()) {
+  var _a2;
+  const label = locale.commands[id];
+  if (label)
+    return label;
+  const messageKey = sharedLabels[id];
+  if (messageKey)
+    return formatMessage(locale, messageKey);
+  if (id.startsWith("insert-heading"))
+    return formatMessage(locale, "heading", { level: id.slice(-1) });
+  return (_a2 = defaultLocale.commands[id]) != null ? _a2 : CMD_CONFIG[id].title;
+}
+function commandSearchTerms(id, locale) {
+  var _a2, _b;
+  const terms = [CMD_CONFIG[id].title];
+  const searchLocales = /* @__PURE__ */ new Set([locale, ...alwaysSearchableLocales]);
+  for (const searchLocale of searchLocales) {
+    terms.push(commandLabel(id, searchLocale), ...(_b = (_a2 = searchLocale.searchAliases) == null ? void 0 : _a2[id]) != null ? _b : []);
+  }
+  return terms;
+}
+function blockLabel(type) {
+  switch (type) {
+    case "text":
+      return t("plainText");
+    case "todo":
+      return t("toDoList");
+    case "bulletList":
+      return t("bulletedList");
+    case "numberList":
+      return t("numberedList");
+    default:
+      return t("heading", { level: type.slice(-1) });
+  }
+}
+
+// src/components/custom-command-modal.ts
+var import_obsidian3 = require("obsidian");
+var paragraphIndent = "\u200C\u3000\u3000";
+var fullWidthSpace = "\u3000";
+var characterPresets = [
+  { label: "indentCharacters", shortcutLabel: () => t("paragraphIndentName"), value: paragraphIndent },
+  { label: "fullWidthSpace", value: fullWidthSpace },
+  { label: "tabCharacter", shortcutLabel: () => "Tab", value: "	" },
+  { label: "nonBreakingSpace", value: "\xA0" }
+];
+var nextTextFieldId = 0;
+var CustomCommandModal = class extends import_obsidian3.Modal {
+  constructor(app, command, save, done) {
+    super(app);
+    this.command = command;
+    this.save = save;
+    this.done = done;
+  }
+  onOpen() {
+    var _a2, _b, _c, _d, _e;
+    this.modalEl.classList.add("ta-custom-command-dialog");
+    const form = this.contentEl.createDiv({ cls: "ta-custom-command-form" });
+    const header = form.createEl("header", { cls: "ta-custom-command-header" });
+    header.createEl("h2", { text: t(this.command ? "editCustomCommandTitle" : "addCustomCommand") });
+    header.createEl("p", { cls: "ta-custom-command-intro", text: t("customCommandIntro") });
+    const nameLabel = form.createEl("label", { text: t("customCommandName") });
+    const name2 = nameLabel.createEl("input", { attr: { type: "text" } });
+    name2.value = (_b = (_a2 = this.command) == null ? void 0 : _a2.name) != null ? _b : "";
+    const textField = form.createDiv({ cls: "ta-custom-command-text-field" });
+    const textTools = textField.createDiv({ cls: "ta-custom-command-text-tools" });
+    const textId = `ta-custom-command-text-${++nextTextFieldId}`;
+    const textLabel = textTools.createEl("label", { text: t("customCommandText"), attr: { for: textId } });
+    const shortcuts = textTools.createDiv({ cls: "ta-custom-command-character-shortcuts" });
+    const insertCharacters = textTools.createEl("button", {
+      text: t("insertSpecialCharacters"),
+      attr: { type: "button", "aria-haspopup": "menu", "aria-expanded": "false" }
+    });
+    insertCharacters.hidden = true;
+    (0, import_obsidian3.setIcon)(insertCharacters.createSpan({ attr: { "aria-hidden": "true" } }), "chevron-down");
+    const text = textField.createEl("textarea", { attr: { id: textId, rows: "4", spellcheck: "false" } });
+    text.value = (_d = (_c = this.command) == null ? void 0 : _c.text) != null ? _d : "";
+    const characterStatus = textField.createDiv({ cls: "ta-custom-command-character-status", attr: { role: "status" } });
+    const updateCharacterStatus = () => {
+      const withoutIndent = text.value.split(paragraphIndent).join("");
+      const labels = characterPresets.filter(({ value }) => (value === fullWidthSpace ? withoutIndent : text.value).includes(value)).map(({ label }) => t(label));
+      characterStatus.textContent = labels.length ? t("customCommandCharactersPresent", { characters: labels.join(" \xB7 ") }) : "";
+      characterStatus.hidden = !labels.length;
+    };
+    text.addEventListener("input", updateCharacterStatus);
+    const insertCharacter = (value) => {
+      const isIndent = value === paragraphIndent;
+      if (!isIndent || text.value !== paragraphIndent) {
+        text.setRangeText(value, text.selectionStart, text.selectionEnd, "end");
+      }
+      if (isIndent && !name2.value.trim())
+        name2.value = t("paragraphIndentName");
+      updateCharacterStatus();
+      text.focus();
+    };
+    const shortcutButtons = characterPresets.map((preset) => {
+      const label = t(preset.label);
+      const button = shortcuts.createEl("button", {
+        text: "shortcutLabel" in preset ? preset.shortcutLabel() : label,
+        attr: { type: "button", title: label }
+      });
+      button.onclick = () => insertCharacter(preset.value);
+      return button;
+    });
+    insertCharacters.onclick = (event) => {
+      var _a3, _b2;
+      if (this.characterMenu) {
+        this.characterMenu.hide();
         return;
-      var children = [].slice.call(this.el.children);
-      children.forEach(function(child) {
-        if (css(child, "display") === "none" || child === Sortable.ghost)
+      }
+      const menu = new import_obsidian3.Menu();
+      this.characterMenu = menu;
+      (_a3 = menu.setNoIcon) == null ? void 0 : _a3.call(menu);
+      (_b2 = menu.setParentElement) == null ? void 0 : _b2.call(menu, insertCharacters);
+      for (const { label, value } of characterPresets) {
+        menu.addItem((item) => item.setTitle(t(label)).onClick(() => insertCharacter(value)));
+      }
+      menu.onHide(() => {
+        if (this.characterMenu !== menu)
           return;
-        animationStates.push({
-          target: child,
-          rect: getRect(child)
-        });
-        var fromRect = _objectSpread2({}, animationStates[animationStates.length - 1].rect);
-        if (child.thisAnimationDuration) {
-          var childMatrix = matrix(child, true);
-          if (childMatrix) {
-            fromRect.top -= childMatrix.f;
-            fromRect.left -= childMatrix.e;
-          }
-        }
-        child.fromRect = fromRect;
+        this.characterMenu = void 0;
+        insertCharacters.setAttribute("aria-expanded", "false");
       });
-    },
-    addAnimationState: function addAnimationState(state) {
-      animationStates.push(state);
-    },
-    removeAnimationState: function removeAnimationState(target) {
-      animationStates.splice(indexOfObject(animationStates, {
-        target
-      }), 1);
-    },
-    animateAll: function animateAll(callback) {
-      var _this = this;
-      if (!this.options.animation) {
-        clearTimeout(animationCallbackId);
-        if (typeof callback === "function")
-          callback();
-        return;
-      }
-      var animating = false, animationTime = 0;
-      animationStates.forEach(function(state) {
-        var time = 0, target = state.target, fromRect = target.fromRect, toRect = getRect(target), prevFromRect = target.prevFromRect, prevToRect = target.prevToRect, animatingRect = state.rect, targetMatrix = matrix(target, true);
-        if (targetMatrix) {
-          toRect.top -= targetMatrix.f;
-          toRect.left -= targetMatrix.e;
-        }
-        target.toRect = toRect;
-        if (target.thisAnimationDuration) {
-          if (isRectEqual(prevFromRect, toRect) && !isRectEqual(fromRect, toRect) && // Make sure animatingRect is on line between toRect & fromRect
-          (animatingRect.top - toRect.top) / (animatingRect.left - toRect.left) === (fromRect.top - toRect.top) / (fromRect.left - toRect.left)) {
-            time = calculateRealTime(animatingRect, prevFromRect, prevToRect, _this.options);
-          }
-        }
-        if (!isRectEqual(toRect, fromRect)) {
-          target.prevFromRect = fromRect;
-          target.prevToRect = toRect;
-          if (!time) {
-            time = _this.options.animation;
-          }
-          _this.animate(target, animatingRect, toRect, time);
-        }
-        if (time) {
-          animating = true;
-          animationTime = Math.max(animationTime, time);
-          clearTimeout(target.animationResetTimer);
-          target.animationResetTimer = setTimeout(function() {
-            target.animationTime = 0;
-            target.prevFromRect = null;
-            target.fromRect = null;
-            target.prevToRect = null;
-            target.thisAnimationDuration = null;
-          }, time);
-          target.thisAnimationDuration = time;
-        }
-      });
-      clearTimeout(animationCallbackId);
-      if (!animating) {
-        if (typeof callback === "function")
-          callback();
+      const { left, bottom } = insertCharacters.getBoundingClientRect();
+      insertCharacters.setAttribute("aria-expanded", "true");
+      if (typeof menu.showAtPosition === "function") {
+        menu.showAtPosition({ x: left, y: bottom }, insertCharacters.ownerDocument);
       } else {
-        animationCallbackId = setTimeout(function() {
-          if (typeof callback === "function")
-            callback();
-        }, animationTime);
-      }
-      animationStates = [];
-    },
-    animate: function animate(target, currentRect, toRect, duration) {
-      if (duration) {
-        css(target, "transition", "");
-        css(target, "transform", "");
-        var elMatrix = matrix(this.el), scaleX = elMatrix && elMatrix.a, scaleY = elMatrix && elMatrix.d, translateX = (currentRect.left - toRect.left) / (scaleX || 1), translateY = (currentRect.top - toRect.top) / (scaleY || 1);
-        target.animatingX = !!translateX;
-        target.animatingY = !!translateY;
-        css(target, "transform", "translate3d(" + translateX + "px," + translateY + "px,0)");
-        this.forRepaintDummy = repaint(target);
-        css(target, "transition", "transform " + duration + "ms" + (this.options.easing ? " " + this.options.easing : ""));
-        css(target, "transform", "translate3d(0,0,0)");
-        typeof target.animated === "number" && clearTimeout(target.animated);
-        target.animated = setTimeout(function() {
-          css(target, "transition", "");
-          css(target, "transform", "");
-          target.animated = false;
-          target.animatingX = false;
-          target.animatingY = false;
-        }, duration);
-      }
-    }
-  };
-}
-function repaint(target) {
-  return target.offsetWidth;
-}
-function calculateRealTime(animatingRect, fromRect, toRect, options) {
-  return Math.sqrt(Math.pow(fromRect.top - animatingRect.top, 2) + Math.pow(fromRect.left - animatingRect.left, 2)) / Math.sqrt(Math.pow(fromRect.top - toRect.top, 2) + Math.pow(fromRect.left - toRect.left, 2)) * options.animation;
-}
-var plugins = [];
-var defaults = {
-  initializeByDefault: true
-};
-var PluginManager = {
-  mount: function mount(plugin) {
-    for (var option2 in defaults) {
-      if (defaults.hasOwnProperty(option2) && !(option2 in plugin)) {
-        plugin[option2] = defaults[option2];
-      }
-    }
-    plugins.forEach(function(p) {
-      if (p.pluginName === plugin.pluginName) {
-        throw "Sortable: Cannot mount plugin ".concat(plugin.pluginName, " more than once");
-      }
-    });
-    plugins.push(plugin);
-  },
-  pluginEvent: function pluginEvent(eventName, sortable, evt) {
-    var _this = this;
-    this.eventCanceled = false;
-    evt.cancel = function() {
-      _this.eventCanceled = true;
-    };
-    var eventNameGlobal = eventName + "Global";
-    plugins.forEach(function(plugin) {
-      if (!sortable[plugin.pluginName])
-        return;
-      if (sortable[plugin.pluginName][eventNameGlobal]) {
-        sortable[plugin.pluginName][eventNameGlobal](_objectSpread2({
-          sortable
-        }, evt));
-      }
-      if (sortable.options[plugin.pluginName] && sortable[plugin.pluginName][eventName]) {
-        sortable[plugin.pluginName][eventName](_objectSpread2({
-          sortable
-        }, evt));
-      }
-    });
-  },
-  initializePlugins: function initializePlugins(sortable, el, defaults2, options) {
-    plugins.forEach(function(plugin) {
-      var pluginName = plugin.pluginName;
-      if (!sortable.options[pluginName] && !plugin.initializeByDefault)
-        return;
-      var initialized = new plugin(sortable, el, sortable.options);
-      initialized.sortable = sortable;
-      initialized.options = sortable.options;
-      sortable[pluginName] = initialized;
-      _extends(defaults2, initialized.defaults);
-    });
-    for (var option2 in sortable.options) {
-      if (!sortable.options.hasOwnProperty(option2))
-        continue;
-      var modified = this.modifyOption(sortable, option2, sortable.options[option2]);
-      if (typeof modified !== "undefined") {
-        sortable.options[option2] = modified;
-      }
-    }
-  },
-  getEventProperties: function getEventProperties(name, sortable) {
-    var eventProperties = {};
-    plugins.forEach(function(plugin) {
-      if (typeof plugin.eventProperties !== "function")
-        return;
-      _extends(eventProperties, plugin.eventProperties.call(sortable[plugin.pluginName], name));
-    });
-    return eventProperties;
-  },
-  modifyOption: function modifyOption(sortable, name, value) {
-    var modifiedValue;
-    plugins.forEach(function(plugin) {
-      if (!sortable[plugin.pluginName])
-        return;
-      if (plugin.optionListeners && typeof plugin.optionListeners[name] === "function") {
-        modifiedValue = plugin.optionListeners[name].call(sortable[plugin.pluginName], value);
-      }
-    });
-    return modifiedValue;
-  }
-};
-function dispatchEvent(_ref) {
-  var sortable = _ref.sortable, rootEl2 = _ref.rootEl, name = _ref.name, targetEl = _ref.targetEl, cloneEl2 = _ref.cloneEl, toEl = _ref.toEl, fromEl = _ref.fromEl, oldIndex2 = _ref.oldIndex, newIndex2 = _ref.newIndex, oldDraggableIndex2 = _ref.oldDraggableIndex, newDraggableIndex2 = _ref.newDraggableIndex, originalEvent = _ref.originalEvent, putSortable2 = _ref.putSortable, extraEventProperties = _ref.extraEventProperties;
-  sortable = sortable || rootEl2 && rootEl2[expando];
-  if (!sortable)
-    return;
-  var evt, options = sortable.options, onName = "on" + name.charAt(0).toUpperCase() + name.substr(1);
-  if (window.CustomEvent && !IE11OrLess && !Edge) {
-    evt = new CustomEvent(name, {
-      bubbles: true,
-      cancelable: true
-    });
-  } else {
-    evt = document.createEvent("Event");
-    evt.initEvent(name, true, true);
-  }
-  evt.to = toEl || rootEl2;
-  evt.from = fromEl || rootEl2;
-  evt.item = targetEl || rootEl2;
-  evt.clone = cloneEl2;
-  evt.oldIndex = oldIndex2;
-  evt.newIndex = newIndex2;
-  evt.oldDraggableIndex = oldDraggableIndex2;
-  evt.newDraggableIndex = newDraggableIndex2;
-  evt.originalEvent = originalEvent;
-  evt.pullMode = putSortable2 ? putSortable2.lastPutMode : void 0;
-  var allEventProperties = _objectSpread2(_objectSpread2({}, extraEventProperties), PluginManager.getEventProperties(name, sortable));
-  for (var option2 in allEventProperties) {
-    evt[option2] = allEventProperties[option2];
-  }
-  if (rootEl2) {
-    rootEl2.dispatchEvent(evt);
-  }
-  if (options[onName]) {
-    options[onName].call(sortable, evt);
-  }
-}
-var _excluded = ["evt"];
-var pluginEvent2 = function pluginEvent3(eventName, sortable) {
-  var _ref = arguments.length > 2 && arguments[2] !== void 0 ? arguments[2] : {}, originalEvent = _ref.evt, data = _objectWithoutProperties(_ref, _excluded);
-  PluginManager.pluginEvent.bind(Sortable)(eventName, sortable, _objectSpread2({
-    dragEl,
-    parentEl,
-    ghostEl,
-    rootEl,
-    nextEl,
-    lastDownEl,
-    cloneEl,
-    cloneHidden,
-    dragStarted: moved,
-    putSortable,
-    activeSortable: Sortable.active,
-    originalEvent,
-    oldIndex,
-    oldDraggableIndex,
-    newIndex,
-    newDraggableIndex,
-    hideGhostForTarget: _hideGhostForTarget,
-    unhideGhostForTarget: _unhideGhostForTarget,
-    cloneNowHidden: function cloneNowHidden() {
-      cloneHidden = true;
-    },
-    cloneNowShown: function cloneNowShown() {
-      cloneHidden = false;
-    },
-    dispatchSortableEvent: function dispatchSortableEvent(name) {
-      _dispatchEvent({
-        sortable,
-        name,
-        originalEvent
-      });
-    }
-  }, data));
-};
-function _dispatchEvent(info) {
-  dispatchEvent(_objectSpread2({
-    putSortable,
-    cloneEl,
-    targetEl: dragEl,
-    rootEl,
-    oldIndex,
-    oldDraggableIndex,
-    newIndex,
-    newDraggableIndex
-  }, info));
-}
-var dragEl;
-var parentEl;
-var ghostEl;
-var rootEl;
-var nextEl;
-var lastDownEl;
-var cloneEl;
-var cloneHidden;
-var oldIndex;
-var newIndex;
-var oldDraggableIndex;
-var newDraggableIndex;
-var activeGroup;
-var putSortable;
-var awaitingDragStarted = false;
-var ignoreNextClick = false;
-var sortables = [];
-var tapEvt;
-var touchEvt;
-var lastDx;
-var lastDy;
-var tapDistanceLeft;
-var tapDistanceTop;
-var moved;
-var lastTarget;
-var lastDirection;
-var pastFirstInvertThresh = false;
-var isCircumstantialInvert = false;
-var targetMoveDistance;
-var ghostRelativeParent;
-var ghostRelativeParentInitialScroll = [];
-var _silent = false;
-var savedInputChecked = [];
-var documentExists = typeof document !== "undefined";
-var PositionGhostAbsolutely = IOS;
-var CSSFloatProperty = Edge || IE11OrLess ? "cssFloat" : "float";
-var supportDraggable = documentExists && !ChromeForAndroid && !IOS && "draggable" in document.createElement("div");
-var supportCssPointerEvents = function() {
-  if (!documentExists)
-    return;
-  if (IE11OrLess) {
-    return false;
-  }
-  var el = document.createElement("x");
-  el.style.cssText = "pointer-events:auto";
-  return el.style.pointerEvents === "auto";
-}();
-var _detectDirection = function _detectDirection2(el, options) {
-  var elCSS = css(el), elWidth = parseInt(elCSS.width) - parseInt(elCSS.paddingLeft) - parseInt(elCSS.paddingRight) - parseInt(elCSS.borderLeftWidth) - parseInt(elCSS.borderRightWidth), child1 = getChild(el, 0, options), child2 = getChild(el, 1, options), firstChildCSS = child1 && css(child1), secondChildCSS = child2 && css(child2), firstChildWidth = firstChildCSS && parseInt(firstChildCSS.marginLeft) + parseInt(firstChildCSS.marginRight) + getRect(child1).width, secondChildWidth = secondChildCSS && parseInt(secondChildCSS.marginLeft) + parseInt(secondChildCSS.marginRight) + getRect(child2).width;
-  if (elCSS.display === "flex") {
-    return elCSS.flexDirection === "column" || elCSS.flexDirection === "column-reverse" ? "vertical" : "horizontal";
-  }
-  if (elCSS.display === "grid") {
-    return elCSS.gridTemplateColumns.split(" ").length <= 1 ? "vertical" : "horizontal";
-  }
-  if (child1 && firstChildCSS["float"] && firstChildCSS["float"] !== "none") {
-    var touchingSideChild2 = firstChildCSS["float"] === "left" ? "left" : "right";
-    return child2 && (secondChildCSS.clear === "both" || secondChildCSS.clear === touchingSideChild2) ? "vertical" : "horizontal";
-  }
-  return child1 && (firstChildCSS.display === "block" || firstChildCSS.display === "flex" || firstChildCSS.display === "table" || firstChildCSS.display === "grid" || firstChildWidth >= elWidth && elCSS[CSSFloatProperty] === "none" || child2 && elCSS[CSSFloatProperty] === "none" && firstChildWidth + secondChildWidth > elWidth) ? "vertical" : "horizontal";
-};
-var _dragElInRowColumn = function _dragElInRowColumn2(dragRect, targetRect, vertical) {
-  var dragElS1Opp = vertical ? dragRect.left : dragRect.top, dragElS2Opp = vertical ? dragRect.right : dragRect.bottom, dragElOppLength = vertical ? dragRect.width : dragRect.height, targetS1Opp = vertical ? targetRect.left : targetRect.top, targetS2Opp = vertical ? targetRect.right : targetRect.bottom, targetOppLength = vertical ? targetRect.width : targetRect.height;
-  return dragElS1Opp === targetS1Opp || dragElS2Opp === targetS2Opp || dragElS1Opp + dragElOppLength / 2 === targetS1Opp + targetOppLength / 2;
-};
-var _detectNearestEmptySortable = function _detectNearestEmptySortable2(x, y) {
-  var ret;
-  sortables.some(function(sortable) {
-    var threshold = sortable[expando].options.emptyInsertThreshold;
-    if (!threshold || lastChild(sortable))
-      return;
-    var rect = getRect(sortable), insideHorizontally = x >= rect.left - threshold && x <= rect.right + threshold, insideVertically = y >= rect.top - threshold && y <= rect.bottom + threshold;
-    if (insideHorizontally && insideVertically) {
-      return ret = sortable;
-    }
-  });
-  return ret;
-};
-var _prepareGroup = function _prepareGroup2(options) {
-  function toFn(value, pull) {
-    return function(to, from, dragEl2, evt) {
-      var sameGroup = to.options.group.name && from.options.group.name && to.options.group.name === from.options.group.name;
-      if (value == null && (pull || sameGroup)) {
-        return true;
-      } else if (value == null || value === false) {
-        return false;
-      } else if (pull && value === "clone") {
-        return value;
-      } else if (typeof value === "function") {
-        return toFn(value(to, from, dragEl2, evt), pull)(to, from, dragEl2, evt);
-      } else {
-        var otherGroup = (pull ? to : from).options.group.name;
-        return value === true || typeof value === "string" && value === otherGroup || value.join && value.indexOf(otherGroup) > -1;
+        menu.showAtMouseEvent(event);
       }
     };
-  }
-  var group = {};
-  var originalGroup = options.group;
-  if (!originalGroup || _typeof(originalGroup) != "object") {
-    originalGroup = {
-      name: originalGroup
-    };
-  }
-  group.name = originalGroup.name;
-  group.checkPull = toFn(originalGroup.pull, true);
-  group.checkPut = toFn(originalGroup.put);
-  group.revertClone = originalGroup.revertClone;
-  options.group = group;
-};
-var _hideGhostForTarget = function _hideGhostForTarget2() {
-  if (!supportCssPointerEvents && ghostEl) {
-    css(ghostEl, "display", "none");
-  }
-};
-var _unhideGhostForTarget = function _unhideGhostForTarget2() {
-  if (!supportCssPointerEvents && ghostEl) {
-    css(ghostEl, "display", "");
-  }
-};
-if (documentExists && !ChromeForAndroid) {
-  document.addEventListener("click", function(evt) {
-    if (ignoreNextClick) {
-      evt.preventDefault();
-      evt.stopPropagation && evt.stopPropagation();
-      evt.stopImmediatePropagation && evt.stopImmediatePropagation();
-      ignoreNextClick = false;
-      return false;
-    }
-  }, true);
-}
-var nearestEmptyInsertDetectEvent = function nearestEmptyInsertDetectEvent2(evt) {
-  if (dragEl) {
-    evt = evt.touches ? evt.touches[0] : evt;
-    var nearest = _detectNearestEmptySortable(evt.clientX, evt.clientY);
-    if (nearest) {
-      var event = {};
-      for (var i in evt) {
-        if (evt.hasOwnProperty(i)) {
-          event[i] = evt[i];
-        }
-      }
-      event.target = event.rootEl = nearest;
-      event.preventDefault = void 0;
-      event.stopPropagation = void 0;
-      nearest[expando]._onDragOver(event);
-    }
-  }
-};
-var _checkOutsideTargetEl = function _checkOutsideTargetEl2(evt) {
-  if (dragEl) {
-    dragEl.parentNode[expando]._isOutsideThisEl(evt.target);
-  }
-};
-function Sortable(el, options) {
-  if (!(el && el.nodeType && el.nodeType === 1)) {
-    throw "Sortable: `el` must be an HTMLElement, not ".concat({}.toString.call(el));
-  }
-  this.el = el;
-  this.options = options = _extends({}, options);
-  el[expando] = this;
-  var defaults2 = {
-    group: null,
-    sort: true,
-    disabled: false,
-    store: null,
-    handle: null,
-    draggable: /^[uo]l$/i.test(el.nodeName) ? ">li" : ">*",
-    swapThreshold: 1,
-    // percentage; 0 <= x <= 1
-    invertSwap: false,
-    // invert always
-    invertedSwapThreshold: null,
-    // will be set to same as swapThreshold if default
-    removeCloneOnHide: true,
-    direction: function direction() {
-      return _detectDirection(el, this.options);
-    },
-    ghostClass: "sortable-ghost",
-    chosenClass: "sortable-chosen",
-    dragClass: "sortable-drag",
-    ignore: "a, img",
-    filter: null,
-    preventOnFilter: true,
-    animation: 0,
-    easing: null,
-    setData: function setData(dataTransfer, dragEl2) {
-      dataTransfer.setData("Text", dragEl2.textContent);
-    },
-    dropBubble: false,
-    dragoverBubble: false,
-    dataIdAttr: "data-id",
-    delay: 0,
-    delayOnTouchOnly: false,
-    touchStartThreshold: (Number.parseInt ? Number : window).parseInt(window.devicePixelRatio, 10) || 1,
-    forceFallback: false,
-    fallbackClass: "sortable-fallback",
-    fallbackOnBody: false,
-    fallbackTolerance: 0,
-    fallbackOffset: {
-      x: 0,
-      y: 0
-    },
-    supportPointer: Sortable.supportPointer !== false && "PointerEvent" in window && !Safari,
-    emptyInsertThreshold: 5
-  };
-  PluginManager.initializePlugins(this, el, defaults2);
-  for (var name in defaults2) {
-    !(name in options) && (options[name] = defaults2[name]);
-  }
-  _prepareGroup(options);
-  for (var fn in this) {
-    if (fn.charAt(0) === "_" && typeof this[fn] === "function") {
-      this[fn] = this[fn].bind(this);
-    }
-  }
-  this.nativeDraggable = options.forceFallback ? false : supportDraggable;
-  if (this.nativeDraggable) {
-    this.options.touchStartThreshold = 1;
-  }
-  if (options.supportPointer) {
-    on(el, "pointerdown", this._onTapStart);
-  } else {
-    on(el, "mousedown", this._onTapStart);
-    on(el, "touchstart", this._onTapStart);
-  }
-  if (this.nativeDraggable) {
-    on(el, "dragover", this);
-    on(el, "dragenter", this);
-  }
-  sortables.push(this.el);
-  options.store && options.store.get && this.sort(options.store.get(this) || []);
-  _extends(this, AnimationStateManager());
-}
-Sortable.prototype = /** @lends Sortable.prototype */
-{
-  constructor: Sortable,
-  _isOutsideThisEl: function _isOutsideThisEl(target) {
-    if (!this.el.contains(target) && target !== this.el) {
-      lastTarget = null;
-    }
-  },
-  _getDirection: function _getDirection(evt, target) {
-    return typeof this.options.direction === "function" ? this.options.direction.call(this, evt, target, dragEl) : this.options.direction;
-  },
-  _onTapStart: function _onTapStart(evt) {
-    if (!evt.cancelable)
-      return;
-    var _this = this, el = this.el, options = this.options, preventOnFilter = options.preventOnFilter, type = evt.type, touch = evt.touches && evt.touches[0] || evt.pointerType && evt.pointerType === "touch" && evt, target = (touch || evt).target, originalTarget = evt.target.shadowRoot && (evt.path && evt.path[0] || evt.composedPath && evt.composedPath()[0]) || target, filter = options.filter;
-    _saveInputCheckedState(el);
-    if (dragEl) {
-      return;
-    }
-    if (/mousedown|pointerdown/.test(type) && evt.button !== 0 || options.disabled) {
-      return;
-    }
-    if (originalTarget.isContentEditable) {
-      return;
-    }
-    if (!this.nativeDraggable && Safari && target && target.tagName.toUpperCase() === "SELECT") {
-      return;
-    }
-    target = closest(target, options.draggable, el, false);
-    if (target && target.animated) {
-      return;
-    }
-    if (lastDownEl === target) {
-      return;
-    }
-    oldIndex = index(target);
-    oldDraggableIndex = index(target, options.draggable);
-    if (typeof filter === "function") {
-      if (filter.call(this, evt, target, this)) {
-        _dispatchEvent({
-          sortable: _this,
-          rootEl: originalTarget,
-          name: "filter",
-          targetEl: target,
-          toEl: el,
-          fromEl: el
-        });
-        pluginEvent2("filter", _this, {
-          evt
-        });
-        preventOnFilter && evt.cancelable && evt.preventDefault();
-        return;
-      }
-    } else if (filter) {
-      filter = filter.split(",").some(function(criteria) {
-        criteria = closest(originalTarget, criteria.trim(), el, false);
-        if (criteria) {
-          _dispatchEvent({
-            sortable: _this,
-            rootEl: criteria,
-            name: "filter",
-            targetEl: target,
-            fromEl: el,
-            toEl: el
-          });
-          pluginEvent2("filter", _this, {
-            evt
-          });
-          return true;
-        }
-      });
-      if (filter) {
-        preventOnFilter && evt.cancelable && evt.preventDefault();
-        return;
-      }
-    }
-    if (options.handle && !closest(originalTarget, options.handle, el, false)) {
-      return;
-    }
-    this._prepareDragStart(evt, touch, target);
-  },
-  _prepareDragStart: function _prepareDragStart(evt, touch, target) {
-    var _this = this, el = _this.el, options = _this.options, ownerDocument = el.ownerDocument, dragStartFn;
-    if (target && !dragEl && target.parentNode === el) {
-      var dragRect = getRect(target);
-      rootEl = el;
-      dragEl = target;
-      parentEl = dragEl.parentNode;
-      nextEl = dragEl.nextSibling;
-      lastDownEl = target;
-      activeGroup = options.group;
-      Sortable.dragged = dragEl;
-      tapEvt = {
-        target: dragEl,
-        clientX: (touch || evt).clientX,
-        clientY: (touch || evt).clientY
+    const document = textTools.ownerDocument;
+    const hostWindow = document.defaultView;
+    if (hostWindow) {
+      const updateCharacterLayout = () => {
+        var _a3;
+        if (!textTools.clientWidth)
+          return;
+        shortcuts.hidden = false;
+        const gap = parseFloat(hostWindow.getComputedStyle(textTools).columnGap) || 0;
+        const requiredWidth = Math.ceil(textLabel.getBoundingClientRect().width + shortcuts.getBoundingClientRect().width + gap);
+        this.modalEl.style.setProperty("--ta-custom-command-toolbar-width", `${requiredWidth}px`);
+        const compact = textTools.clientWidth < Math.max(360, requiredWidth);
+        shortcuts.hidden = compact;
+        insertCharacters.hidden = !compact;
+        if (!compact)
+          (_a3 = this.characterMenu) == null ? void 0 : _a3.hide();
       };
-      tapDistanceLeft = tapEvt.clientX - dragRect.left;
-      tapDistanceTop = tapEvt.clientY - dragRect.top;
-      this._lastX = (touch || evt).clientX;
-      this._lastY = (touch || evt).clientY;
-      dragEl.style["will-change"] = "all";
-      dragStartFn = function dragStartFn2() {
-        pluginEvent2("delayEnded", _this, {
-          evt
-        });
-        if (Sortable.eventCanceled) {
-          _this._onDrop();
-          return;
-        }
-        _this._disableDelayedDragEvents();
-        if (!FireFox && _this.nativeDraggable) {
-          dragEl.draggable = true;
-        }
-        _this._triggerDragStart(evt, touch);
-        _dispatchEvent({
-          sortable: _this,
-          name: "choose",
-          originalEvent: evt
-        });
-        toggleClass(dragEl, options.chosenClass, true);
-      };
-      options.ignore.split(",").forEach(function(criteria) {
-        find(dragEl, criteria.trim(), _disableDraggable);
-      });
-      on(ownerDocument, "dragover", nearestEmptyInsertDetectEvent);
-      on(ownerDocument, "mousemove", nearestEmptyInsertDetectEvent);
-      on(ownerDocument, "touchmove", nearestEmptyInsertDetectEvent);
-      on(ownerDocument, "mouseup", _this._onDrop);
-      on(ownerDocument, "touchend", _this._onDrop);
-      on(ownerDocument, "touchcancel", _this._onDrop);
-      if (FireFox && this.nativeDraggable) {
-        this.options.touchStartThreshold = 4;
-        dragEl.draggable = true;
+      updateCharacterLayout();
+      if (hostWindow.ResizeObserver) {
+        this.characterToolsObserver = new hostWindow.ResizeObserver(updateCharacterLayout);
+        this.characterToolsObserver.observe(textTools);
       }
-      pluginEvent2("delayStart", this, {
-        evt
-      });
-      if (options.delay && (!options.delayOnTouchOnly || touch) && (!this.nativeDraggable || !(Edge || IE11OrLess))) {
-        if (Sortable.eventCanceled) {
-          this._onDrop();
-          return;
-        }
-        on(ownerDocument, "mouseup", _this._disableDelayedDrag);
-        on(ownerDocument, "touchend", _this._disableDelayedDrag);
-        on(ownerDocument, "touchcancel", _this._disableDelayedDrag);
-        on(ownerDocument, "mousemove", _this._delayedDragTouchMoveHandler);
-        on(ownerDocument, "touchmove", _this._delayedDragTouchMoveHandler);
-        options.supportPointer && on(ownerDocument, "pointermove", _this._delayedDragTouchMoveHandler);
-        _this._dragStartTimer = setTimeout(dragStartFn, options.delay);
-      } else {
-        dragStartFn();
-      }
+      void ((_e = document.fonts) == null ? void 0 : _e.ready.then(() => {
+        if (textTools.isConnected)
+          updateCharacterLayout();
+      }));
     }
-  },
-  _delayedDragTouchMoveHandler: function _delayedDragTouchMoveHandler(e) {
-    var touch = e.touches ? e.touches[0] : e;
-    if (Math.max(Math.abs(touch.clientX - this._lastX), Math.abs(touch.clientY - this._lastY)) >= Math.floor(this.options.touchStartThreshold / (this.nativeDraggable && window.devicePixelRatio || 1))) {
-      this._disableDelayedDrag();
-    }
-  },
-  _disableDelayedDrag: function _disableDelayedDrag() {
-    dragEl && _disableDraggable(dragEl);
-    clearTimeout(this._dragStartTimer);
-    this._disableDelayedDragEvents();
-  },
-  _disableDelayedDragEvents: function _disableDelayedDragEvents() {
-    var ownerDocument = this.el.ownerDocument;
-    off(ownerDocument, "mouseup", this._disableDelayedDrag);
-    off(ownerDocument, "touchend", this._disableDelayedDrag);
-    off(ownerDocument, "touchcancel", this._disableDelayedDrag);
-    off(ownerDocument, "mousemove", this._delayedDragTouchMoveHandler);
-    off(ownerDocument, "touchmove", this._delayedDragTouchMoveHandler);
-    off(ownerDocument, "pointermove", this._delayedDragTouchMoveHandler);
-  },
-  _triggerDragStart: function _triggerDragStart(evt, touch) {
-    touch = touch || evt.pointerType == "touch" && evt;
-    if (!this.nativeDraggable || touch) {
-      if (this.options.supportPointer) {
-        on(document, "pointermove", this._onTouchMove);
-      } else if (touch) {
-        on(document, "touchmove", this._onTouchMove);
-      } else {
-        on(document, "mousemove", this._onTouchMove);
-      }
-    } else {
-      on(dragEl, "dragend", this);
-      on(rootEl, "dragstart", this._onDragStart);
-    }
-    try {
-      if (document.selection) {
-        _nextTick(function() {
-          document.selection.empty();
-        });
-      } else {
-        window.getSelection().removeAllRanges();
-      }
-    } catch (err) {
-    }
-  },
-  _dragStarted: function _dragStarted(fallback, evt) {
-    awaitingDragStarted = false;
-    if (rootEl && dragEl) {
-      pluginEvent2("dragStarted", this, {
-        evt
-      });
-      if (this.nativeDraggable) {
-        on(document, "dragover", _checkOutsideTargetEl);
-      }
-      var options = this.options;
-      !fallback && toggleClass(dragEl, options.dragClass, false);
-      toggleClass(dragEl, options.ghostClass, true);
-      Sortable.active = this;
-      fallback && this._appendGhost();
-      _dispatchEvent({
-        sortable: this,
-        name: "start",
-        originalEvent: evt
-      });
-    } else {
-      this._nulling();
-    }
-  },
-  _emulateDragOver: function _emulateDragOver() {
-    if (touchEvt) {
-      this._lastX = touchEvt.clientX;
-      this._lastY = touchEvt.clientY;
-      _hideGhostForTarget();
-      var target = document.elementFromPoint(touchEvt.clientX, touchEvt.clientY);
-      var parent = target;
-      while (target && target.shadowRoot) {
-        target = target.shadowRoot.elementFromPoint(touchEvt.clientX, touchEvt.clientY);
-        if (target === parent)
-          break;
-        parent = target;
-      }
-      dragEl.parentNode[expando]._isOutsideThisEl(target);
-      if (parent) {
-        do {
-          if (parent[expando]) {
-            var inserted = void 0;
-            inserted = parent[expando]._onDragOver({
-              clientX: touchEvt.clientX,
-              clientY: touchEvt.clientY,
-              target,
-              rootEl: parent
-            });
-            if (inserted && !this.options.dragoverBubble) {
-              break;
-            }
-          }
-          target = parent;
-        } while (parent = parent.parentNode);
-      }
-      _unhideGhostForTarget();
-    }
-  },
-  _onTouchMove: function _onTouchMove(evt) {
-    if (tapEvt) {
-      var options = this.options, fallbackTolerance = options.fallbackTolerance, fallbackOffset = options.fallbackOffset, touch = evt.touches ? evt.touches[0] : evt, ghostMatrix = ghostEl && matrix(ghostEl, true), scaleX = ghostEl && ghostMatrix && ghostMatrix.a, scaleY = ghostEl && ghostMatrix && ghostMatrix.d, relativeScrollOffset = PositionGhostAbsolutely && ghostRelativeParent && getRelativeScrollOffset(ghostRelativeParent), dx = (touch.clientX - tapEvt.clientX + fallbackOffset.x) / (scaleX || 1) + (relativeScrollOffset ? relativeScrollOffset[0] - ghostRelativeParentInitialScroll[0] : 0) / (scaleX || 1), dy = (touch.clientY - tapEvt.clientY + fallbackOffset.y) / (scaleY || 1) + (relativeScrollOffset ? relativeScrollOffset[1] - ghostRelativeParentInitialScroll[1] : 0) / (scaleY || 1);
-      if (!Sortable.active && !awaitingDragStarted) {
-        if (fallbackTolerance && Math.max(Math.abs(touch.clientX - this._lastX), Math.abs(touch.clientY - this._lastY)) < fallbackTolerance) {
-          return;
-        }
-        this._onDragStart(evt, true);
-      }
-      if (ghostEl) {
-        if (ghostMatrix) {
-          ghostMatrix.e += dx - (lastDx || 0);
-          ghostMatrix.f += dy - (lastDy || 0);
-        } else {
-          ghostMatrix = {
-            a: 1,
-            b: 0,
-            c: 0,
-            d: 1,
-            e: dx,
-            f: dy
-          };
-        }
-        var cssMatrix = "matrix(".concat(ghostMatrix.a, ",").concat(ghostMatrix.b, ",").concat(ghostMatrix.c, ",").concat(ghostMatrix.d, ",").concat(ghostMatrix.e, ",").concat(ghostMatrix.f, ")");
-        css(ghostEl, "webkitTransform", cssMatrix);
-        css(ghostEl, "mozTransform", cssMatrix);
-        css(ghostEl, "msTransform", cssMatrix);
-        css(ghostEl, "transform", cssMatrix);
-        lastDx = dx;
-        lastDy = dy;
-        touchEvt = touch;
-      }
-      evt.cancelable && evt.preventDefault();
-    }
-  },
-  _appendGhost: function _appendGhost() {
-    if (!ghostEl) {
-      var container = this.options.fallbackOnBody ? document.body : rootEl, rect = getRect(dragEl, true, PositionGhostAbsolutely, true, container), options = this.options;
-      if (PositionGhostAbsolutely) {
-        ghostRelativeParent = container;
-        while (css(ghostRelativeParent, "position") === "static" && css(ghostRelativeParent, "transform") === "none" && ghostRelativeParent !== document) {
-          ghostRelativeParent = ghostRelativeParent.parentNode;
-        }
-        if (ghostRelativeParent !== document.body && ghostRelativeParent !== document.documentElement) {
-          if (ghostRelativeParent === document)
-            ghostRelativeParent = getWindowScrollingElement();
-          rect.top += ghostRelativeParent.scrollTop;
-          rect.left += ghostRelativeParent.scrollLeft;
-        } else {
-          ghostRelativeParent = getWindowScrollingElement();
-        }
-        ghostRelativeParentInitialScroll = getRelativeScrollOffset(ghostRelativeParent);
-      }
-      ghostEl = dragEl.cloneNode(true);
-      toggleClass(ghostEl, options.ghostClass, false);
-      toggleClass(ghostEl, options.fallbackClass, true);
-      toggleClass(ghostEl, options.dragClass, true);
-      css(ghostEl, "transition", "");
-      css(ghostEl, "transform", "");
-      css(ghostEl, "box-sizing", "border-box");
-      css(ghostEl, "margin", 0);
-      css(ghostEl, "top", rect.top);
-      css(ghostEl, "left", rect.left);
-      css(ghostEl, "width", rect.width);
-      css(ghostEl, "height", rect.height);
-      css(ghostEl, "opacity", "0.8");
-      css(ghostEl, "position", PositionGhostAbsolutely ? "absolute" : "fixed");
-      css(ghostEl, "zIndex", "100000");
-      css(ghostEl, "pointerEvents", "none");
-      Sortable.ghost = ghostEl;
-      container.appendChild(ghostEl);
-      css(ghostEl, "transform-origin", tapDistanceLeft / parseInt(ghostEl.style.width) * 100 + "% " + tapDistanceTop / parseInt(ghostEl.style.height) * 100 + "%");
-    }
-  },
-  _onDragStart: function _onDragStart(evt, fallback) {
-    var _this = this;
-    var dataTransfer = evt.dataTransfer;
-    var options = _this.options;
-    pluginEvent2("dragStart", this, {
-      evt
-    });
-    if (Sortable.eventCanceled) {
-      this._onDrop();
-      return;
-    }
-    pluginEvent2("setupClone", this);
-    if (!Sortable.eventCanceled) {
-      cloneEl = clone(dragEl);
-      cloneEl.removeAttribute("id");
-      cloneEl.draggable = false;
-      cloneEl.style["will-change"] = "";
-      this._hideClone();
-      toggleClass(cloneEl, this.options.chosenClass, false);
-      Sortable.clone = cloneEl;
-    }
-    _this.cloneId = _nextTick(function() {
-      pluginEvent2("clone", _this);
-      if (Sortable.eventCanceled)
-        return;
-      if (!_this.options.removeCloneOnHide) {
-        rootEl.insertBefore(cloneEl, dragEl);
-      }
-      _this._hideClone();
-      _dispatchEvent({
-        sortable: _this,
-        name: "clone"
-      });
-    });
-    !fallback && toggleClass(dragEl, options.dragClass, true);
-    if (fallback) {
-      ignoreNextClick = true;
-      _this._loopId = setInterval(_this._emulateDragOver, 50);
-    } else {
-      off(document, "mouseup", _this._onDrop);
-      off(document, "touchend", _this._onDrop);
-      off(document, "touchcancel", _this._onDrop);
-      if (dataTransfer) {
-        dataTransfer.effectAllowed = "move";
-        options.setData && options.setData.call(_this, dataTransfer, dragEl);
-      }
-      on(document, "drop", _this);
-      css(dragEl, "transform", "translateZ(0)");
-    }
-    awaitingDragStarted = true;
-    _this._dragStartId = _nextTick(_this._dragStarted.bind(_this, fallback, evt));
-    on(document, "selectstart", _this);
-    moved = true;
-    if (Safari) {
-      css(document.body, "user-select", "none");
-    }
-  },
-  // Returns true - if no further action is needed (either inserted or another condition)
-  _onDragOver: function _onDragOver(evt) {
-    var el = this.el, target = evt.target, dragRect, targetRect, revert, options = this.options, group = options.group, activeSortable = Sortable.active, isOwner = activeGroup === group, canSort = options.sort, fromSortable = putSortable || activeSortable, vertical, _this = this, completedFired = false;
-    if (_silent)
-      return;
-    function dragOverEvent(name, extra) {
-      pluginEvent2(name, _this, _objectSpread2({
-        evt,
-        isOwner,
-        axis: vertical ? "vertical" : "horizontal",
-        revert,
-        dragRect,
-        targetRect,
-        canSort,
-        fromSortable,
-        target,
-        completed,
-        onMove: function onMove(target2, after2) {
-          return _onMove(rootEl, el, dragEl, dragRect, target2, getRect(target2), evt, after2);
-        },
-        changed
-      }, extra));
-    }
-    function capture() {
-      dragOverEvent("dragOverAnimationCapture");
-      _this.captureAnimationState();
-      if (_this !== fromSortable) {
-        fromSortable.captureAnimationState();
-      }
-    }
-    function completed(insertion) {
-      dragOverEvent("dragOverCompleted", {
-        insertion
-      });
-      if (insertion) {
-        if (isOwner) {
-          activeSortable._hideClone();
-        } else {
-          activeSortable._showClone(_this);
-        }
-        if (_this !== fromSortable) {
-          toggleClass(dragEl, putSortable ? putSortable.options.ghostClass : activeSortable.options.ghostClass, false);
-          toggleClass(dragEl, options.ghostClass, true);
-        }
-        if (putSortable !== _this && _this !== Sortable.active) {
-          putSortable = _this;
-        } else if (_this === Sortable.active && putSortable) {
-          putSortable = null;
-        }
-        if (fromSortable === _this) {
-          _this._ignoreWhileAnimating = target;
-        }
-        _this.animateAll(function() {
-          dragOverEvent("dragOverAnimationComplete");
-          _this._ignoreWhileAnimating = null;
-        });
-        if (_this !== fromSortable) {
-          fromSortable.animateAll();
-          fromSortable._ignoreWhileAnimating = null;
-        }
-      }
-      if (target === dragEl && !dragEl.animated || target === el && !target.animated) {
-        lastTarget = null;
-      }
-      if (!options.dragoverBubble && !evt.rootEl && target !== document) {
-        dragEl.parentNode[expando]._isOutsideThisEl(evt.target);
-        !insertion && nearestEmptyInsertDetectEvent(evt);
-      }
-      !options.dragoverBubble && evt.stopPropagation && evt.stopPropagation();
-      return completedFired = true;
-    }
-    function changed() {
-      newIndex = index(dragEl);
-      newDraggableIndex = index(dragEl, options.draggable);
-      _dispatchEvent({
-        sortable: _this,
-        name: "change",
-        toEl: el,
-        newIndex,
-        newDraggableIndex,
-        originalEvent: evt
-      });
-    }
-    if (evt.preventDefault !== void 0) {
-      evt.cancelable && evt.preventDefault();
-    }
-    target = closest(target, options.draggable, el, true);
-    dragOverEvent("dragOver");
-    if (Sortable.eventCanceled)
-      return completedFired;
-    if (dragEl.contains(evt.target) || target.animated && target.animatingX && target.animatingY || _this._ignoreWhileAnimating === target) {
-      return completed(false);
-    }
-    ignoreNextClick = false;
-    if (activeSortable && !options.disabled && (isOwner ? canSort || (revert = parentEl !== rootEl) : putSortable === this || (this.lastPutMode = activeGroup.checkPull(this, activeSortable, dragEl, evt)) && group.checkPut(this, activeSortable, dragEl, evt))) {
-      vertical = this._getDirection(evt, target) === "vertical";
-      dragRect = getRect(dragEl);
-      dragOverEvent("dragOverValid");
-      if (Sortable.eventCanceled)
-        return completedFired;
-      if (revert) {
-        parentEl = rootEl;
-        capture();
-        this._hideClone();
-        dragOverEvent("revert");
-        if (!Sortable.eventCanceled) {
-          if (nextEl) {
-            rootEl.insertBefore(dragEl, nextEl);
-          } else {
-            rootEl.appendChild(dragEl);
-          }
-        }
-        return completed(true);
-      }
-      var elLastChild = lastChild(el, options.draggable);
-      if (!elLastChild || _ghostIsLast(evt, vertical, this) && !elLastChild.animated) {
-        if (elLastChild === dragEl) {
-          return completed(false);
-        }
-        if (elLastChild && el === evt.target) {
-          target = elLastChild;
-        }
-        if (target) {
-          targetRect = getRect(target);
-        }
-        if (_onMove(rootEl, el, dragEl, dragRect, target, targetRect, evt, !!target) !== false) {
-          capture();
-          if (elLastChild && elLastChild.nextSibling) {
-            el.insertBefore(dragEl, elLastChild.nextSibling);
-          } else {
-            el.appendChild(dragEl);
-          }
-          parentEl = el;
-          changed();
-          return completed(true);
-        }
-      } else if (elLastChild && _ghostIsFirst(evt, vertical, this)) {
-        var firstChild = getChild(el, 0, options, true);
-        if (firstChild === dragEl) {
-          return completed(false);
-        }
-        target = firstChild;
-        targetRect = getRect(target);
-        if (_onMove(rootEl, el, dragEl, dragRect, target, targetRect, evt, false) !== false) {
-          capture();
-          el.insertBefore(dragEl, firstChild);
-          parentEl = el;
-          changed();
-          return completed(true);
-        }
-      } else if (target.parentNode === el) {
-        targetRect = getRect(target);
-        var direction = 0, targetBeforeFirstSwap, differentLevel = dragEl.parentNode !== el, differentRowCol = !_dragElInRowColumn(dragEl.animated && dragEl.toRect || dragRect, target.animated && target.toRect || targetRect, vertical), side1 = vertical ? "top" : "left", scrolledPastTop = isScrolledPast(target, "top", "top") || isScrolledPast(dragEl, "top", "top"), scrollBefore = scrolledPastTop ? scrolledPastTop.scrollTop : void 0;
-        if (lastTarget !== target) {
-          targetBeforeFirstSwap = targetRect[side1];
-          pastFirstInvertThresh = false;
-          isCircumstantialInvert = !differentRowCol && options.invertSwap || differentLevel;
-        }
-        direction = _getSwapDirection(evt, target, targetRect, vertical, differentRowCol ? 1 : options.swapThreshold, options.invertedSwapThreshold == null ? options.swapThreshold : options.invertedSwapThreshold, isCircumstantialInvert, lastTarget === target);
-        var sibling;
-        if (direction !== 0) {
-          var dragIndex = index(dragEl);
-          do {
-            dragIndex -= direction;
-            sibling = parentEl.children[dragIndex];
-          } while (sibling && (css(sibling, "display") === "none" || sibling === ghostEl));
-        }
-        if (direction === 0 || sibling === target) {
-          return completed(false);
-        }
-        lastTarget = target;
-        lastDirection = direction;
-        var nextSibling = target.nextElementSibling, after = false;
-        after = direction === 1;
-        var moveVector = _onMove(rootEl, el, dragEl, dragRect, target, targetRect, evt, after);
-        if (moveVector !== false) {
-          if (moveVector === 1 || moveVector === -1) {
-            after = moveVector === 1;
-          }
-          _silent = true;
-          setTimeout(_unsilent, 30);
-          capture();
-          if (after && !nextSibling) {
-            el.appendChild(dragEl);
-          } else {
-            target.parentNode.insertBefore(dragEl, after ? nextSibling : target);
-          }
-          if (scrolledPastTop) {
-            scrollBy(scrolledPastTop, 0, scrollBefore - scrolledPastTop.scrollTop);
-          }
-          parentEl = dragEl.parentNode;
-          if (targetBeforeFirstSwap !== void 0 && !isCircumstantialInvert) {
-            targetMoveDistance = Math.abs(targetBeforeFirstSwap - getRect(target)[side1]);
-          }
-          changed();
-          return completed(true);
-        }
-      }
-      if (el.contains(dragEl)) {
-        return completed(false);
-      }
-    }
-    return false;
-  },
-  _ignoreWhileAnimating: null,
-  _offMoveEvents: function _offMoveEvents() {
-    off(document, "mousemove", this._onTouchMove);
-    off(document, "touchmove", this._onTouchMove);
-    off(document, "pointermove", this._onTouchMove);
-    off(document, "dragover", nearestEmptyInsertDetectEvent);
-    off(document, "mousemove", nearestEmptyInsertDetectEvent);
-    off(document, "touchmove", nearestEmptyInsertDetectEvent);
-  },
-  _offUpEvents: function _offUpEvents() {
-    var ownerDocument = this.el.ownerDocument;
-    off(ownerDocument, "mouseup", this._onDrop);
-    off(ownerDocument, "touchend", this._onDrop);
-    off(ownerDocument, "pointerup", this._onDrop);
-    off(ownerDocument, "touchcancel", this._onDrop);
-    off(document, "selectstart", this);
-  },
-  _onDrop: function _onDrop(evt) {
-    var el = this.el, options = this.options;
-    newIndex = index(dragEl);
-    newDraggableIndex = index(dragEl, options.draggable);
-    pluginEvent2("drop", this, {
-      evt
-    });
-    parentEl = dragEl && dragEl.parentNode;
-    newIndex = index(dragEl);
-    newDraggableIndex = index(dragEl, options.draggable);
-    if (Sortable.eventCanceled) {
-      this._nulling();
-      return;
-    }
-    awaitingDragStarted = false;
-    isCircumstantialInvert = false;
-    pastFirstInvertThresh = false;
-    clearInterval(this._loopId);
-    clearTimeout(this._dragStartTimer);
-    _cancelNextTick(this.cloneId);
-    _cancelNextTick(this._dragStartId);
-    if (this.nativeDraggable) {
-      off(document, "drop", this);
-      off(el, "dragstart", this._onDragStart);
-    }
-    this._offMoveEvents();
-    this._offUpEvents();
-    if (Safari) {
-      css(document.body, "user-select", "");
-    }
-    css(dragEl, "transform", "");
-    if (evt) {
-      if (moved) {
-        evt.cancelable && evt.preventDefault();
-        !options.dropBubble && evt.stopPropagation();
-      }
-      ghostEl && ghostEl.parentNode && ghostEl.parentNode.removeChild(ghostEl);
-      if (rootEl === parentEl || putSortable && putSortable.lastPutMode !== "clone") {
-        cloneEl && cloneEl.parentNode && cloneEl.parentNode.removeChild(cloneEl);
-      }
-      if (dragEl) {
-        if (this.nativeDraggable) {
-          off(dragEl, "dragend", this);
-        }
-        _disableDraggable(dragEl);
-        dragEl.style["will-change"] = "";
-        if (moved && !awaitingDragStarted) {
-          toggleClass(dragEl, putSortable ? putSortable.options.ghostClass : this.options.ghostClass, false);
-        }
-        toggleClass(dragEl, this.options.chosenClass, false);
-        _dispatchEvent({
-          sortable: this,
-          name: "unchoose",
-          toEl: parentEl,
-          newIndex: null,
-          newDraggableIndex: null,
-          originalEvent: evt
-        });
-        if (rootEl !== parentEl) {
-          if (newIndex >= 0) {
-            _dispatchEvent({
-              rootEl: parentEl,
-              name: "add",
-              toEl: parentEl,
-              fromEl: rootEl,
-              originalEvent: evt
-            });
-            _dispatchEvent({
-              sortable: this,
-              name: "remove",
-              toEl: parentEl,
-              originalEvent: evt
-            });
-            _dispatchEvent({
-              rootEl: parentEl,
-              name: "sort",
-              toEl: parentEl,
-              fromEl: rootEl,
-              originalEvent: evt
-            });
-            _dispatchEvent({
-              sortable: this,
-              name: "sort",
-              toEl: parentEl,
-              originalEvent: evt
-            });
-          }
-          putSortable && putSortable.save();
-        } else {
-          if (newIndex !== oldIndex) {
-            if (newIndex >= 0) {
-              _dispatchEvent({
-                sortable: this,
-                name: "update",
-                toEl: parentEl,
-                originalEvent: evt
-              });
-              _dispatchEvent({
-                sortable: this,
-                name: "sort",
-                toEl: parentEl,
-                originalEvent: evt
-              });
-            }
-          }
-        }
-        if (Sortable.active) {
-          if (newIndex == null || newIndex === -1) {
-            newIndex = oldIndex;
-            newDraggableIndex = oldDraggableIndex;
-          }
-          _dispatchEvent({
-            sortable: this,
-            name: "end",
-            toEl: parentEl,
-            originalEvent: evt
-          });
-          this.save();
-        }
-      }
-    }
-    this._nulling();
-  },
-  _nulling: function _nulling() {
-    pluginEvent2("nulling", this);
-    rootEl = dragEl = parentEl = ghostEl = nextEl = cloneEl = lastDownEl = cloneHidden = tapEvt = touchEvt = moved = newIndex = newDraggableIndex = oldIndex = oldDraggableIndex = lastTarget = lastDirection = putSortable = activeGroup = Sortable.dragged = Sortable.ghost = Sortable.clone = Sortable.active = null;
-    savedInputChecked.forEach(function(el) {
-      el.checked = true;
-    });
-    savedInputChecked.length = lastDx = lastDy = 0;
-  },
-  handleEvent: function handleEvent(evt) {
-    switch (evt.type) {
-      case "drop":
-      case "dragend":
-        this._onDrop(evt);
-        break;
-      case "dragenter":
-      case "dragover":
-        if (dragEl) {
-          this._onDragOver(evt);
-          _globalDragOver(evt);
-        }
-        break;
-      case "selectstart":
-        evt.preventDefault();
-        break;
-    }
-  },
-  /**
-   * Serializes the item into an array of string.
-   * @returns {String[]}
-   */
-  toArray: function toArray() {
-    var order = [], el, children = this.el.children, i = 0, n = children.length, options = this.options;
-    for (; i < n; i++) {
-      el = children[i];
-      if (closest(el, options.draggable, this.el, false)) {
-        order.push(el.getAttribute(options.dataIdAttr) || _generateId(el));
-      }
-    }
-    return order;
-  },
-  /**
-   * Sorts the elements according to the array.
-   * @param  {String[]}  order  order of the items
-   */
-  sort: function sort(order, useAnimation) {
-    var items = {}, rootEl2 = this.el;
-    this.toArray().forEach(function(id, i) {
-      var el = rootEl2.children[i];
-      if (closest(el, this.options.draggable, rootEl2, false)) {
-        items[id] = el;
-      }
-    }, this);
-    useAnimation && this.captureAnimationState();
-    order.forEach(function(id) {
-      if (items[id]) {
-        rootEl2.removeChild(items[id]);
-        rootEl2.appendChild(items[id]);
-      }
-    });
-    useAnimation && this.animateAll();
-  },
-  /**
-   * Save the current sorting
-   */
-  save: function save() {
-    var store = this.options.store;
-    store && store.set && store.set(this);
-  },
-  /**
-   * For each element in the set, get the first element that matches the selector by testing the element itself and traversing up through its ancestors in the DOM tree.
-   * @param   {HTMLElement}  el
-   * @param   {String}       [selector]  default: `options.draggable`
-   * @returns {HTMLElement|null}
-   */
-  closest: function closest$1(el, selector) {
-    return closest(el, selector || this.options.draggable, this.el, false);
-  },
-  /**
-   * Set/get option
-   * @param   {string} name
-   * @param   {*}      [value]
-   * @returns {*}
-   */
-  option: function option(name, value) {
-    var options = this.options;
-    if (value === void 0) {
-      return options[name];
-    } else {
-      var modifiedValue = PluginManager.modifyOption(this, name, value);
-      if (typeof modifiedValue !== "undefined") {
-        options[name] = modifiedValue;
-      } else {
-        options[name] = value;
-      }
-      if (name === "group") {
-        _prepareGroup(options);
-      }
-    }
-  },
-  /**
-   * Destroy
-   */
-  destroy: function destroy() {
-    pluginEvent2("destroy", this);
-    var el = this.el;
-    el[expando] = null;
-    off(el, "mousedown", this._onTapStart);
-    off(el, "touchstart", this._onTapStart);
-    off(el, "pointerdown", this._onTapStart);
-    if (this.nativeDraggable) {
-      off(el, "dragover", this);
-      off(el, "dragenter", this);
-    }
-    Array.prototype.forEach.call(el.querySelectorAll("[draggable]"), function(el2) {
-      el2.removeAttribute("draggable");
-    });
-    this._onDrop();
-    this._disableDelayedDragEvents();
-    sortables.splice(sortables.indexOf(this.el), 1);
-    this.el = el = null;
-  },
-  _hideClone: function _hideClone() {
-    if (!cloneHidden) {
-      pluginEvent2("hideClone", this);
-      if (Sortable.eventCanceled)
-        return;
-      css(cloneEl, "display", "none");
-      if (this.options.removeCloneOnHide && cloneEl.parentNode) {
-        cloneEl.parentNode.removeChild(cloneEl);
-      }
-      cloneHidden = true;
-    }
-  },
-  _showClone: function _showClone(putSortable2) {
-    if (putSortable2.lastPutMode !== "clone") {
-      this._hideClone();
-      return;
-    }
-    if (cloneHidden) {
-      pluginEvent2("showClone", this);
-      if (Sortable.eventCanceled)
-        return;
-      if (dragEl.parentNode == rootEl && !this.options.group.revertClone) {
-        rootEl.insertBefore(cloneEl, dragEl);
-      } else if (nextEl) {
-        rootEl.insertBefore(cloneEl, nextEl);
-      } else {
-        rootEl.appendChild(cloneEl);
-      }
-      if (this.options.group.revertClone) {
-        this.animate(dragEl, cloneEl);
-      }
-      css(cloneEl, "display", "");
-      cloneHidden = false;
-    }
-  }
-};
-function _globalDragOver(evt) {
-  if (evt.dataTransfer) {
-    evt.dataTransfer.dropEffect = "move";
-  }
-  evt.cancelable && evt.preventDefault();
-}
-function _onMove(fromEl, toEl, dragEl2, dragRect, targetEl, targetRect, originalEvent, willInsertAfter) {
-  var evt, sortable = fromEl[expando], onMoveFn = sortable.options.onMove, retVal;
-  if (window.CustomEvent && !IE11OrLess && !Edge) {
-    evt = new CustomEvent("move", {
-      bubbles: true,
-      cancelable: true
-    });
-  } else {
-    evt = document.createEvent("Event");
-    evt.initEvent("move", true, true);
-  }
-  evt.to = toEl;
-  evt.from = fromEl;
-  evt.dragged = dragEl2;
-  evt.draggedRect = dragRect;
-  evt.related = targetEl || toEl;
-  evt.relatedRect = targetRect || getRect(toEl);
-  evt.willInsertAfter = willInsertAfter;
-  evt.originalEvent = originalEvent;
-  fromEl.dispatchEvent(evt);
-  if (onMoveFn) {
-    retVal = onMoveFn.call(sortable, evt, originalEvent);
-  }
-  return retVal;
-}
-function _disableDraggable(el) {
-  el.draggable = false;
-}
-function _unsilent() {
-  _silent = false;
-}
-function _ghostIsFirst(evt, vertical, sortable) {
-  var firstElRect = getRect(getChild(sortable.el, 0, sortable.options, true));
-  var childContainingRect = getChildContainingRectFromElement(sortable.el, sortable.options, ghostEl);
-  var spacer = 10;
-  return vertical ? evt.clientX < childContainingRect.left - spacer || evt.clientY < firstElRect.top && evt.clientX < firstElRect.right : evt.clientY < childContainingRect.top - spacer || evt.clientY < firstElRect.bottom && evt.clientX < firstElRect.left;
-}
-function _ghostIsLast(evt, vertical, sortable) {
-  var lastElRect = getRect(lastChild(sortable.el, sortable.options.draggable));
-  var childContainingRect = getChildContainingRectFromElement(sortable.el, sortable.options, ghostEl);
-  var spacer = 10;
-  return vertical ? evt.clientX > childContainingRect.right + spacer || evt.clientY > lastElRect.bottom && evt.clientX > lastElRect.left : evt.clientY > childContainingRect.bottom + spacer || evt.clientX > lastElRect.right && evt.clientY > lastElRect.top;
-}
-function _getSwapDirection(evt, target, targetRect, vertical, swapThreshold, invertedSwapThreshold, invertSwap, isLastTarget) {
-  var mouseOnAxis = vertical ? evt.clientY : evt.clientX, targetLength = vertical ? targetRect.height : targetRect.width, targetS1 = vertical ? targetRect.top : targetRect.left, targetS2 = vertical ? targetRect.bottom : targetRect.right, invert = false;
-  if (!invertSwap) {
-    if (isLastTarget && targetMoveDistance < targetLength * swapThreshold) {
-      if (!pastFirstInvertThresh && (lastDirection === 1 ? mouseOnAxis > targetS1 + targetLength * invertedSwapThreshold / 2 : mouseOnAxis < targetS2 - targetLength * invertedSwapThreshold / 2)) {
-        pastFirstInvertThresh = true;
-      }
-      if (!pastFirstInvertThresh) {
-        if (lastDirection === 1 ? mouseOnAxis < targetS1 + targetMoveDistance : mouseOnAxis > targetS2 - targetMoveDistance) {
-          return -lastDirection;
-        }
-      } else {
-        invert = true;
-      }
-    } else {
-      if (mouseOnAxis > targetS1 + targetLength * (1 - swapThreshold) / 2 && mouseOnAxis < targetS2 - targetLength * (1 - swapThreshold) / 2) {
-        return _getInsertDirection(target);
-      }
-    }
-  }
-  invert = invert || invertSwap;
-  if (invert) {
-    if (mouseOnAxis < targetS1 + targetLength * invertedSwapThreshold / 2 || mouseOnAxis > targetS2 - targetLength * invertedSwapThreshold / 2) {
-      return mouseOnAxis > targetS1 + targetLength / 2 ? 1 : -1;
-    }
-  }
-  return 0;
-}
-function _getInsertDirection(target) {
-  if (index(dragEl) < index(target)) {
-    return 1;
-  } else {
-    return -1;
-  }
-}
-function _generateId(el) {
-  var str = el.tagName + el.className + el.src + el.href + el.textContent, i = str.length, sum = 0;
-  while (i--) {
-    sum += str.charCodeAt(i);
-  }
-  return sum.toString(36);
-}
-function _saveInputCheckedState(root) {
-  savedInputChecked.length = 0;
-  var inputs = root.getElementsByTagName("input");
-  var idx = inputs.length;
-  while (idx--) {
-    var el = inputs[idx];
-    el.checked && savedInputChecked.push(el);
-  }
-}
-function _nextTick(fn) {
-  return setTimeout(fn, 0);
-}
-function _cancelNextTick(id) {
-  return clearTimeout(id);
-}
-if (documentExists) {
-  on(document, "touchmove", function(evt) {
-    if ((Sortable.active || awaitingDragStarted) && evt.cancelable) {
-      evt.preventDefault();
-    }
-  });
-}
-Sortable.utils = {
-  on,
-  off,
-  css,
-  find,
-  is: function is(el, selector) {
-    return !!closest(el, selector, el, false);
-  },
-  extend,
-  throttle,
-  closest,
-  toggleClass,
-  clone,
-  index,
-  nextTick: _nextTick,
-  cancelNextTick: _cancelNextTick,
-  detectDirection: _detectDirection,
-  getChild
-};
-Sortable.get = function(element) {
-  return element[expando];
-};
-Sortable.mount = function() {
-  for (var _len = arguments.length, plugins2 = new Array(_len), _key = 0; _key < _len; _key++) {
-    plugins2[_key] = arguments[_key];
-  }
-  if (plugins2[0].constructor === Array)
-    plugins2 = plugins2[0];
-  plugins2.forEach(function(plugin) {
-    if (!plugin.prototype || !plugin.prototype.constructor) {
-      throw "Sortable: Mounted plugin must be a constructor function, not ".concat({}.toString.call(plugin));
-    }
-    if (plugin.utils)
-      Sortable.utils = _objectSpread2(_objectSpread2({}, Sortable.utils), plugin.utils);
-    PluginManager.mount(plugin);
-  });
-};
-Sortable.create = function(el, options) {
-  return new Sortable(el, options);
-};
-Sortable.version = version;
-var autoScrolls = [];
-var scrollEl;
-var scrollRootEl;
-var scrolling = false;
-var lastAutoScrollX;
-var lastAutoScrollY;
-var touchEvt$1;
-var pointerElemChangedInterval;
-function AutoScrollPlugin() {
-  function AutoScroll() {
-    this.defaults = {
-      scroll: true,
-      forceAutoScrollFallback: false,
-      scrollSensitivity: 30,
-      scrollSpeed: 10,
-      bubbleScroll: true
+    updateCharacterStatus();
+    const feedback = form.createEl("p", { attr: { role: "status" } });
+    feedback.hidden = true;
+    const show = (message) => {
+      feedback.textContent = t(message);
+      feedback.hidden = false;
     };
-    for (var fn in this) {
-      if (fn.charAt(0) === "_" && typeof this[fn] === "function") {
-        this[fn] = this[fn].bind(this);
+    const actions = form.createDiv({ cls: "ta-custom-command-actions" });
+    const cancel = actions.createEl("button", { text: t("cancel"), attr: { type: "button" } });
+    const submit = actions.createEl("button", { text: t("save"), cls: "mod-cta", attr: { type: "button" } });
+    const controls = [name2, text, ...shortcutButtons, insertCharacters, cancel, submit];
+    submit.onclick = async () => {
+      const label = name2.value.trim();
+      if (!label) {
+        show("customCommandNameRequired");
+        name2.focus();
+        return;
       }
-    }
-  }
-  AutoScroll.prototype = {
-    dragStarted: function dragStarted(_ref) {
-      var originalEvent = _ref.originalEvent;
-      if (this.sortable.nativeDraggable) {
-        on(document, "dragover", this._handleAutoScroll);
-      } else {
-        if (this.options.supportPointer) {
-          on(document, "pointermove", this._handleFallbackAutoScroll);
-        } else if (originalEvent.touches) {
-          on(document, "touchmove", this._handleFallbackAutoScroll);
-        } else {
-          on(document, "mousemove", this._handleFallbackAutoScroll);
-        }
+      if (!text.value.length) {
+        show("customCommandTextRequired");
+        text.focus();
+        return;
       }
-    },
-    dragOverCompleted: function dragOverCompleted(_ref2) {
-      var originalEvent = _ref2.originalEvent;
-      if (!this.options.dragOverBubble && !originalEvent.rootEl) {
-        this._handleAutoScroll(originalEvent);
-      }
-    },
-    drop: function drop3() {
-      if (this.sortable.nativeDraggable) {
-        off(document, "dragover", this._handleAutoScroll);
-      } else {
-        off(document, "pointermove", this._handleFallbackAutoScroll);
-        off(document, "touchmove", this._handleFallbackAutoScroll);
-        off(document, "mousemove", this._handleFallbackAutoScroll);
-      }
-      clearPointerElemChangedInterval();
-      clearAutoScrolls();
-      cancelThrottle();
-    },
-    nulling: function nulling() {
-      touchEvt$1 = scrollRootEl = scrollEl = scrolling = pointerElemChangedInterval = lastAutoScrollX = lastAutoScrollY = null;
-      autoScrolls.length = 0;
-    },
-    _handleFallbackAutoScroll: function _handleFallbackAutoScroll(evt) {
-      this._handleAutoScroll(evt, true);
-    },
-    _handleAutoScroll: function _handleAutoScroll(evt, fallback) {
-      var _this = this;
-      var x = (evt.touches ? evt.touches[0] : evt).clientX, y = (evt.touches ? evt.touches[0] : evt).clientY, elem = document.elementFromPoint(x, y);
-      touchEvt$1 = evt;
-      if (fallback || this.options.forceAutoScrollFallback || Edge || IE11OrLess || Safari) {
-        autoScroll(evt, this.options, elem, fallback);
-        var ogElemScroller = getParentAutoScrollElement(elem, true);
-        if (scrolling && (!pointerElemChangedInterval || x !== lastAutoScrollX || y !== lastAutoScrollY)) {
-          pointerElemChangedInterval && clearPointerElemChangedInterval();
-          pointerElemChangedInterval = setInterval(function() {
-            var newElem = getParentAutoScrollElement(document.elementFromPoint(x, y), true);
-            if (newElem !== ogElemScroller) {
-              ogElemScroller = newElem;
-              clearAutoScrolls();
-            }
-            autoScroll(evt, _this.options, newElem, fallback);
-          }, 10);
-          lastAutoScrollX = x;
-          lastAutoScrollY = y;
-        }
-      } else {
-        if (!this.options.bubbleScroll || getParentAutoScrollElement(elem, true) === getWindowScrollingElement()) {
-          clearAutoScrolls();
+      for (const control of controls)
+        control.disabled = true;
+      try {
+        const error = await this.save({ name: label, text: text.value });
+        if (error) {
+          show(error);
           return;
         }
-        autoScroll(evt, this.options, getParentAutoScrollElement(elem, false), false);
+        this.close();
+        this.done();
+      } catch (e) {
+        show("customCommandSaveFailed");
+      } finally {
+        for (const control of controls)
+          control.disabled = false;
       }
-    }
-  };
-  return _extends(AutoScroll, {
-    pluginName: "scroll",
-    initializeByDefault: true
-  });
-}
-function clearAutoScrolls() {
-  autoScrolls.forEach(function(autoScroll2) {
-    clearInterval(autoScroll2.pid);
-  });
-  autoScrolls = [];
-}
-function clearPointerElemChangedInterval() {
-  clearInterval(pointerElemChangedInterval);
-}
-var autoScroll = throttle(function(evt, options, rootEl2, isFallback) {
-  if (!options.scroll)
+    };
+    cancel.onclick = () => this.close();
+    name2.focus();
+  }
+  onClose() {
+    var _a2;
+    (_a2 = this.characterToolsObserver) == null ? void 0 : _a2.disconnect();
+    this.characterToolsObserver = void 0;
+    const menu = this.characterMenu;
+    this.characterMenu = void 0;
+    menu == null ? void 0 : menu.hide();
+    this.contentEl.empty();
+  }
+};
+var DeleteCustomCommandModal = class extends import_obsidian3.Modal {
+  constructor(app, name2, remove, done) {
+    super(app);
+    this.name = name2;
+    this.remove = remove;
+    this.done = done;
+  }
+  onOpen() {
+    const content2 = this.contentEl.createDiv({ cls: "ta-custom-command-form" });
+    content2.createEl("h2", { text: t("deleteCustomCommand") });
+    content2.createEl("p", { cls: "ta-custom-command-delete-prompt", text: t("confirmCustomCommandDelete", { command: this.name }) });
+    const errorMessage = content2.createEl("p", { attr: { role: "status" } });
+    errorMessage.hidden = true;
+    const actions = content2.createDiv({ cls: "ta-custom-command-actions" });
+    const cancel = actions.createEl("button", { text: t("cancel"), attr: { type: "button" } });
+    const confirm = actions.createEl("button", { text: t("deleteCustomCommand"), cls: "mod-warning", attr: { type: "button" } });
+    cancel.onclick = () => this.close();
+    confirm.onclick = async () => {
+      confirm.disabled = cancel.disabled = true;
+      let error;
+      try {
+        error = await this.remove();
+      } catch (e) {
+        error = "customCommandSaveFailed";
+      }
+      if (error) {
+        errorMessage.textContent = t(error);
+        errorMessage.hidden = false;
+        confirm.disabled = cancel.disabled = false;
+        return;
+      }
+      this.close();
+      this.done();
+    };
+    cancel.focus();
+  }
+  onClose() {
+    this.contentEl.empty();
+  }
+};
+
+// src/components/order-drag.ts
+function moveToSlot(item, target) {
+  if (target === item)
     return;
-  var x = (evt.touches ? evt.touches[0] : evt).clientX, y = (evt.touches ? evt.touches[0] : evt).clientY, sens = options.scrollSensitivity, speed = options.scrollSpeed, winScroller = getWindowScrollingElement();
-  var scrollThisInstance = false, scrollCustomFn;
-  if (scrollRootEl !== rootEl2) {
-    scrollRootEl = rootEl2;
-    clearAutoScrolls();
-    scrollEl = options.scroll;
-    scrollCustomFn = options.scrollFn;
-    if (scrollEl === true) {
-      scrollEl = getParentAutoScrollElement(rootEl2, true);
+  if (item.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING)
+    target.after(item);
+  else
+    target.before(item);
+}
+function nearestSlot(grid, x, y) {
+  let nearest = grid.firstElementChild;
+  let distance = Infinity;
+  for (const item of Array.from(grid.children)) {
+    const rect = item.getBoundingClientRect();
+    const d = Math.hypot(x - rect.left - rect.width / 2, y - rect.top - rect.height / 2);
+    if (d < distance) {
+      distance = d;
+      nearest = item;
     }
   }
-  var layersOut = 0;
-  var currentParent = scrollEl;
-  do {
-    var el = currentParent, rect = getRect(el), top = rect.top, bottom = rect.bottom, left = rect.left, right = rect.right, width = rect.width, height = rect.height, canScrollX = void 0, canScrollY = void 0, scrollWidth = el.scrollWidth, scrollHeight = el.scrollHeight, elCSS = css(el), scrollPosX = el.scrollLeft, scrollPosY = el.scrollTop;
-    if (el === winScroller) {
-      canScrollX = width < scrollWidth && (elCSS.overflowX === "auto" || elCSS.overflowX === "scroll" || elCSS.overflowX === "visible");
-      canScrollY = height < scrollHeight && (elCSS.overflowY === "auto" || elCSS.overflowY === "scroll" || elCSS.overflowY === "visible");
-    } else {
-      canScrollX = width < scrollWidth && (elCSS.overflowX === "auto" || elCSS.overflowX === "scroll");
-      canScrollY = height < scrollHeight && (elCSS.overflowY === "auto" || elCSS.overflowY === "scroll");
-    }
-    var vx = canScrollX && (Math.abs(right - x) <= sens && scrollPosX + width < scrollWidth) - (Math.abs(left - x) <= sens && !!scrollPosX);
-    var vy = canScrollY && (Math.abs(bottom - y) <= sens && scrollPosY + height < scrollHeight) - (Math.abs(top - y) <= sens && !!scrollPosY);
-    if (!autoScrolls[layersOut]) {
-      for (var i = 0; i <= layersOut; i++) {
-        if (!autoScrolls[i]) {
-          autoScrolls[i] = {};
-        }
-      }
-    }
-    if (autoScrolls[layersOut].vx != vx || autoScrolls[layersOut].vy != vy || autoScrolls[layersOut].el !== el) {
-      autoScrolls[layersOut].el = el;
-      autoScrolls[layersOut].vx = vx;
-      autoScrolls[layersOut].vy = vy;
-      clearInterval(autoScrolls[layersOut].pid);
-      if (vx != 0 || vy != 0) {
-        scrollThisInstance = true;
-        autoScrolls[layersOut].pid = setInterval(function() {
-          if (isFallback && this.layer === 0) {
-            Sortable.active._onTouchMove(touchEvt$1);
-          }
-          var scrollOffsetY = autoScrolls[this.layer].vy ? autoScrolls[this.layer].vy * speed : 0;
-          var scrollOffsetX = autoScrolls[this.layer].vx ? autoScrolls[this.layer].vx * speed : 0;
-          if (typeof scrollCustomFn === "function") {
-            if (scrollCustomFn.call(Sortable.dragged.parentNode[expando], scrollOffsetX, scrollOffsetY, evt, touchEvt$1, autoScrolls[this.layer].el) !== "continue") {
-              return;
-            }
-          }
-          scrollBy(autoScrolls[this.layer].el, scrollOffsetX, scrollOffsetY);
-        }.bind({
-          layer: layersOut
-        }), 24);
-      }
-    }
-    layersOut++;
-  } while (options.bubbleScroll && currentParent !== winScroller && (currentParent = getParentAutoScrollElement(currentParent, false)));
-  scrolling = scrollThisInstance;
-}, 30);
-var drop = function drop2(_ref) {
-  var originalEvent = _ref.originalEvent, putSortable2 = _ref.putSortable, dragEl2 = _ref.dragEl, activeSortable = _ref.activeSortable, dispatchSortableEvent = _ref.dispatchSortableEvent, hideGhostForTarget = _ref.hideGhostForTarget, unhideGhostForTarget = _ref.unhideGhostForTarget;
-  if (!originalEvent)
-    return;
-  var toSortable = putSortable2 || activeSortable;
-  hideGhostForTarget();
-  var touch = originalEvent.changedTouches && originalEvent.changedTouches.length ? originalEvent.changedTouches[0] : originalEvent;
-  var target = document.elementFromPoint(touch.clientX, touch.clientY);
-  unhideGhostForTarget();
-  if (toSortable && !toSortable.el.contains(target)) {
-    dispatchSortableEvent("spill");
-    this.onSpill({
-      dragEl: dragEl2,
-      putSortable: putSortable2
+  return nearest;
+}
+function enableOrderDrag(list, save, layout = "list") {
+  let cancel;
+  function begin(press) {
+    var _a2;
+    if (cancel || press.button !== 0 || press.isPrimary === false || list.classList.contains("is-filtered"))
+      return;
+    const target = press.target;
+    const row = layout === "grid" ? target.closest(".ta-toolbar-item") : (_a2 = target.closest(".ta-command-setting-grip")) == null ? void 0 : _a2.parentElement;
+    if (!row || row.parentElement !== list)
+      return;
+    press.preventDefault();
+    list.setPointerCapture(press.pointerId);
+    const doc = list.ownerDocument;
+    const host = doc.defaultView;
+    const listeners = new host.AbortController();
+    const { signal } = listeners;
+    const originalNext = row.nextElementSibling;
+    const rect = row.getBoundingClientRect();
+    const floating = row.cloneNode(true);
+    floating.classList.add("ta-order-floating");
+    floating.setAttribute("aria-hidden", "true");
+    floating.setAttribute("inert", "");
+    Object.assign(floating.style, {
+      top: `${rect.top}px`,
+      left: `${rect.left}px`,
+      width: `${rect.width}px`,
+      height: `${rect.height}px`
     });
+    doc.body.append(floating);
+    list.classList.add("is-reordering");
+    row.classList.add("ta-order-placeholder");
+    let pointerX = press.clientX;
+    let pointerY = press.clientY;
+    let frame = 0;
+    let scrollSpeed = 0;
+    const place = () => {
+      if (layout === "grid") {
+        moveToSlot(row, nearestSlot(list, pointerX, pointerY));
+        return;
+      }
+      const { top, bottom } = list.getBoundingClientRect();
+      const y = Math.max(top, Math.min(bottom, pointerY));
+      let movingEdge = rect.top + (y - press.clientY);
+      let before = list.firstElementChild;
+      while (before) {
+        if (before === row) {
+          movingEdge += rect.height;
+        } else {
+          const bounds = before.getBoundingClientRect();
+          if (movingEdge < bounds.top + bounds.height / 2)
+            break;
+        }
+        before = before.nextElementSibling;
+      }
+      if (before !== row.nextElementSibling)
+        list.insertBefore(row, before);
+      const edge = Math.min(32, (bottom - top) / 4);
+      scrollSpeed = Math.round((Math.min(0, y - top - edge) + Math.max(0, y - bottom + edge)) / 3);
+      if (scrollSpeed && !frame)
+        frame = host.requestAnimationFrame(scroll);
+    };
+    const scroll = () => {
+      frame = 0;
+      const previous = list.scrollTop;
+      list.scrollTop += scrollSpeed;
+      if (list.scrollTop !== previous)
+        place();
+    };
+    const finish = (commit) => {
+      listeners.abort();
+      host.cancelAnimationFrame(frame);
+      if (list.hasPointerCapture(press.pointerId))
+        list.releasePointerCapture(press.pointerId);
+      cancel = void 0;
+      floating.remove();
+      row.classList.remove("ta-order-placeholder");
+      list.classList.remove("is-reordering");
+      if (commit && layout === "grid")
+        row.focus({ preventScroll: true });
+      if (row.nextElementSibling === originalNext)
+        return;
+      if (commit)
+        save();
+      else
+        list.insertBefore(row, originalNext);
+    };
+    cancel = () => finish(false);
+    list.addEventListener("pointermove", (event) => {
+      if (event.pointerId !== press.pointerId)
+        return;
+      pointerX = event.clientX;
+      pointerY = event.clientY;
+      floating.style.transform = `translate3d(${pointerX - press.clientX}px, ${pointerY - press.clientY}px, 0)`;
+      place();
+    }, { signal });
+    list.addEventListener("pointerup", (event) => {
+      if (event.pointerId !== press.pointerId)
+        return;
+      if (event.clientX !== pointerX || event.clientY !== pointerY) {
+        pointerX = event.clientX;
+        pointerY = event.clientY;
+        place();
+      }
+      finish(true);
+    }, { signal });
+    for (const type of ["pointercancel", "lostpointercapture"]) {
+      list.addEventListener(type, (event) => {
+        if (event.pointerId === press.pointerId)
+          finish(false);
+      }, { signal });
+    }
+    host.addEventListener("blur", cancel, { signal });
+    doc.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape")
+        return;
+      event.preventDefault();
+      event.stopPropagation();
+      finish(false);
+    }, { capture: true, signal });
   }
-};
-function Revert() {
+  list.addEventListener("pointerdown", begin);
+  return () => {
+    cancel == null ? void 0 : cancel();
+    list.removeEventListener("pointerdown", begin);
+  };
 }
-Revert.prototype = {
-  startIndex: null,
-  dragStart: function dragStart(_ref2) {
-    var oldDraggableIndex2 = _ref2.oldDraggableIndex;
-    this.startIndex = oldDraggableIndex2;
-  },
-  onSpill: function onSpill(_ref3) {
-    var dragEl2 = _ref3.dragEl, putSortable2 = _ref3.putSortable;
-    this.sortable.captureAnimationState();
-    if (putSortable2) {
-      putSortable2.captureAnimationState();
-    }
-    var nextSibling = getChild(this.sortable.el, this.startIndex, this.options);
-    if (nextSibling) {
-      this.sortable.el.insertBefore(dragEl2, nextSibling);
-    } else {
-      this.sortable.el.appendChild(dragEl2);
-    }
-    this.sortable.animateAll();
-    if (putSortable2) {
-      putSortable2.animateAll();
-    }
-  },
-  drop
-};
-_extends(Revert, {
-  pluginName: "revertOnSpill"
-});
-function Remove() {
-}
-Remove.prototype = {
-  onSpill: function onSpill2(_ref4) {
-    var dragEl2 = _ref4.dragEl, putSortable2 = _ref4.putSortable;
-    var parentSortable = putSortable2 || this.sortable;
-    parentSortable.captureAnimationState();
-    dragEl2.parentNode && dragEl2.parentNode.removeChild(dragEl2);
-    parentSortable.animateAll();
-  },
-  drop
-};
-_extends(Remove, {
-  pluginName: "removeOnSpill"
-});
-Sortable.mount(new AutoScrollPlugin());
-Sortable.mount(Remove, Revert);
-var sortable_esm_default = Sortable;
 
 // src/components/plugin-setting.ts
+var repositoryUrl = "https://github.com/Jambo2018/notion-assistant-plugin";
+function visibilitySummary(settings) {
+  return t("visibleCommands", { visible: settings.cmdsSorting.length, total: settings.commandOrder.length });
+}
+function addOrderLabel(row, name2, iconName) {
+  icon(row.createSpan({ cls: "ta-command-setting-grip" }), "grip-vertical", "\u283F");
+  icon(row.createSpan({ cls: "ta-command-setting-icon" }), iconName, name2.slice(0, 1));
+  row.createSpan({ cls: "ta-command-name", text: name2 });
+}
+function addMoveButtons(row, name2, save) {
+  const moves = row.createDiv({ cls: "ta-command-moves" });
+  const moveButton = (direction) => {
+    const upwards = direction === "up";
+    const label = t(upwards ? "moveUp" : "moveDown", { command: name2 });
+    const button = moves.createEl("button", { attr: { type: "button", "aria-label": label } });
+    icon(button.createSpan(), "arrow-" + direction, upwards ? "\u2191" : "\u2193");
+    button.onclick = () => {
+      var _a2;
+      const neighbor = upwards ? row.previousElementSibling : row.nextElementSibling;
+      if (!neighbor || button.disabled)
+        return;
+      if (upwards)
+        neighbor.before(row);
+      else
+        neighbor.after(row);
+      save();
+      const opposite = upwards ? down : up;
+      (button.disabled ? opposite : button).focus();
+      (_a2 = row.scrollIntoView) == null ? void 0 : _a2.call(row, { block: "nearest" });
+    };
+    return button;
+  };
+  const up = moveButton("up");
+  const down = moveButton("down");
+  return (disabled = false) => {
+    up.disabled = disabled || !row.previousElementSibling;
+    down.disabled = disabled || !row.nextElementSibling;
+  };
+}
 var ExampleSettingTab = class extends import_obsidian4.PluginSettingTab {
   constructor(app, plugin) {
     super(app, plugin);
     this.plugin = plugin;
-    this.hasChanged = false;
   }
   display() {
-    var _a;
-    const { containerEl } = this;
-    containerEl.empty();
-    containerEl.createEl("h2", { text: "Typing Assistant" });
-    containerEl.createEl("p", { text: "For any questions or suggestions during use, please feel free to " }).createEl("a", {
-      text: "contact me",
-      href: "https://github.com/Jambo2018/notion-assistant-plugin"
-    });
-    new import_obsidian4.Setting(containerEl).setName("Typing Placeholder").setDesc('Show "\u{1F4A1}Please input \u2018 / \u2019 for more commands..." prompt when typing on a blank line').addToggle(
-      (component) => component.setValue(this.plugin.settings.showPlaceholder).onChange(async (value) => {
-        this.hasChanged = true;
-        this.plugin.settings.showPlaceholder = value;
-        await this.plugin.saveSettings();
-      })
-    );
-    new import_obsidian4.Setting(containerEl).setName("Selection Options").setDesc("Display shortcut options after selecting text").addToggle(
-      (component) => component.setValue(!this.plugin.settings.disableSelectionMenu).onChange(async (value) => {
-        this.plugin.settings.disableSelectionMenu = !value;
-        await this.plugin.saveSettings();
-      })
-    );
-    new import_obsidian4.Setting(containerEl).setName("Commands Menu").setDesc("Supports custom command combinations and drag-and-drop sorting; please ensure that at least 5 commands are open");
-    const CmdSettings = containerEl.createDiv({ cls: "heading-config" });
-    const CmdsOn = containerEl.createDiv({ attr: { id: "cmds-on" }, cls: "heading-config-on" });
-    const CmdsOff = containerEl.createDiv({ attr: { id: "cmds-off" }, cls: "heading-config-off" });
-    CmdSettings.appendChild(CmdsOn);
-    CmdSettings.appendChild(CmdsOff);
-    let cmdsSorting = ((_a = this.plugin.settings) == null ? void 0 : _a.cmdsSorting) || [];
-    const cmdsAll = [.../* @__PURE__ */ new Set([...cmdsSorting, ...HEADING_MENU])];
-    for (let i = 0; i < cmdsAll.length; i++) {
-      const cmd = cmdsAll[i];
-      let HeaderItem;
-      const isChecked = this.plugin.settings.cmdsSorting.includes(cmd);
-      if (isChecked) {
-        HeaderItem = CmdsOn.createDiv({ cls: "heading-item" });
-      } else {
-        HeaderItem = CmdsOff.createDiv({ cls: "heading-item" });
+    this.showPreferences();
+  }
+  getSettingDefinitions() {
+    const Page = import_obsidian4.SettingPage;
+    if (typeof Page !== "function")
+      return [];
+    const show = (name2, container, back) => this.showManager(name2, container, back);
+    const hide = () => this.hide();
+    const page = (name2) => () => new class extends Page {
+      display() {
+        const back = this.titlebarEl.querySelector(".setting-page-back-button");
+        show(name2, this.containerEl, back ? () => back.click() : void 0);
       }
-      const IconDiv = HeaderItem.createDiv({ cls: "heading-item-icon" });
-      (0, import_obsidian4.setIcon)(IconDiv, CMD_CONFIG[cmd].icon);
-      new import_obsidian4.Setting(HeaderItem).setName(CMD_CONFIG[cmd].title).addToggle(
-        (component) => component.setValue(isChecked).onChange(async () => {
-          if (cmdsSorting.includes(cmd)) {
-            cmdsSorting = cmdsSorting.filter((i2) => i2 !== cmd);
-            CmdsOn.removeChild(HeaderItem);
-            CmdsOff.insertBefore(HeaderItem, CmdsOff.firstElementChild);
-          } else {
-            cmdsSorting.push(cmd);
-            CmdsOff.removeChild(HeaderItem);
-            CmdsOn.appendChild(HeaderItem);
+      hide() {
+        hide();
+      }
+    }();
+    return [
+      { type: "group", heading: t("editorPreferences"), items: this.preferenceDefinitions() },
+      {
+        type: "page",
+        name: t("commandsMenu"),
+        displayValue: () => visibilitySummary(this.plugin.settings),
+        page: page("commandsMenu")
+      },
+      { type: "page", name: t("selectionToolbarOrder"), page: page("selectionToolbarOrder") },
+      {
+        type: "group",
+        heading: t("projectCommunity"),
+        items: [{
+          name: "",
+          searchable: false,
+          render: (setting) => {
+            this.renderSupportLinks(setting.controlEl);
           }
-          this.hasChanged = true;
-          this.plugin.settings.cmdsSorting = [...cmdsSorting];
-          await this.plugin.saveSettings();
-        })
-      ).setDisabled(cmdsSorting.length <= 5 && cmdsSorting.includes(cmd));
+        }]
+      }
+    ];
+  }
+  preferenceDefinitions() {
+    const preferences = [
+      { key: "nonEmptyLineDisabled", name: "blankLineOnly", desc: "blankLineOnlyDescription" },
+      { key: "showPlaceholder", name: "typingPlaceholder", desc: "typingPlaceholderDescription" },
+      { key: "disableSelectionMenu", name: "selectionOptions", desc: "selectionOptionsDescription", inverted: true }
+    ];
+    return preferences.map(({ key, name: name2, desc, inverted = false }) => ({
+      name: t(name2),
+      desc: t(desc),
+      render: (setting) => {
+        const { settings } = this.plugin;
+        setting.addToggle((toggle) => toggle.setValue(settings[key] !== inverted).onChange((value) => {
+          settings[key] = value !== inverted;
+          this.persist();
+        }));
+      }
+    }));
+  }
+  persist() {
+    void this.plugin.saveSettings().catch((error) => console.error("Typing Assistant could not save its settings.", error));
+  }
+  heading(parent, name2, level) {
+    const setting = new import_obsidian4.Setting(parent).setName(name2).setHeading();
+    setting.settingEl.classList.add(level === 2 ? "ta-settings-title" : "ta-settings-section");
+    setting.nameEl.setAttribute("role", "heading");
+    setting.nameEl.setAttribute("aria-level", String(level));
+    return setting.nameEl;
+  }
+  createPage(container = this.containerEl) {
+    this.hide();
+    container.empty();
+    return container.createDiv({ cls: "ta-settings" });
+  }
+  showPreferences(restoreFocus) {
+    const page = this.createPage();
+    const header = page.createDiv({ cls: "ta-settings-header" });
+    this.heading(header, "Typing Assistant", 2);
+    this.heading(page, t("editorPreferences"), 3);
+    const basic = page.createDiv({ cls: "ta-settings-basic" });
+    const { settings } = this.plugin;
+    for (const definition of this.preferenceDefinitions()) {
+      definition.render(new import_obsidian4.Setting(basic).setName(definition.name).setDesc(definition.desc));
     }
-    new sortable_esm_default(CmdsOn, {
-      onEnd: async (e) => {
-        const cmdsSorting2 = Array.from(e.to.children).map((item) => {
-          return HEADING_MENU.find((cmd) => CMD_CONFIG[cmd].title === item.textContent);
-        });
-        this.plugin.settings.cmdsSorting = [...cmdsSorting2];
-        this.hasChanged = true;
-        await this.plugin.saveSettings();
+    const addManager = (name2, iconName, description) => {
+      const manage = page.createEl("button", { cls: "ta-settings-manage", attr: { type: "button" } });
+      icon(manage.createSpan({ cls: "ta-settings-menu-icon" }), iconName);
+      const label = manage.createSpan();
+      label.createEl("strong", { text: t(name2) });
+      if (description)
+        label.createSpan({ cls: "ta-settings-count", text: description });
+      icon(manage.createSpan({ cls: "ta-settings-chevron" }), "chevron-right", "\u203A");
+      manage.onclick = () => this.showManager(name2, this.containerEl, () => this.showPreferences(name2));
+      if (restoreFocus === name2)
+        manage.focus();
+    };
+    addManager("commandsMenu", "list-ordered", visibilitySummary(settings));
+    addManager("selectionToolbarOrder", "layout-grid");
+    const support = page.createEl("footer", { cls: "ta-settings-support" });
+    this.heading(support, t("projectCommunity"), 3);
+    this.renderSupportLinks(support);
+  }
+  renderSupportLinks(parent) {
+    const links = parent.createDiv({ cls: "ta-settings-support-links" });
+    const feedback = links.createEl("a", { href: repositoryUrl + "/issues", attr: { target: "_blank", rel: "noopener noreferrer" } });
+    icon(feedback.createSpan(), "message-square", "\u{1F4AC}");
+    feedback.createSpan({ text: t("shareFeedback") });
+    icon(feedback.createSpan(), "external-link", "\u2197");
+    const star = links.createEl("a", { href: repositoryUrl, attr: { target: "_blank", rel: "noopener noreferrer" } });
+    icon(star.createSpan(), "star", "\u2606");
+    star.createSpan({ text: t("starOnGitHub") });
+    icon(star.createSpan(), "external-link", "\u2197");
+  }
+  showManager(name2, container, goBack, focus) {
+    var _a2;
+    const page = this.createPage(container);
+    const showBackButton = container === this.containerEl;
+    if (showBackButton && goBack) {
+      const back = page.createEl("button", { cls: "ta-settings-back", attr: { type: "button" } });
+      icon(back.createSpan(), "chevron-left", "\u2039");
+      back.createSpan({ text: t("backToSettings") });
+      back.onclick = goBack;
+    }
+    const header = showBackButton ? page.createDiv({ cls: "ta-settings-header" }) : void 0;
+    const title = header && this.heading(header, t(name2), 2);
+    if (title)
+      title.tabIndex = -1;
+    let filter;
+    page.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || event.isComposing || event.keyCode === 229)
+        return;
+      if (!(filter == null ? void 0 : filter.search.value) && !goBack)
+        return;
+      event.preventDefault();
+      event.stopPropagation();
+      if (filter == null ? void 0 : filter.search.value) {
+        filter.search.value = "";
+        filter.update();
+        filter.search.focus();
+      } else {
+        goBack == null ? void 0 : goBack();
       }
     });
+    if (name2 === "selectionToolbarOrder") {
+      const grid = this.renderToolbarOrder(page);
+      (title != null ? title : grid).focus();
+      return;
+    }
+    const reopen = (target2) => {
+      if (page.isConnected && container.contains(page))
+        this.showManager(name2, container, goBack, target2);
+    };
+    const count2 = (header != null ? header : page).createSpan({ cls: "ta-settings-count", attr: { "aria-live": "polite" } });
+    const controls = page.createDiv({ cls: "ta-command-controls" });
+    const search = controls.createEl("input", {
+      cls: "ta-settings-search",
+      attr: { type: "search", placeholder: t("findCommand"), "aria-label": t("findCommand") }
+    });
+    const add = controls.createEl("button", { cls: "ta-add-custom-command", text: t("addCustomCommand"), attr: { type: "button" } });
+    add.onclick = () => this.openCustomCommand(page, reopen);
+    const hint = page.createEl("p", { cls: "ta-settings-hint" });
+    const list = page.createDiv({ cls: "ta-command-settings-list", attr: { role: "list", "aria-label": t("commandsMenu") } });
+    const empty = page.createEl("p", { cls: "ta-settings-empty", text: t("noCommandMatches"), attr: { role: "status" } });
+    const { settings } = this.plugin;
+    const visible = new Set(settings.cmdsSorting);
+    const locale = activeLocale();
+    const custom = new Map(settings.customCommands.map((command) => [command.id, command]));
+    const rows = /* @__PURE__ */ new Map();
+    const update = () => {
+      const query = search.value.trim().normalize("NFC").toLocaleLowerCase();
+      let matches = 0;
+      for (const [cmd, { row, terms, toggle, updateMoves }] of rows) {
+        row.hidden = !terms.some((term) => term.includes(query));
+        if (!row.hidden)
+          matches++;
+        updateMoves(!!query);
+        const disabled = visible.size <= MIN_VISIBLE_COMMANDS && visible.has(cmd);
+        if (typeof toggle.setDisabled === "function")
+          toggle.setDisabled(disabled);
+        else {
+          toggle.disabled = disabled;
+          toggle.toggleEl.setAttribute("aria-disabled", String(disabled));
+          toggle.toggleEl.classList.toggle("is-disabled", disabled);
+        }
+        row.classList.toggle("is-hidden-command", !visible.has(cmd));
+      }
+      list.classList.toggle("is-filtered", !!query);
+      list.hidden = matches === 0;
+      empty.hidden = matches > 0;
+      hint.textContent = t(query ? "clearToReorder" : "commandsMenuDescription");
+      count2.textContent = visibilitySummary(settings);
+    };
+    const save = () => {
+      const commandOrder = Array.from(list.children, (row) => row.dataset.cmd);
+      Object.assign(settings, normalizeCommandOrder({ commandOrder, cmdsSorting: [...visible] }, settings.customCommands));
+      update();
+      this.persist();
+    };
+    for (const cmd of settings.commandOrder) {
+      const builtIn = isCustomCommandId(cmd) ? void 0 : cmd;
+      const command = isCustomCommandId(cmd) ? custom.get(cmd) : void 0;
+      if (!builtIn && !command)
+        continue;
+      const name3 = builtIn ? commandLabel(builtIn, locale) : command.name;
+      const row = list.createDiv({ cls: "ta-command-setting", attr: { role: "listitem", "data-cmd": cmd } });
+      addOrderLabel(row, name3, builtIn ? CMD_CONFIG[builtIn].icon : "file-text");
+      let edit;
+      if (command) {
+        const actions = row.createDiv({ cls: "ta-custom-command-row-actions" });
+        const label = t("editCustomCommand", { command: name3 });
+        edit = actions.createEl("button", {
+          cls: "ta-edit-custom-command",
+          attr: { type: "button", "aria-label": label }
+        });
+        icon(edit.createSpan(), "pencil", "\u270E");
+        edit.onclick = () => this.openCustomCommand(page, reopen, command);
+        const deleteLabel = t("deleteNamedCustomCommand", { command: name3 });
+        const remove = actions.createEl("button", {
+          cls: "ta-delete-custom-command",
+          attr: { type: "button", "aria-label": deleteLabel }
+        });
+        icon(remove.createSpan(), "trash-2", "\xD7");
+        remove.onclick = () => new DeleteCustomCommandModal(this.app, name3, () => this.saveCustomCommand(command.id), () => reopen("add")).open();
+      }
+      const updateMoves = addMoveButtons(row, name3, save);
+      const toggle = new import_obsidian4.ToggleComponent(row);
+      toggle.setValue(visible.has(cmd)).onChange((value) => {
+        if (!value && visible.has(cmd) && visible.size <= MIN_VISIBLE_COMMANDS) {
+          toggle.setValue(true);
+          return;
+        }
+        if (value)
+          visible.add(cmd);
+        else
+          visible.delete(cmd);
+        save();
+      });
+      toggle.toggleEl.setAttribute("aria-label", name3 + " \xB7 " + t("showInInitialMenu"));
+      const terms = builtIn ? commandSearchTerms(builtIn, locale) : [name3];
+      rows.set(cmd, { row, updateMoves, toggle, edit, terms: terms.map((term) => term.normalize("NFC").toLocaleLowerCase()) });
+    }
+    this.stopSorting = enableOrderDrag(list, save);
+    search.oninput = () => {
+      update();
+      list.scrollTop = 0;
+    };
+    filter = { search, update };
+    update();
+    const target = focus === "add" ? add : focus && ((_a2 = rows.get(focus)) == null ? void 0 : _a2.edit);
+    (target || title || search).focus();
+  }
+  renderToolbarOrder(page) {
+    const { settings } = this.plugin;
+    const grid = page.createDiv({ cls: "ta-toolbar-grid", attr: {
+      role: "group",
+      "aria-label": t("selectionToolbarOrder"),
+      tabindex: "-1"
+    } });
+    const reset = page.createEl("button", { cls: "ta-toolbar-reset", text: t("resetToolbarOrder"), attr: { type: "button" } });
+    const buttons = /* @__PURE__ */ new Map();
+    const updateReset = () => {
+      reset.disabled = settings.selectionToolbarOrder.every((id, index) => id === DEFAULT_TOOLBAR_ORDER[index]);
+    };
+    const save = () => {
+      settings.selectionToolbarOrder = Array.from(grid.children, (el) => el.dataset.action);
+      updateReset();
+      this.persist();
+    };
+    const steps = {
+      ArrowLeft: -1,
+      ArrowRight: 1,
+      ArrowUp: -TOOLBAR_COLUMNS,
+      ArrowDown: TOOLBAR_COLUMNS
+    };
+    for (const id of settings.selectionToolbarOrder) {
+      const button = grid.createEl("button", { cls: "ta-toolbar-item", attr: {
+        type: "button",
+        "data-action": id,
+        "aria-keyshortcuts": Object.keys(steps).join(" ")
+      } });
+      addOrderLabel(button, t(id), id);
+      buttons.set(id, button);
+      button.onkeydown = (event) => {
+        const step = steps[event.key];
+        if (!step || grid.classList.contains("is-reordering"))
+          return;
+        event.preventDefault();
+        event.stopPropagation();
+        const target = grid.children[settings.selectionToolbarOrder.indexOf(id) + step];
+        if (!target)
+          return;
+        moveToSlot(button, target);
+        button.focus();
+        save();
+      };
+    }
+    reset.onclick = () => {
+      for (const id of DEFAULT_TOOLBAR_ORDER)
+        grid.append(buttons.get(id));
+      save();
+      grid.focus();
+    };
+    this.stopSorting = enableOrderDrag(grid, save, "grid");
+    updateReset();
+    return grid;
+  }
+  openCustomCommand(page, reopen, command) {
+    var _a2;
+    const id = (_a2 = command == null ? void 0 : command.id) != null ? _a2 : newCustomCommandId(page.ownerDocument.defaultView);
+    new CustomCommandModal(this.app, command, (draft) => this.saveCustomCommand(id, draft), () => reopen(id)).open();
+  }
+  async saveCustomCommand(id, draft) {
+    const { settings } = this.plugin;
+    if (!draft && settings.cmdsSorting.includes(id) && settings.cmdsSorting.length <= MIN_VISIBLE_COMMANDS) {
+      return "customCommandDeleteBlocked";
+    }
+    const nameKey = (name2) => name2.normalize("NFC").toLowerCase();
+    if (draft && settings.customCommands.some((command) => command.id !== id && nameKey(command.name) === nameKey(draft.name))) {
+      return "customCommandDuplicate";
+    }
+    const previous = {
+      customCommands: settings.customCommands,
+      commandOrder: settings.commandOrder,
+      cmdsSorting: settings.cmdsSorting,
+      disabledCmdsSorting: settings.disabledCmdsSorting
+    };
+    const customCommands = settings.customCommands.filter((command) => command.id !== id);
+    if (draft)
+      customCommands.push({ id, ...draft });
+    const next = { customCommands, ...normalizeCommandOrder(settings, customCommands) };
+    Object.assign(settings, next);
+    try {
+      await this.plugin.saveSettings();
+    } catch (error) {
+      if (settings.customCommands === next.customCommands && settings.commandOrder === next.commandOrder) {
+        Object.assign(settings, previous);
+        this.plugin.refreshSettings();
+      }
+      throw error;
+    }
   }
   hide() {
-    if (this.hasChanged) {
-      this.app.commands.executeCommandById("app:reload");
-    }
+    var _a2;
+    (_a2 = this.stopSorting) == null ? void 0 : _a2.call(this);
+    this.stopSorting = void 0;
   }
 };
 
-// src/util/util.ts
-var import_obsidian6 = require("obsidian");
+// src/util/link-bookmark.ts
+function webUrl(value, base) {
+  if (!value || /[\\\t\r\n]/.test(value))
+    return;
+  try {
+    const url = new URL(value, base);
+    if (url.protocol === "https:" || url.protocol === "http:")
+      return url;
+  } catch (e) {
+  }
+}
+function bookmarkPageUrl(value) {
+  const url = value.trim();
+  if (/^https?:\/\/[^/\s]/i.test(url))
+    return webUrl(url);
+}
+function bookmarkImageUrl(value, page) {
+  var _a2;
+  const url = value.trim();
+  if (/^data:image\/[a-z0-9][a-z0-9.+-]*[;,]/i.test(url))
+    return url;
+  return (_a2 = webUrl(url, page)) == null ? void 0 : _a2.href;
+}
+function generateBookMark(content2, parent) {
+  var _a2, _b, _c;
+  const fields = /* @__PURE__ */ new Map();
+  for (const line of content2.split(/\r?\n/)) {
+    const separator = line.indexOf(":");
+    if (separator > 0)
+      fields.set(line.slice(0, separator).trim(), line.slice(separator + 1));
+  }
+  const card = parent.createDiv({ cls: "ta-bookmark" });
+  const url = (_a2 = fields.get("url")) != null ? _a2 : "";
+  const page = bookmarkPageUrl(url);
+  if (page) {
+    card.classList.add("is-clickable");
+    card.onclick = () => {
+      var _a3;
+      return (_a3 = card.ownerDocument.defaultView) == null ? void 0 : _a3.open(page.href, "_blank", "noopener,noreferrer");
+    };
+  }
+  const body = card.createDiv({ cls: "ta-bookmark-content" });
+  const title = fields.get("title");
+  const description = fields.get("description");
+  if (title)
+    body.createDiv({ cls: "ta-bookmark-title", text: title });
+  if (description)
+    body.createDiv({ cls: "ta-bookmark-description", text: description });
+  const footer = body.createDiv({ cls: "ta-bookmark-url" });
+  const logo = bookmarkImageUrl((_b = fields.get("logo")) != null ? _b : "", page);
+  if (logo) {
+    const image = footer.createEl("img", { cls: "ta-bookmark-url-logo", attr: { alt: "" } });
+    image.addEventListener("error", () => image.remove(), { once: true });
+    image.src = logo;
+  }
+  footer.createSpan({ cls: "ta-bookmark-url-text", text: url });
+  const cover = bookmarkImageUrl((_c = fields.get("coverImg")) != null ? _c : "", page);
+  if (cover) {
+    const preview = card.createDiv({ cls: "ta-bookmark-cover" });
+    const image = preview.createEl("img", { attr: { alt: "", loading: "lazy" } });
+    image.addEventListener("error", () => preview.remove(), { once: true });
+    image.src = cover;
+  }
+  return card;
+}
 
 // src/util/cmd-generate.ts
-var import_obsidian5 = require("obsidian");
 function loadCommands() {
-  const formatUnderline = (editor, line, left, right) => {
-    const selectedRange = [
-      { line, ch: left },
-      { line, ch: right }
-    ];
-    let selection = editor.getRange(...selectedRange);
-    if (/((?!u>).*?)((<u>(?!u>).*<\/u>)+)((?!u>).*?)/.test(selection)) {
-      selection = selection.replace(/<\/?u>/g, "");
-    }
-    editor.replaceRange(`<u>${selection}</u>`, ...selectedRange);
-    const content = editor.getLine(line);
-    const arr = content.split(/<\/?u>/g);
-    let joinContent = "";
-    arr.forEach((item, index2) => {
-      if (index2 % 2 === 0) {
-        joinContent += item != null ? item : "";
-        if (index2 < arr.length - 1) {
-          joinContent += "<u>";
+  for (const key of HEADING_MENU) {
+    const id = CMD_CONFIG[key].cmd.replace(/^typing-assistant:/, "");
+    this.addCommand({ id, name: commandLabel(key), editorCallback: (editor) => this.executeInsert(editor, key) });
+  }
+  this.addCommand({ id: "todo-list", name: t("convertTo", { command: t("toDoList") }), editorCallback: (editor) => this.executeConvert(editor, "todo") });
+  this.addCommand({ id: "underline", name: t("toggleUnderline"), editorCallback: (editor) => this.executeUnderline(editor) });
+}
+
+// src/editor/controller.ts
+var import_obsidian7 = require("obsidian");
+var import_view = require("@codemirror/view");
+var import_state = require("@codemirror/state");
+var import_commands = require("@codemirror/commands");
+
+// src/components/command-menu.ts
+function placePanel(menu, rect, viewport, above = false, maxHeight = 400) {
+  menu.style.maxWidth = `${Math.max(100, viewport.width - 16)}px`;
+  menu.style.maxHeight = `${Math.min(maxHeight, Math.max(64, viewport.height - 16))}px`;
+  const width = menu.offsetWidth, height = menu.offsetHeight;
+  const left = Math.max(viewport.left + 8, Math.min(rect.left, viewport.right - width - 8));
+  const roomAbove = rect.top - viewport.top, roomBelow = viewport.bottom - rect.bottom;
+  const useAbove = above ? roomAbove >= height + 8 || roomAbove > roomBelow : roomBelow < height + 8 && roomAbove > roomBelow;
+  const top = useAbove ? rect.top - height - 6 : rect.bottom + 6;
+  menu.style.left = `${left}px`;
+  menu.style.top = `${Math.max(viewport.top + 8, Math.min(top, viewport.bottom - height - 8))}px`;
+}
+var CommandMenu = class {
+  constructor(props) {
+    this.props = props;
+    this.selected = 0;
+    this.results = [];
+    this.rows = [];
+    this.menu = props.parent.createDiv({ cls: "ta-panel ta-command" });
+    this.menu.setAttribute("role", "listbox");
+    this.menu.setAttribute("aria-label", t("slashMenu"));
+    this.menu.addEventListener("mousedown", (e) => e.preventDefault());
+    this.hint = this.menu.createDiv({ cls: "ta-command-hint", attr: { "aria-hidden": "true" } });
+    this.list = this.menu.createDiv({ cls: "ta-command-results", attr: { role: "presentation" } });
+    this.hide();
+  }
+  search(query) {
+    const { results, insertBelow } = this.props.entries(query);
+    this.results = results;
+    this.selected = Math.max(0, this.results.findIndex((entry) => !entry.reason));
+    this.render(insertBelow);
+    this.list.scrollTop = 0;
+    if (this.selected > 0)
+      this.highlight();
+  }
+  render(insertBelow) {
+    this.list.empty();
+    const showRowActions = this.results.some((entry) => entry.action === "convert" || insertBelow && entry.atCursor);
+    this.hint.hidden = !insertBelow || !this.results.length || showRowActions;
+    if (!this.hint.hidden)
+      this.hint.textContent = t("insertBelowAction");
+    if (!this.results.length)
+      this.list.createDiv({ cls: "ta-empty", text: t("noMatches") });
+    this.rows = this.results.map(({ id, action, name: command, iconName, atCursor, reason }, i) => {
+      const title = t(atCursor ? "insertAtCursor" : action === "convert" ? "convertTo" : insertBelow ? "insertBelow" : "insert", { command });
+      const row = this.list.createEl("button", {
+        cls: "ta-command-row",
+        attr: {
+          type: "button",
+          role: "option",
+          tabindex: "-1",
+          "data-action": action,
+          "aria-selected": String(i === this.selected),
+          "aria-disabled": String(!!reason),
+          "aria-label": reason ? `${title}. ${reason}` : title
         }
-      } else {
-        joinContent += (item != null ? item : "") + "</u>";
+      });
+      icon(row.createSpan({ cls: "ta-icon" }), iconName);
+      const text = row.createSpan({ cls: "ta-command-text" });
+      text.createSpan({ cls: "ta-command-label", text: command });
+      if (atCursor || showRowActions) {
+        const actionLabel = atCursor ? "insertAtCursorAction" : action === "convert" ? "convertBlockAction" : "insertBelowAction";
+        text.createSpan({ cls: "ta-command-action", text: t(actionLabel) });
       }
+      if (reason)
+        row.createSpan({ cls: "ta-command-reason", text: reason });
+      row.addEventListener("mousemove", () => {
+        if (this.selected !== i) {
+          this.selected = i;
+          this.highlight();
+        }
+      });
+      row.addEventListener("click", () => {
+        if (!reason)
+          this.props.onMenu(id, action);
+      });
+      return row;
     });
-    joinContent = joinContent.replace(/(<\/u><u>)|(<u><\/u>)/g, "");
-    editor.setLine(line, joinContent);
-  };
-  const generateCommand = (content) => {
-    var _a, _b;
-    const view = this.app.workspace.getActiveViewOfType(import_obsidian5.MarkdownView);
-    if (view) {
-      if (content === CONTENT_MAP["bookmark"]) {
-        content = "";
+  }
+  highlight() {
+    this.rows.forEach((row2, i) => row2.setAttribute("aria-selected", String(i === this.selected)));
+    const row = this.rows[this.selected];
+    if (row) {
+      const bottom = row.offsetTop + row.offsetHeight;
+      if (row.offsetTop < this.list.scrollTop)
+        this.list.scrollTop = row.offsetTop;
+      else if (bottom > this.list.scrollTop + this.list.clientHeight)
+        this.list.scrollTop = bottom - this.list.clientHeight;
+    }
+  }
+  key(key) {
+    if (key === "ArrowUp" || key === "ArrowDown") {
+      if (this.results.length)
+        this.selected = (this.selected + (key === "ArrowUp" ? -1 : 1) + this.results.length) % this.results.length;
+      this.highlight();
+      return true;
+    }
+    if (key === "Enter") {
+      const entry = this.results[this.selected];
+      if (entry && !entry.reason)
+        this.props.onMenu(entry.id, entry.action);
+      return true;
+    }
+    return false;
+  }
+  display() {
+    this.menu.hidden = false;
+  }
+  hide() {
+    this.menu.hidden = true;
+  }
+  isVisible() {
+    return !this.menu.hidden;
+  }
+  remove() {
+    this.menu.remove();
+  }
+};
+
+// node_modules/@lezer/common/dist/index.js
+var DefaultBufferLength = 1024;
+var nextPropID = 0;
+var Range = class {
+  constructor(from, to) {
+    this.from = from;
+    this.to = to;
+  }
+};
+var NodeProp = class {
+  /**
+  Create a new node prop type.
+  */
+  constructor(config = {}) {
+    this.id = nextPropID++;
+    this.perNode = !!config.perNode;
+    this.deserialize = config.deserialize || (() => {
+      throw new Error("This node type doesn't define a deserialize function");
+    });
+    this.combine = config.combine || null;
+  }
+  /**
+  This is meant to be used with
+  [`NodeSet.extend`](#common.NodeSet.extend) or
+  [`LRParser.configure`](#lr.ParserConfig.props) to compute
+  prop values for each node type in the set. Takes a [match
+  object](#common.NodeType^match) or function that returns undefined
+  if the node type doesn't get this prop, and the prop's value if
+  it does.
+  */
+  add(match) {
+    if (this.perNode)
+      throw new RangeError("Can't add per-node props to node types");
+    if (typeof match != "function")
+      match = NodeType.match(match);
+    return (type) => {
+      let result = match(type);
+      return result === void 0 ? null : [this, result];
+    };
+  }
+};
+NodeProp.closedBy = new NodeProp({ deserialize: (str) => str.split(" ") });
+NodeProp.openedBy = new NodeProp({ deserialize: (str) => str.split(" ") });
+NodeProp.group = new NodeProp({ deserialize: (str) => str.split(" ") });
+NodeProp.isolate = new NodeProp({ deserialize: (value) => {
+  if (value && value != "rtl" && value != "ltr" && value != "auto")
+    throw new RangeError("Invalid value for isolate: " + value);
+  return value || "auto";
+} });
+NodeProp.contextHash = new NodeProp({ perNode: true });
+NodeProp.lookAhead = new NodeProp({ perNode: true });
+NodeProp.mounted = new NodeProp({ perNode: true });
+var MountedTree = class {
+  constructor(tree2, overlay, parser2, bracketed = false) {
+    this.tree = tree2;
+    this.overlay = overlay;
+    this.parser = parser2;
+    this.bracketed = bracketed;
+  }
+  /**
+  @internal
+  */
+  static get(tree2) {
+    return tree2 && tree2.props && tree2.props[NodeProp.mounted.id];
+  }
+};
+var noProps = /* @__PURE__ */ Object.create(null);
+var NodeType = class {
+  /**
+  @internal
+  */
+  constructor(name2, props, id, flags = 0) {
+    this.name = name2;
+    this.props = props;
+    this.id = id;
+    this.flags = flags;
+  }
+  /**
+  Define a node type.
+  */
+  static define(spec) {
+    let props = spec.props && spec.props.length ? /* @__PURE__ */ Object.create(null) : noProps;
+    let flags = (spec.top ? 1 : 0) | (spec.skipped ? 2 : 0) | (spec.error ? 4 : 0) | (spec.name == null ? 8 : 0);
+    let type = new NodeType(spec.name || "", props, spec.id, flags);
+    if (spec.props)
+      for (let src of spec.props) {
+        if (!Array.isArray(src))
+          src = src(type);
+        if (src) {
+          if (src[0].perNode)
+            throw new RangeError("Can't store a per-node prop on a node type");
+          props[src[0].id] = src[1];
+        }
       }
-      const cursor = view.editor.getCursor();
-      const editLine = view.editor.getLine(cursor.line);
-      const searchText = (_b = (_a = editLine.match(/[^\/]*$/)) == null ? void 0 : _a[0]) != null ? _b : "";
-      if (editLine.length > searchText.length + 1) {
-        view.editor.replaceRange(
-          `
-${content}`,
-          { line: cursor.line, ch: cursor.ch - searchText.length - 1 },
-          cursor
-        );
-        view.editor.setCursor({
-          line: cursor.line + 1,
-          ch: content.length
-        });
+    return type;
+  }
+  /**
+  Retrieves a node prop for this type. Will return `undefined` if
+  the prop isn't present on this node.
+  */
+  prop(prop) {
+    return this.props[prop.id];
+  }
+  /**
+  True when this is the top node of a grammar.
+  */
+  get isTop() {
+    return (this.flags & 1) > 0;
+  }
+  /**
+  True when this node is produced by a skip rule.
+  */
+  get isSkipped() {
+    return (this.flags & 2) > 0;
+  }
+  /**
+  Indicates whether this is an error node.
+  */
+  get isError() {
+    return (this.flags & 4) > 0;
+  }
+  /**
+  When true, this node type doesn't correspond to a user-declared
+  named node, for example because it is used to cache repetition.
+  */
+  get isAnonymous() {
+    return (this.flags & 8) > 0;
+  }
+  /**
+  Returns true when this node's name or one of its
+  [groups](#common.NodeProp^group) matches the given string.
+  */
+  is(name2) {
+    if (typeof name2 == "string") {
+      if (this.name == name2)
+        return true;
+      let group = this.prop(NodeProp.group);
+      return group ? group.indexOf(name2) > -1 : false;
+    }
+    return this.id == name2;
+  }
+  /**
+  Create a function from node types to arbitrary values by
+  specifying an object whose property names are node or
+  [group](#common.NodeProp^group) names. Often useful with
+  [`NodeProp.add`](#common.NodeProp.add). You can put multiple
+  names, separated by spaces, in a single property name to map
+  multiple node names to a single value.
+  */
+  static match(map) {
+    let direct = /* @__PURE__ */ Object.create(null);
+    for (let prop in map)
+      for (let name2 of prop.split(" "))
+        direct[name2] = map[prop];
+    return (node) => {
+      for (let groups = node.prop(NodeProp.group), i = -1; i < (groups ? groups.length : 0); i++) {
+        let found = direct[i < 0 ? node.name : groups[i]];
+        if (found)
+          return found;
+      }
+    };
+  }
+};
+NodeType.none = new NodeType(
+  "",
+  /* @__PURE__ */ Object.create(null),
+  0,
+  8
+  /* NodeFlag.Anonymous */
+);
+var NodeSet = class {
+  /**
+  Create a set with the given types. The `id` property of each
+  type should correspond to its position within the array.
+  */
+  constructor(types) {
+    this.types = types;
+    for (let i = 0; i < types.length; i++)
+      if (types[i].id != i)
+        throw new RangeError("Node type ids should correspond to array positions when creating a node set");
+  }
+  /**
+  Create a copy of this set with some node properties added. The
+  arguments to this method can be created with
+  [`NodeProp.add`](#common.NodeProp.add).
+  */
+  extend(...props) {
+    let newTypes = [];
+    for (let type of this.types) {
+      let newProps = null;
+      for (let source of props) {
+        let add = source(type);
+        if (add) {
+          if (!newProps)
+            newProps = Object.assign({}, type.props);
+          let value = add[1], prop = add[0];
+          if (prop.combine && prop.id in newProps)
+            value = prop.combine(newProps[prop.id], value);
+          newProps[prop.id] = value;
+        }
+      }
+      newTypes.push(newProps ? new NodeType(type.name, newProps, type.id, type.flags) : type);
+    }
+    return new NodeSet(newTypes);
+  }
+};
+var CachedNode = /* @__PURE__ */ new WeakMap();
+var CachedInnerNode = /* @__PURE__ */ new WeakMap();
+var IterMode;
+(function(IterMode2) {
+  IterMode2[IterMode2["ExcludeBuffers"] = 1] = "ExcludeBuffers";
+  IterMode2[IterMode2["IncludeAnonymous"] = 2] = "IncludeAnonymous";
+  IterMode2[IterMode2["IgnoreMounts"] = 4] = "IgnoreMounts";
+  IterMode2[IterMode2["IgnoreOverlays"] = 8] = "IgnoreOverlays";
+  IterMode2[IterMode2["EnterBracketed"] = 16] = "EnterBracketed";
+})(IterMode || (IterMode = {}));
+var Tree = class {
+  /**
+  Construct a new tree. See also [`Tree.build`](#common.Tree^build).
+  */
+  constructor(type, children, positions, length, props) {
+    this.type = type;
+    this.children = children;
+    this.positions = positions;
+    this.length = length;
+    this.props = null;
+    if (props && props.length) {
+      this.props = /* @__PURE__ */ Object.create(null);
+      for (let [prop, value] of props)
+        this.props[typeof prop == "number" ? prop : prop.id] = value;
+    }
+  }
+  /**
+  @internal
+  */
+  toString() {
+    let mounted = MountedTree.get(this);
+    if (mounted && !mounted.overlay)
+      return mounted.tree.toString();
+    let children = "";
+    for (let ch of this.children) {
+      let str = ch.toString();
+      if (str) {
+        if (children)
+          children += ",";
+        children += str;
+      }
+    }
+    return !this.type.name ? children : (/\W/.test(this.type.name) && !this.type.isError ? JSON.stringify(this.type.name) : this.type.name) + (children.length ? "(" + children + ")" : "");
+  }
+  /**
+  Get a [tree cursor](#common.TreeCursor) positioned at the top of
+  the tree. Mode can be used to [control](#common.IterMode) which
+  nodes the cursor visits.
+  */
+  cursor(mode = 0) {
+    return new TreeCursor(this.topNode, mode);
+  }
+  /**
+  Get a [tree cursor](#common.TreeCursor) pointing into this tree
+  at the given position and side (see
+  [`moveTo`](#common.TreeCursor.moveTo).
+  */
+  cursorAt(pos, side = 0, mode = 0) {
+    let scope = CachedNode.get(this) || this.topNode;
+    let cursor = new TreeCursor(scope);
+    cursor.moveTo(pos, side);
+    CachedNode.set(this, cursor._tree);
+    return cursor;
+  }
+  /**
+  Get a [syntax node](#common.SyntaxNode) object for the top of the
+  tree.
+  */
+  get topNode() {
+    return new TreeNode(this, 0, 0, null);
+  }
+  /**
+  Get the [syntax node](#common.SyntaxNode) at the given position.
+  If `side` is -1, this will move into nodes that end at the
+  position. If 1, it'll move into nodes that start at the
+  position. With 0, it'll only enter nodes that cover the position
+  from both sides.
+  
+  Note that this will not enter
+  [overlays](#common.MountedTree.overlay), and you often want
+  [`resolveInner`](#common.Tree.resolveInner) instead.
+  */
+  resolve(pos, side = 0) {
+    let node = resolveNode(CachedNode.get(this) || this.topNode, pos, side, false);
+    CachedNode.set(this, node);
+    return node;
+  }
+  /**
+  Like [`resolve`](#common.Tree.resolve), but will enter
+  [overlaid](#common.MountedTree.overlay) nodes, producing a syntax node
+  pointing into the innermost overlaid tree at the given position
+  (with parent links going through all parent structure, including
+  the host trees).
+  */
+  resolveInner(pos, side = 0) {
+    let node = resolveNode(CachedInnerNode.get(this) || this.topNode, pos, side, true);
+    CachedInnerNode.set(this, node);
+    return node;
+  }
+  /**
+  In some situations, it can be useful to iterate through all
+  nodes around a position, including those in overlays that don't
+  directly cover the position. This method gives you an iterator
+  that will produce all nodes, from small to big, around the given
+  position.
+  */
+  resolveStack(pos, side = 0) {
+    return stackIterator(this, pos, side);
+  }
+  /**
+  Iterate over the tree and its children, calling `enter` for any
+  node that touches the `from`/`to` region (if given) before
+  running over such a node's children, and `leave` (if given) when
+  leaving the node. When `enter` returns `false`, that node will
+  not have its children iterated over (or `leave` called).
+  */
+  iterate(spec) {
+    let { enter, leave, from = 0, to = this.length } = spec;
+    let mode = spec.mode || 0, anon = (mode & IterMode.IncludeAnonymous) > 0;
+    for (let c = this.cursor(mode | IterMode.IncludeAnonymous); ; ) {
+      let entered = false;
+      if (c.from <= to && c.to >= from && (!anon && c.type.isAnonymous || enter(c) !== false)) {
+        if (c.firstChild())
+          continue;
+        entered = true;
+      }
+      for (; ; ) {
+        if (entered && leave && (anon || !c.type.isAnonymous))
+          leave(c);
+        if (c.nextSibling())
+          break;
+        if (!c.parent())
+          return;
+        entered = true;
+      }
+    }
+  }
+  /**
+  Get the value of the given [node prop](#common.NodeProp) for this
+  node. Works with both per-node and per-type props.
+  */
+  prop(prop) {
+    return !prop.perNode ? this.type.prop(prop) : this.props ? this.props[prop.id] : void 0;
+  }
+  /**
+  Returns the node's [per-node props](#common.NodeProp.perNode) in a
+  format that can be passed to the [`Tree`](#common.Tree)
+  constructor.
+  */
+  get propValues() {
+    let result = [];
+    if (this.props)
+      for (let id in this.props)
+        result.push([+id, this.props[id]]);
+    return result;
+  }
+  /**
+  Balance the direct children of this tree, producing a copy of
+  which may have children grouped into subtrees with type
+  [`NodeType.none`](#common.NodeType^none).
+  */
+  balance(config = {}) {
+    return this.children.length <= 8 ? this : balanceRange(NodeType.none, this.children, this.positions, 0, this.children.length, 0, this.length, (children, positions, length) => new Tree(this.type, children, positions, length, this.propValues), config.makeTree || ((children, positions, length) => new Tree(NodeType.none, children, positions, length)));
+  }
+  /**
+  Build a tree from a postfix-ordered buffer of node information,
+  or a cursor over such a buffer.
+  */
+  static build(data) {
+    return buildTree(data);
+  }
+};
+Tree.empty = new Tree(NodeType.none, [], [], 0);
+var FlatBufferCursor = class {
+  constructor(buffer, index) {
+    this.buffer = buffer;
+    this.index = index;
+  }
+  get id() {
+    return this.buffer[this.index - 4];
+  }
+  get start() {
+    return this.buffer[this.index - 3];
+  }
+  get end() {
+    return this.buffer[this.index - 2];
+  }
+  get size() {
+    return this.buffer[this.index - 1];
+  }
+  get pos() {
+    return this.index;
+  }
+  next() {
+    this.index -= 4;
+  }
+  fork() {
+    return new FlatBufferCursor(this.buffer, this.index);
+  }
+};
+var TreeBuffer = class {
+  /**
+  Create a tree buffer.
+  */
+  constructor(buffer, length, set) {
+    this.buffer = buffer;
+    this.length = length;
+    this.set = set;
+  }
+  /**
+  @internal
+  */
+  get type() {
+    return NodeType.none;
+  }
+  /**
+  @internal
+  */
+  toString() {
+    let result = [];
+    for (let index = 0; index < this.buffer.length; ) {
+      result.push(this.childString(index));
+      index = this.buffer[index + 3];
+    }
+    return result.join(",");
+  }
+  /**
+  @internal
+  */
+  childString(index) {
+    let id = this.buffer[index], endIndex = this.buffer[index + 3];
+    let type = this.set.types[id], result = type.name;
+    if (/\W/.test(result) && !type.isError)
+      result = JSON.stringify(result);
+    index += 4;
+    if (endIndex == index)
+      return result;
+    let children = [];
+    while (index < endIndex) {
+      children.push(this.childString(index));
+      index = this.buffer[index + 3];
+    }
+    return result + "(" + children.join(",") + ")";
+  }
+  /**
+  @internal
+  */
+  findChild(startIndex, endIndex, dir, pos, side) {
+    let { buffer } = this, pick = -1;
+    for (let i = startIndex; i != endIndex; i = buffer[i + 3]) {
+      if (checkSide(side, pos, buffer[i + 1], buffer[i + 2])) {
+        pick = i;
+        if (dir > 0)
+          break;
+      }
+    }
+    return pick;
+  }
+  /**
+  @internal
+  */
+  slice(startI, endI, from) {
+    let b = this.buffer;
+    let copy = new Uint16Array(endI - startI), len = 0;
+    for (let i = startI, j = 0; i < endI; ) {
+      copy[j++] = b[i++];
+      copy[j++] = b[i++] - from;
+      let to = copy[j++] = b[i++] - from;
+      copy[j++] = b[i++] - startI;
+      len = Math.max(len, to);
+    }
+    return new TreeBuffer(copy, len, this.set);
+  }
+};
+function checkSide(side, pos, from, to) {
+  switch (side) {
+    case -2:
+      return from < pos;
+    case -1:
+      return to >= pos && from < pos;
+    case 0:
+      return from < pos && to > pos;
+    case 1:
+      return from <= pos && to > pos;
+    case 2:
+      return to > pos;
+    case 4:
+      return true;
+  }
+}
+function resolveNode(node, pos, side, overlays) {
+  var _a2;
+  while (node.from == node.to || (side < 1 ? node.from >= pos : node.from > pos) || (side > -1 ? node.to <= pos : node.to < pos)) {
+    let parent = !overlays && node instanceof TreeNode && node.index < 0 ? null : node.parent;
+    if (!parent)
+      return node;
+    node = parent;
+  }
+  let mode = overlays ? 0 : IterMode.IgnoreOverlays;
+  if (overlays)
+    for (let scan = node, parent = scan.parent; parent; scan = parent, parent = scan.parent) {
+      if (scan instanceof TreeNode && scan.index < 0 && ((_a2 = parent.enter(pos, side, mode)) === null || _a2 === void 0 ? void 0 : _a2.from) != scan.from)
+        node = parent;
+    }
+  for (; ; ) {
+    let inner = node.enter(pos, side, mode);
+    if (!inner)
+      return node;
+    node = inner;
+  }
+}
+var BaseNode = class {
+  cursor(mode = 0) {
+    return new TreeCursor(this, mode);
+  }
+  getChild(type, before = null, after = null) {
+    let r = getChildren(this, type, before, after);
+    return r.length ? r[0] : null;
+  }
+  getChildren(type, before = null, after = null) {
+    return getChildren(this, type, before, after);
+  }
+  resolve(pos, side = 0) {
+    return resolveNode(this, pos, side, false);
+  }
+  resolveInner(pos, side = 0) {
+    return resolveNode(this, pos, side, true);
+  }
+  matchContext(context) {
+    return matchNodeContext(this.parent, context);
+  }
+  enterUnfinishedNodesBefore(pos) {
+    let scan = this.childBefore(pos), node = this;
+    while (scan) {
+      let last = scan.lastChild;
+      if (!last || last.to != scan.to)
+        break;
+      if (last.type.isError && last.from == last.to) {
+        node = scan;
+        scan = last.prevSibling;
       } else {
-        view.editor.setLine(cursor.line, content);
-        view.editor.setCursor({
-          line: cursor.line,
-          ch: content.length
-        });
+        scan = last;
       }
-      view.editor.focus();
     }
+    return node;
+  }
+  get node() {
+    return this;
+  }
+  get next() {
+    return this.parent;
+  }
+};
+var TreeNode = class extends BaseNode {
+  constructor(_tree, from, index, _parent) {
+    super();
+    this._tree = _tree;
+    this.from = from;
+    this.index = index;
+    this._parent = _parent;
+  }
+  get type() {
+    return this._tree.type;
+  }
+  get name() {
+    return this._tree.type.name;
+  }
+  get to() {
+    return this.from + this._tree.length;
+  }
+  nextChild(i, dir, pos, side, mode = 0) {
+    for (let parent = this; ; ) {
+      for (let { children, positions } = parent._tree, e = dir > 0 ? children.length : -1; i != e; i += dir) {
+        let next = children[i], start = positions[i] + parent.from, mounted;
+        if (!(mode & IterMode.EnterBracketed && next instanceof Tree && (mounted = MountedTree.get(next)) && !mounted.overlay && mounted.bracketed && pos >= start && pos <= start + next.length) && !checkSide(side, pos, start, start + next.length))
+          continue;
+        if (next instanceof TreeBuffer) {
+          if (mode & IterMode.ExcludeBuffers)
+            continue;
+          let index = next.findChild(0, next.buffer.length, dir, pos - start, side);
+          if (index > -1)
+            return new BufferNode(new BufferContext(parent, next, i, start), null, index);
+        } else if (mode & IterMode.IncludeAnonymous || (!next.type.isAnonymous || hasChild(next))) {
+          let mounted2;
+          if (!(mode & IterMode.IgnoreMounts) && (mounted2 = MountedTree.get(next)) && !mounted2.overlay)
+            return new TreeNode(mounted2.tree, start, i, parent);
+          let inner = new TreeNode(next, start, i, parent);
+          return mode & IterMode.IncludeAnonymous || !inner.type.isAnonymous ? inner : inner.nextChild(dir < 0 ? next.children.length - 1 : 0, dir, pos, side, mode);
+        }
+      }
+      if (mode & IterMode.IncludeAnonymous || !parent.type.isAnonymous)
+        return null;
+      if (parent.index >= 0)
+        i = parent.index + dir;
+      else
+        i = dir < 0 ? -1 : parent._parent._tree.children.length;
+      parent = parent._parent;
+      if (!parent)
+        return null;
+    }
+  }
+  get firstChild() {
+    return this.nextChild(
+      0,
+      1,
+      0,
+      4
+      /* Side.DontCare */
+    );
+  }
+  get lastChild() {
+    return this.nextChild(
+      this._tree.children.length - 1,
+      -1,
+      0,
+      4
+      /* Side.DontCare */
+    );
+  }
+  childAfter(pos) {
+    return this.nextChild(
+      0,
+      1,
+      pos,
+      2
+      /* Side.After */
+    );
+  }
+  childBefore(pos) {
+    return this.nextChild(
+      this._tree.children.length - 1,
+      -1,
+      pos,
+      -2
+      /* Side.Before */
+    );
+  }
+  prop(prop) {
+    return this._tree.prop(prop);
+  }
+  enter(pos, side, mode = 0) {
+    let mounted;
+    if (!(mode & IterMode.IgnoreOverlays) && (mounted = MountedTree.get(this._tree)) && mounted.overlay) {
+      let rPos = pos - this.from, enterBracketed = mode & IterMode.EnterBracketed && mounted.bracketed;
+      for (let { from, to } of mounted.overlay) {
+        if ((side > 0 || enterBracketed ? from <= rPos : from < rPos) && (side < 0 || enterBracketed ? to >= rPos : to > rPos))
+          return new TreeNode(mounted.tree, mounted.overlay[0].from + this.from, -1, this);
+      }
+    }
+    return this.nextChild(0, 1, pos, side, mode);
+  }
+  nextSignificantParent() {
+    let val = this;
+    while (val.type.isAnonymous && val._parent)
+      val = val._parent;
+    return val;
+  }
+  get parent() {
+    return this._parent ? this._parent.nextSignificantParent() : null;
+  }
+  get nextSibling() {
+    return this._parent && this.index >= 0 ? this._parent.nextChild(
+      this.index + 1,
+      1,
+      0,
+      4
+      /* Side.DontCare */
+    ) : null;
+  }
+  get prevSibling() {
+    return this._parent && this.index >= 0 ? this._parent.nextChild(
+      this.index - 1,
+      -1,
+      0,
+      4
+      /* Side.DontCare */
+    ) : null;
+  }
+  get tree() {
+    return this._tree;
+  }
+  toTree() {
+    return this._tree;
+  }
+  /**
+  @internal
+  */
+  toString() {
+    return this._tree.toString();
+  }
+};
+function getChildren(node, type, before, after) {
+  let cur = node.cursor(), result = [];
+  if (!cur.firstChild())
+    return result;
+  if (before != null)
+    for (let found = false; !found; ) {
+      found = cur.type.is(before);
+      if (!cur.nextSibling())
+        return result;
+    }
+  for (; ; ) {
+    if (after != null && cur.type.is(after))
+      return result;
+    if (cur.type.is(type))
+      result.push(cur.node);
+    if (!cur.nextSibling())
+      return after == null ? result : [];
+  }
+}
+function matchNodeContext(node, context, i = context.length - 1) {
+  for (let p = node; i >= 0; p = p.parent) {
+    if (!p)
+      return false;
+    if (!p.type.isAnonymous) {
+      if (context[i] && context[i] != p.name)
+        return false;
+      i--;
+    }
+  }
+  return true;
+}
+var BufferContext = class {
+  constructor(parent, buffer, index, start) {
+    this.parent = parent;
+    this.buffer = buffer;
+    this.index = index;
+    this.start = start;
+  }
+};
+var BufferNode = class extends BaseNode {
+  get name() {
+    return this.type.name;
+  }
+  get from() {
+    return this.context.start + this.context.buffer.buffer[this.index + 1];
+  }
+  get to() {
+    return this.context.start + this.context.buffer.buffer[this.index + 2];
+  }
+  constructor(context, _parent, index) {
+    super();
+    this.context = context;
+    this._parent = _parent;
+    this.index = index;
+    this.type = context.buffer.set.types[context.buffer.buffer[index]];
+  }
+  child(dir, pos, side) {
+    let { buffer } = this.context;
+    let index = buffer.findChild(this.index + 4, buffer.buffer[this.index + 3], dir, pos - this.context.start, side);
+    return index < 0 ? null : new BufferNode(this.context, this, index);
+  }
+  get firstChild() {
+    return this.child(
+      1,
+      0,
+      4
+      /* Side.DontCare */
+    );
+  }
+  get lastChild() {
+    return this.child(
+      -1,
+      0,
+      4
+      /* Side.DontCare */
+    );
+  }
+  childAfter(pos) {
+    return this.child(
+      1,
+      pos,
+      2
+      /* Side.After */
+    );
+  }
+  childBefore(pos) {
+    return this.child(
+      -1,
+      pos,
+      -2
+      /* Side.Before */
+    );
+  }
+  prop(prop) {
+    return this.type.prop(prop);
+  }
+  enter(pos, side, mode = 0) {
+    if (mode & IterMode.ExcludeBuffers)
+      return null;
+    let { buffer } = this.context;
+    let index = buffer.findChild(this.index + 4, buffer.buffer[this.index + 3], side > 0 ? 1 : -1, pos - this.context.start, side);
+    return index < 0 ? null : new BufferNode(this.context, this, index);
+  }
+  get parent() {
+    return this._parent || this.context.parent.nextSignificantParent();
+  }
+  externalSibling(dir) {
+    return this._parent ? null : this.context.parent.nextChild(
+      this.context.index + dir,
+      dir,
+      0,
+      4
+      /* Side.DontCare */
+    );
+  }
+  get nextSibling() {
+    let { buffer } = this.context;
+    let after = buffer.buffer[this.index + 3];
+    if (after < (this._parent ? buffer.buffer[this._parent.index + 3] : buffer.buffer.length))
+      return new BufferNode(this.context, this._parent, after);
+    return this.externalSibling(1);
+  }
+  get prevSibling() {
+    let { buffer } = this.context;
+    let parentStart = this._parent ? this._parent.index + 4 : 0;
+    if (this.index == parentStart)
+      return this.externalSibling(-1);
+    return new BufferNode(this.context, this._parent, buffer.findChild(
+      parentStart,
+      this.index,
+      -1,
+      0,
+      4
+      /* Side.DontCare */
+    ));
+  }
+  get tree() {
+    return null;
+  }
+  toTree() {
+    let children = [], positions = [];
+    let { buffer } = this.context;
+    let startI = this.index + 4, endI = buffer.buffer[this.index + 3];
+    if (endI > startI) {
+      let from = buffer.buffer[this.index + 1];
+      children.push(buffer.slice(startI, endI, from));
+      positions.push(0);
+    }
+    return new Tree(this.type, children, positions, this.to - this.from);
+  }
+  /**
+  @internal
+  */
+  toString() {
+    return this.context.buffer.childString(this.index);
+  }
+};
+function iterStack(heads) {
+  if (!heads.length)
+    return null;
+  let pick = 0, picked = heads[0];
+  for (let i = 1; i < heads.length; i++) {
+    let node = heads[i];
+    if (node.from > picked.from || node.to < picked.to) {
+      picked = node;
+      pick = i;
+    }
+  }
+  let next = picked instanceof TreeNode && picked.index < 0 ? null : picked.parent;
+  let newHeads = heads.slice();
+  if (next)
+    newHeads[pick] = next;
+  else
+    newHeads.splice(pick, 1);
+  return new StackIterator(newHeads, picked);
+}
+var StackIterator = class {
+  constructor(heads, node) {
+    this.heads = heads;
+    this.node = node;
+  }
+  get next() {
+    return iterStack(this.heads);
+  }
+};
+function stackIterator(tree2, pos, side) {
+  let inner = tree2.resolveInner(pos, side), layers = null;
+  for (let scan = inner instanceof TreeNode ? inner : inner.context.parent; scan; scan = scan.parent) {
+    if (scan.index < 0) {
+      let parent = scan.parent;
+      (layers || (layers = [inner])).push(parent.resolve(pos, side));
+      scan = parent;
+    } else {
+      let mount = MountedTree.get(scan.tree);
+      if (mount && mount.overlay && mount.overlay[0].from <= pos && mount.overlay[mount.overlay.length - 1].to >= pos) {
+        let root = new TreeNode(mount.tree, mount.overlay[0].from + scan.from, -1, scan);
+        (layers || (layers = [inner])).push(resolveNode(root, pos, side, false));
+      }
+    }
+  }
+  return layers ? iterStack(layers) : inner;
+}
+var TreeCursor = class {
+  /**
+  Shorthand for `.type.name`.
+  */
+  get name() {
+    return this.type.name;
+  }
+  /**
+  @internal
+  */
+  constructor(node, mode = 0) {
+    this.buffer = null;
+    this.stack = [];
+    this.index = 0;
+    this.bufferNode = null;
+    this.mode = mode & ~IterMode.EnterBracketed;
+    if (node instanceof TreeNode) {
+      this.yieldNode(node);
+    } else {
+      this._tree = node.context.parent;
+      this.buffer = node.context;
+      for (let n = node._parent; n; n = n._parent)
+        this.stack.unshift(n.index);
+      this.bufferNode = node;
+      this.yieldBuf(node.index);
+    }
+  }
+  yieldNode(node) {
+    if (!node)
+      return false;
+    this._tree = node;
+    this.type = node.type;
+    this.from = node.from;
+    this.to = node.to;
+    return true;
+  }
+  yieldBuf(index, type) {
+    this.index = index;
+    let { start, buffer } = this.buffer;
+    this.type = type || buffer.set.types[buffer.buffer[index]];
+    this.from = start + buffer.buffer[index + 1];
+    this.to = start + buffer.buffer[index + 2];
+    return true;
+  }
+  /**
+  @internal
+  */
+  yield(node) {
+    if (!node)
+      return false;
+    if (node instanceof TreeNode) {
+      this.buffer = null;
+      return this.yieldNode(node);
+    }
+    this.buffer = node.context;
+    return this.yieldBuf(node.index, node.type);
+  }
+  /**
+  @internal
+  */
+  toString() {
+    return this.buffer ? this.buffer.buffer.childString(this.index) : this._tree.toString();
+  }
+  /**
+  @internal
+  */
+  enterChild(dir, pos, side) {
+    if (!this.buffer)
+      return this.yield(this._tree.nextChild(dir < 0 ? this._tree._tree.children.length - 1 : 0, dir, pos, side, this.mode));
+    let { buffer } = this.buffer;
+    let index = buffer.findChild(this.index + 4, buffer.buffer[this.index + 3], dir, pos - this.buffer.start, side);
+    if (index < 0)
+      return false;
+    this.stack.push(this.index);
+    return this.yieldBuf(index);
+  }
+  /**
+  Move the cursor to this node's first child. When this returns
+  false, the node has no child, and the cursor has not been moved.
+  */
+  firstChild() {
+    return this.enterChild(
+      1,
+      0,
+      4
+      /* Side.DontCare */
+    );
+  }
+  /**
+  Move the cursor to this node's last child.
+  */
+  lastChild() {
+    return this.enterChild(
+      -1,
+      0,
+      4
+      /* Side.DontCare */
+    );
+  }
+  /**
+  Move the cursor to the first child that ends after `pos`.
+  */
+  childAfter(pos) {
+    return this.enterChild(
+      1,
+      pos,
+      2
+      /* Side.After */
+    );
+  }
+  /**
+  Move to the last child that starts before `pos`.
+  */
+  childBefore(pos) {
+    return this.enterChild(
+      -1,
+      pos,
+      -2
+      /* Side.Before */
+    );
+  }
+  /**
+  Move the cursor to the child around `pos`. If side is -1 the
+  child may end at that position, when 1 it may start there. This
+  will also enter [overlaid](#common.MountedTree.overlay)
+  [mounted](#common.NodeProp^mounted) trees unless `overlays` is
+  set to false.
+  */
+  enter(pos, side, mode = this.mode) {
+    if (!this.buffer)
+      return this.yield(this._tree.enter(pos, side, mode));
+    return mode & IterMode.ExcludeBuffers ? false : this.enterChild(1, pos, side);
+  }
+  /**
+  Move to the node's parent node, if this isn't the top node.
+  */
+  parent() {
+    if (!this.buffer)
+      return this.yieldNode(this.mode & IterMode.IncludeAnonymous ? this._tree._parent : this._tree.parent);
+    if (this.stack.length)
+      return this.yieldBuf(this.stack.pop());
+    let parent = this.mode & IterMode.IncludeAnonymous ? this.buffer.parent : this.buffer.parent.nextSignificantParent();
+    this.buffer = null;
+    return this.yieldNode(parent);
+  }
+  /**
+  @internal
+  */
+  sibling(dir) {
+    if (!this.buffer)
+      return !this._tree._parent ? false : this.yield(this._tree.index < 0 ? null : this._tree._parent.nextChild(this._tree.index + dir, dir, 0, 4, this.mode));
+    let { buffer } = this.buffer, d = this.stack.length - 1;
+    if (dir < 0) {
+      let parentStart = d < 0 ? 0 : this.stack[d] + 4;
+      if (this.index != parentStart)
+        return this.yieldBuf(buffer.findChild(
+          parentStart,
+          this.index,
+          -1,
+          0,
+          4
+          /* Side.DontCare */
+        ));
+    } else {
+      let after = buffer.buffer[this.index + 3];
+      if (after < (d < 0 ? buffer.buffer.length : buffer.buffer[this.stack[d] + 3]))
+        return this.yieldBuf(after);
+    }
+    return d < 0 ? this.yield(this.buffer.parent.nextChild(this.buffer.index + dir, dir, 0, 4, this.mode)) : false;
+  }
+  /**
+  Move to this node's next sibling, if any.
+  */
+  nextSibling() {
+    return this.sibling(1);
+  }
+  /**
+  Move to this node's previous sibling, if any.
+  */
+  prevSibling() {
+    return this.sibling(-1);
+  }
+  atLastNode(dir) {
+    let index, parent, { buffer } = this;
+    if (buffer) {
+      if (dir > 0) {
+        if (this.index < buffer.buffer.buffer.length)
+          return false;
+      } else {
+        for (let i = 0; i < this.index; i++)
+          if (buffer.buffer.buffer[i + 3] < this.index)
+            return false;
+      }
+      ({ index, parent } = buffer);
+    } else {
+      ({ index, _parent: parent } = this._tree);
+    }
+    for (; parent; { index, _parent: parent } = parent) {
+      if (index > -1)
+        for (let i = index + dir, e = dir < 0 ? -1 : parent._tree.children.length; i != e; i += dir) {
+          let child = parent._tree.children[i];
+          if (this.mode & IterMode.IncludeAnonymous || child instanceof TreeBuffer || !child.type.isAnonymous || hasChild(child))
+            return false;
+        }
+    }
+    return true;
+  }
+  move(dir, enter) {
+    if (enter && this.enterChild(
+      dir,
+      0,
+      4
+      /* Side.DontCare */
+    ))
+      return true;
+    for (; ; ) {
+      if (this.sibling(dir))
+        return true;
+      if (this.atLastNode(dir) || !this.parent())
+        return false;
+    }
+  }
+  /**
+  Move to the next node in a
+  [pre-order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order,_NLR)
+  traversal, going from a node to its first child or, if the
+  current node is empty or `enter` is false, its next sibling or
+  the next sibling of the first parent node that has one.
+  */
+  next(enter = true) {
+    return this.move(1, enter);
+  }
+  /**
+  Move to the next node in a last-to-first pre-order traversal. A
+  node is followed by its last child or, if it has none, its
+  previous sibling or the previous sibling of the first parent
+  node that has one.
+  */
+  prev(enter = true) {
+    return this.move(-1, enter);
+  }
+  /**
+  Move the cursor to the innermost node that covers `pos`. If
+  `side` is -1, it will enter nodes that end at `pos`. If it is 1,
+  it will enter nodes that start at `pos`.
+  */
+  moveTo(pos, side = 0) {
+    while (this.from == this.to || (side < 1 ? this.from >= pos : this.from > pos) || (side > -1 ? this.to <= pos : this.to < pos))
+      if (!this.parent())
+        break;
+    while (this.enterChild(1, pos, side)) {
+    }
+    return this;
+  }
+  /**
+  Get a [syntax node](#common.SyntaxNode) at the cursor's current
+  position.
+  */
+  get node() {
+    if (!this.buffer)
+      return this._tree;
+    let cache = this.bufferNode, result = null, depth = 0;
+    if (cache && cache.context == this.buffer) {
+      scan:
+        for (let index = this.index, d = this.stack.length; d >= 0; ) {
+          for (let c = cache; c; c = c._parent)
+            if (c.index == index) {
+              if (index == this.index)
+                return c;
+              result = c;
+              depth = d + 1;
+              break scan;
+            }
+          index = this.stack[--d];
+        }
+    }
+    for (let i = depth; i < this.stack.length; i++)
+      result = new BufferNode(this.buffer, result, this.stack[i]);
+    return this.bufferNode = new BufferNode(this.buffer, result, this.index);
+  }
+  /**
+  Get the [tree](#common.Tree) that represents the current node, if
+  any. Will return null when the node is in a [tree
+  buffer](#common.TreeBuffer).
+  */
+  get tree() {
+    return this.buffer ? null : this._tree._tree;
+  }
+  /**
+  Iterate over the current node and all its descendants, calling
+  `enter` when entering a node and `leave`, if given, when leaving
+  one. When `enter` returns `false`, any children of that node are
+  skipped, and `leave` isn't called for it.
+  */
+  iterate(enter, leave) {
+    for (let depth = 0; ; ) {
+      let mustLeave = false;
+      if (this.type.isAnonymous || enter(this) !== false) {
+        if (this.firstChild()) {
+          depth++;
+          continue;
+        }
+        if (!this.type.isAnonymous)
+          mustLeave = true;
+      }
+      for (; ; ) {
+        if (mustLeave && leave)
+          leave(this);
+        mustLeave = this.type.isAnonymous;
+        if (!depth)
+          return;
+        if (this.nextSibling())
+          break;
+        this.parent();
+        depth--;
+        mustLeave = true;
+      }
+    }
+  }
+  /**
+  Test whether the current node matches a given context—a sequence
+  of direct parent node names. Empty strings in the context array
+  are treated as wildcards.
+  */
+  matchContext(context) {
+    if (!this.buffer)
+      return matchNodeContext(this.node.parent, context);
+    let { buffer } = this.buffer, { types } = buffer.set;
+    for (let i = context.length - 1, d = this.stack.length - 1; i >= 0; d--) {
+      if (d < 0)
+        return matchNodeContext(this._tree, context, i);
+      let type = types[buffer.buffer[this.stack[d]]];
+      if (!type.isAnonymous) {
+        if (context[i] && context[i] != type.name)
+          return false;
+        i--;
+      }
+    }
+    return true;
+  }
+};
+function hasChild(tree2) {
+  return tree2.children.some((ch) => ch instanceof TreeBuffer || !ch.type.isAnonymous || hasChild(ch));
+}
+function buildTree(data) {
+  var _a2;
+  let { buffer, nodeSet, maxBufferLength = DefaultBufferLength, reused = [], minRepeatType = nodeSet.types.length } = data;
+  let cursor = Array.isArray(buffer) ? new FlatBufferCursor(buffer, buffer.length) : buffer;
+  let types = nodeSet.types;
+  let contextHash = 0, lookAhead = 0;
+  function takeNode(parentStart, minPos, children2, positions2, inRepeat, depth) {
+    let { id, start, end, size } = cursor;
+    let lookAheadAtStart = lookAhead, contextAtStart = contextHash;
+    if (size < 0) {
+      cursor.next();
+      if (size == -1) {
+        let node2 = reused[id];
+        children2.push(node2);
+        positions2.push(start - parentStart);
+        return;
+      } else if (size == -3) {
+        contextHash = id;
+        return;
+      } else if (size == -4) {
+        lookAhead = id;
+        return;
+      } else {
+        throw new RangeError(`Unrecognized record size: ${size}`);
+      }
+    }
+    let type = types[id], node, buffer2;
+    let startPos = start - parentStart;
+    if (end - start <= maxBufferLength && (buffer2 = findBufferSize(cursor.pos - minPos, inRepeat))) {
+      let data2 = new Uint16Array(buffer2.size - buffer2.skip);
+      let endPos = cursor.pos - buffer2.size, index = data2.length;
+      while (cursor.pos > endPos)
+        index = copyToBuffer(buffer2.start, data2, index);
+      node = new TreeBuffer(data2, end - buffer2.start, nodeSet);
+      startPos = buffer2.start - parentStart;
+    } else {
+      let endPos = cursor.pos - size;
+      cursor.next();
+      let localChildren = [], localPositions = [];
+      let localInRepeat = id >= minRepeatType ? id : -1;
+      let lastGroup = 0, lastEnd = end, groupLookAhead = lookAheadAtStart;
+      while (cursor.pos > endPos) {
+        if (localInRepeat >= 0 && cursor.id == localInRepeat && cursor.size >= 0) {
+          if (cursor.end <= lastEnd - maxBufferLength) {
+            makeRepeatLeaf(localChildren, localPositions, start, lastGroup, cursor.end, lastEnd, localInRepeat, groupLookAhead, contextAtStart);
+            lastGroup = localChildren.length;
+            lastEnd = cursor.end;
+            groupLookAhead = lookAhead;
+          }
+          cursor.next();
+        } else if (depth > 2500) {
+          takeFlatNode(start, endPos, localChildren, localPositions);
+        } else {
+          if (localInRepeat >= 0 && cursor.size == -1 && reused[cursor.id].type == nodeSet.types[localInRepeat]) {
+            if (lastGroup < localChildren.length)
+              makeRepeatLeaf(localChildren, localPositions, start, lastGroup, cursor.end, lastEnd, localInRepeat, groupLookAhead, contextAtStart);
+            lastGroup = localChildren.length + 1;
+            lastEnd = cursor.start;
+            groupLookAhead = lookAhead;
+          }
+          takeNode(start, endPos, localChildren, localPositions, localInRepeat, depth + 1);
+        }
+      }
+      if (localInRepeat >= 0 && lastGroup > 0 && lastGroup < localChildren.length)
+        makeRepeatLeaf(localChildren, localPositions, start, lastGroup, start, lastEnd, localInRepeat, groupLookAhead, contextAtStart);
+      localChildren.reverse();
+      localPositions.reverse();
+      if (localInRepeat > -1 && lastGroup > 0) {
+        let make = makeBalanced(type, contextAtStart);
+        node = balanceRange(type, localChildren, localPositions, 0, localChildren.length, 0, end - start, make, make);
+      } else {
+        node = makeTree(type, localChildren, localPositions, end - start, lookAheadAtStart - end, contextAtStart);
+      }
+    }
+    children2.push(node);
+    positions2.push(startPos);
+  }
+  function takeFlatNode(parentStart, minPos, children2, positions2) {
+    let nodes = [];
+    let nodeCount = 0, stopAt = -1;
+    while (cursor.pos > minPos) {
+      let { id, start, end, size } = cursor;
+      if (size > 4) {
+        cursor.next();
+      } else if (stopAt > -1 && start < stopAt) {
+        break;
+      } else {
+        if (stopAt < 0)
+          stopAt = end - maxBufferLength;
+        nodes.push(id, start, end);
+        nodeCount++;
+        cursor.next();
+      }
+    }
+    if (nodeCount) {
+      let buffer2 = new Uint16Array(nodeCount * 4);
+      let start = nodes[nodes.length - 2];
+      for (let i = nodes.length - 3, j = 0; i >= 0; i -= 3) {
+        buffer2[j++] = nodes[i];
+        buffer2[j++] = nodes[i + 1] - start;
+        buffer2[j++] = nodes[i + 2] - start;
+        buffer2[j++] = j;
+      }
+      children2.push(new TreeBuffer(buffer2, nodes[2] - start, nodeSet));
+      positions2.push(start - parentStart);
+    }
+  }
+  function makeBalanced(type, contextHash2) {
+    return (children2, positions2, length2) => {
+      let lookAhead2 = 0, lastI = children2.length - 1, last, lookAheadProp;
+      if (lastI >= 0 && (last = children2[lastI]) instanceof Tree) {
+        if (!lastI && last.type == type && last.length == length2)
+          return last;
+        if (lookAheadProp = last.prop(NodeProp.lookAhead))
+          lookAhead2 = positions2[lastI] + last.length + lookAheadProp - length2;
+      }
+      return makeTree(type, children2, positions2, length2, lookAhead2, contextHash2);
+    };
+  }
+  function makeRepeatLeaf(children2, positions2, base, i, from, to, type, lookAhead2, contextHash2) {
+    let localChildren = [], localPositions = [];
+    while (children2.length > i) {
+      localChildren.push(children2.pop());
+      localPositions.push(positions2.pop() + base - from);
+    }
+    children2.push(makeTree(nodeSet.types[type], localChildren, localPositions, to - from, lookAhead2 - to, contextHash2));
+    positions2.push(from - base);
+  }
+  function makeTree(type, children2, positions2, length2, lookAhead2, contextHash2, props) {
+    if (contextHash2) {
+      let pair = [NodeProp.contextHash, contextHash2];
+      props = props ? [pair].concat(props) : [pair];
+    }
+    if (lookAhead2 > 25) {
+      let pair = [NodeProp.lookAhead, lookAhead2];
+      props = props ? [pair].concat(props) : [pair];
+    }
+    return new Tree(type, children2, positions2, length2, props);
+  }
+  function findBufferSize(maxSize, inRepeat) {
+    let fork = cursor.fork();
+    let size = 0, start = 0, skip = 0, minStart = fork.end - maxBufferLength;
+    let result = { size: 0, start: 0, skip: 0 };
+    scan:
+      for (let minPos = fork.pos - maxSize; fork.pos > minPos; ) {
+        let nodeSize2 = fork.size;
+        if (fork.id == inRepeat && nodeSize2 >= 0) {
+          result.size = size;
+          result.start = start;
+          result.skip = skip;
+          skip += 4;
+          size += 4;
+          fork.next();
+          continue;
+        }
+        let startPos = fork.pos - nodeSize2;
+        if (nodeSize2 < 0 || startPos < minPos || fork.start < minStart)
+          break;
+        let localSkipped = fork.id >= minRepeatType ? 4 : 0;
+        let nodeStart = fork.start;
+        fork.next();
+        while (fork.pos > startPos) {
+          if (fork.size < 0) {
+            if (fork.size == -3 || fork.size == -4)
+              localSkipped += 4;
+            else
+              break scan;
+          } else if (fork.id >= minRepeatType) {
+            localSkipped += 4;
+          }
+          fork.next();
+        }
+        start = nodeStart;
+        size += nodeSize2;
+        skip += localSkipped;
+      }
+    if (inRepeat < 0 || size == maxSize) {
+      result.size = size;
+      result.start = start;
+      result.skip = skip;
+    }
+    return result.size > 4 ? result : void 0;
+  }
+  function copyToBuffer(bufferStart, buffer2, index) {
+    let { id, start, end, size } = cursor;
+    cursor.next();
+    if (size >= 0 && id < minRepeatType) {
+      let startIndex = index;
+      if (size > 4) {
+        let endPos = cursor.pos - (size - 4);
+        while (cursor.pos > endPos)
+          index = copyToBuffer(bufferStart, buffer2, index);
+      }
+      buffer2[--index] = startIndex;
+      buffer2[--index] = end - bufferStart;
+      buffer2[--index] = start - bufferStart;
+      buffer2[--index] = id;
+    } else if (size == -3) {
+      contextHash = id;
+    } else if (size == -4) {
+      lookAhead = id;
+    }
+    return index;
+  }
+  let children = [], positions = [];
+  while (cursor.pos > 0)
+    takeNode(data.start || 0, data.bufferStart || 0, children, positions, -1, 0);
+  let length = (_a2 = data.length) !== null && _a2 !== void 0 ? _a2 : children.length ? positions[0] + children[0].length : 0;
+  return new Tree(types[data.topID], children.reverse(), positions.reverse(), length);
+}
+var nodeSizeCache = /* @__PURE__ */ new WeakMap();
+function nodeSize(balanceType, node) {
+  if (!balanceType.isAnonymous || node instanceof TreeBuffer || node.type != balanceType)
+    return 1;
+  let size = nodeSizeCache.get(node);
+  if (size == null) {
+    size = 1;
+    for (let child of node.children) {
+      if (child.type != balanceType || !(child instanceof Tree)) {
+        size = 1;
+        break;
+      }
+      size += nodeSize(balanceType, child);
+    }
+    nodeSizeCache.set(node, size);
+  }
+  return size;
+}
+function balanceRange(balanceType, children, positions, from, to, start, length, mkTop, mkTree) {
+  let total = 0;
+  for (let i = from; i < to; i++)
+    total += nodeSize(balanceType, children[i]);
+  let maxChild = Math.ceil(
+    total * 1.5 / 8
+    /* Balance.BranchFactor */
+  );
+  let localChildren = [], localPositions = [];
+  function divide(children2, positions2, from2, to2, offset) {
+    for (let i = from2; i < to2; ) {
+      let groupFrom = i, groupStart = positions2[i], groupSize = nodeSize(balanceType, children2[i]);
+      i++;
+      for (; i < to2; i++) {
+        let nextSize = nodeSize(balanceType, children2[i]);
+        if (groupSize + nextSize >= maxChild)
+          break;
+        groupSize += nextSize;
+      }
+      if (i == groupFrom + 1) {
+        if (groupSize > maxChild) {
+          let only = children2[groupFrom];
+          divide(only.children, only.positions, 0, only.children.length, positions2[groupFrom] + offset);
+          continue;
+        }
+        localChildren.push(children2[groupFrom]);
+      } else {
+        let length2 = positions2[i - 1] + children2[i - 1].length - groupStart;
+        localChildren.push(balanceRange(balanceType, children2, positions2, groupFrom, i, groupStart, length2, null, mkTree));
+      }
+      localPositions.push(groupStart + offset - start);
+    }
+  }
+  divide(children, positions, from, to, 0);
+  return (mkTop || mkTree)(localChildren, localPositions, length);
+}
+var TreeFragment = class {
+  /**
+  Construct a tree fragment. You'll usually want to use
+  [`addTree`](#common.TreeFragment^addTree) and
+  [`applyChanges`](#common.TreeFragment^applyChanges) instead of
+  calling this directly.
+  */
+  constructor(from, to, tree2, offset, openStart = false, openEnd = false) {
+    this.from = from;
+    this.to = to;
+    this.tree = tree2;
+    this.offset = offset;
+    this.open = (openStart ? 1 : 0) | (openEnd ? 2 : 0);
+  }
+  /**
+  Whether the start of the fragment represents the start of a
+  parse, or the end of a change. (In the second case, it may not
+  be safe to reuse some nodes at the start, depending on the
+  parsing algorithm.)
+  */
+  get openStart() {
+    return (this.open & 1) > 0;
+  }
+  /**
+  Whether the end of the fragment represents the end of a
+  full-document parse, or the start of a change.
+  */
+  get openEnd() {
+    return (this.open & 2) > 0;
+  }
+  /**
+  Create a set of fragments from a freshly parsed tree, or update
+  an existing set of fragments by replacing the ones that overlap
+  with a tree with content from the new tree. When `partial` is
+  true, the parse is treated as incomplete, and the resulting
+  fragment has [`openEnd`](#common.TreeFragment.openEnd) set to
+  true.
+  */
+  static addTree(tree2, fragments = [], partial = false) {
+    let result = [new TreeFragment(0, tree2.length, tree2, 0, false, partial)];
+    for (let f of fragments)
+      if (f.to > tree2.length)
+        result.push(f);
+    return result;
+  }
+  /**
+  Apply a set of edits to an array of fragments, removing or
+  splitting fragments as necessary to remove edited ranges, and
+  adjusting offsets for fragments that moved.
+  */
+  static applyChanges(fragments, changes, minGap = 128) {
+    if (!changes.length)
+      return fragments;
+    let result = [];
+    let fI = 1, nextF = fragments.length ? fragments[0] : null;
+    for (let cI = 0, pos = 0, off = 0; ; cI++) {
+      let nextC = cI < changes.length ? changes[cI] : null;
+      let nextPos = nextC ? nextC.fromA : 1e9;
+      if (nextPos - pos >= minGap)
+        while (nextF && nextF.from < nextPos) {
+          let cut = nextF;
+          if (pos >= cut.from || nextPos <= cut.to || off) {
+            let fFrom = Math.max(cut.from, pos) - off, fTo = Math.min(cut.to, nextPos) - off;
+            cut = fFrom >= fTo ? null : new TreeFragment(fFrom, fTo, cut.tree, cut.offset + off, cI > 0, !!nextC);
+          }
+          if (cut)
+            result.push(cut);
+          if (nextF.to > nextPos)
+            break;
+          nextF = fI < fragments.length ? fragments[fI++] : null;
+        }
+      if (!nextC)
+        break;
+      pos = nextC.toA;
+      off = nextC.toA - nextC.toB;
+    }
+    return result;
+  }
+};
+var Parser = class {
+  /**
+  Start a parse, returning a [partial parse](#common.PartialParse)
+  object. [`fragments`](#common.TreeFragment) can be passed in to
+  make the parse incremental.
+  
+  By default, the entire input is parsed. You can pass `ranges`,
+  which should be a sorted array of non-empty, non-overlapping
+  ranges, to parse only those ranges. The tree returned in that
+  case will start at `ranges[0].from`.
+  */
+  startParse(input, fragments, ranges) {
+    if (typeof input == "string")
+      input = new StringInput(input);
+    ranges = !ranges ? [new Range(0, input.length)] : ranges.length ? ranges.map((r) => new Range(r.from, r.to)) : [new Range(0, 0)];
+    return this.createParse(input, fragments || [], ranges);
+  }
+  /**
+  Run a full parse, returning the resulting tree.
+  */
+  parse(input, fragments, ranges) {
+    let parse = this.startParse(input, fragments, ranges);
+    for (; ; ) {
+      let done = parse.advance();
+      if (done)
+        return done;
+    }
+  }
+};
+var StringInput = class {
+  constructor(string2) {
+    this.string = string2;
+  }
+  get length() {
+    return this.string.length;
+  }
+  chunk(from) {
+    return this.string.slice(from);
+  }
+  get lineChunks() {
+    return false;
+  }
+  read(from, to) {
+    return this.string.slice(from, to);
+  }
+};
+var stoppedInner = new NodeProp({ perNode: true });
+
+// node_modules/@lezer/highlight/dist/index.js
+var nextTagID = 0;
+var Tag = class {
+  /**
+  @internal
+  */
+  constructor(name2, set, base, modified) {
+    this.name = name2;
+    this.set = set;
+    this.base = base;
+    this.modified = modified;
+    this.id = nextTagID++;
+  }
+  toString() {
+    let { name: name2 } = this;
+    for (let mod of this.modified)
+      if (mod.name)
+        name2 = `${mod.name}(${name2})`;
+    return name2;
+  }
+  static define(nameOrParent, parent) {
+    let name2 = typeof nameOrParent == "string" ? nameOrParent : "?";
+    if (nameOrParent instanceof Tag)
+      parent = nameOrParent;
+    if (parent === null || parent === void 0 ? void 0 : parent.base)
+      throw new Error("Can not derive from a modified tag");
+    let tag = new Tag(name2, [], null, []);
+    tag.set.push(tag);
+    if (parent)
+      for (let t3 of parent.set)
+        tag.set.push(t3);
+    return tag;
+  }
+  /**
+  Define a tag _modifier_, which is a function that, given a tag,
+  will return a tag that is a subtag of the original. Applying the
+  same modifier to a twice tag will return the same value (`m1(t1)
+  == m1(t1)`) and applying multiple modifiers will, regardless or
+  order, produce the same tag (`m1(m2(t1)) == m2(m1(t1))`).
+  
+  When multiple modifiers are applied to a given base tag, each
+  smaller set of modifiers is registered as a parent, so that for
+  example `m1(m2(m3(t1)))` is a subtype of `m1(m2(t1))`,
+  `m1(m3(t1)`, and so on.
+  */
+  static defineModifier(name2) {
+    let mod = new Modifier(name2);
+    return (tag) => {
+      if (tag.modified.indexOf(mod) > -1)
+        return tag;
+      return Modifier.get(tag.base || tag, tag.modified.concat(mod).sort((a, b) => a.id - b.id));
+    };
+  }
+};
+var nextModifierID = 0;
+var Modifier = class {
+  constructor(name2) {
+    this.name = name2;
+    this.instances = [];
+    this.id = nextModifierID++;
+  }
+  static get(base, mods) {
+    if (!mods.length)
+      return base;
+    let exists = mods[0].instances.find((t3) => t3.base == base && sameArray(mods, t3.modified));
+    if (exists)
+      return exists;
+    let set = [], tag = new Tag(base.name, set, base, mods);
+    for (let m of mods)
+      m.instances.push(tag);
+    let configs = powerSet(mods);
+    for (let parent of base.set)
+      if (!parent.modified.length)
+        for (let config of configs)
+          set.push(Modifier.get(parent, config));
+    return tag;
+  }
+};
+function sameArray(a, b) {
+  return a.length == b.length && a.every((x, i) => x == b[i]);
+}
+function powerSet(array) {
+  let sets = [[]];
+  for (let i = 0; i < array.length; i++) {
+    for (let j = 0, e = sets.length; j < e; j++) {
+      sets.push(sets[j].concat(array[i]));
+    }
+  }
+  return sets.sort((a, b) => b.length - a.length);
+}
+function styleTags(spec) {
+  let byName = /* @__PURE__ */ Object.create(null);
+  for (let prop in spec) {
+    let tags2 = spec[prop];
+    if (!Array.isArray(tags2))
+      tags2 = [tags2];
+    for (let part of prop.split(" "))
+      if (part) {
+        let pieces = [], mode = 2, rest = part;
+        for (let pos = 0; ; ) {
+          if (rest == "..." && pos > 0 && pos + 3 == part.length) {
+            mode = 1;
+            break;
+          }
+          let m = /^"(?:[^"\\]|\\.)*?"|[^\/!]+/.exec(rest);
+          if (!m)
+            throw new RangeError("Invalid path: " + part);
+          pieces.push(m[0] == "*" ? "" : m[0][0] == '"' ? JSON.parse(m[0]) : m[0]);
+          pos += m[0].length;
+          if (pos == part.length)
+            break;
+          let next = part[pos++];
+          if (pos == part.length && next == "!") {
+            mode = 0;
+            break;
+          }
+          if (next != "/")
+            throw new RangeError("Invalid path: " + part);
+          rest = part.slice(pos);
+        }
+        let last = pieces.length - 1, inner = pieces[last];
+        if (!inner)
+          throw new RangeError("Invalid path: " + part);
+        let rule = new Rule(tags2, mode, last > 0 ? pieces.slice(0, last) : null);
+        byName[inner] = rule.sort(byName[inner]);
+      }
+  }
+  return ruleNodeProp.add(byName);
+}
+var ruleNodeProp = new NodeProp({
+  combine(a, b) {
+    let cur, root, take;
+    while (a || b) {
+      if (!a || b && a.depth <= b.depth) {
+        take = b;
+        b = b.next;
+      } else {
+        take = a;
+        a = a.next;
+      }
+      if (cur && cur.mode == take.mode && !take.context && !cur.context)
+        continue;
+      let copy = new Rule(take.tags, take.mode, take.context);
+      if (cur)
+        cur.next = copy;
+      else
+        root = copy;
+      cur = copy;
+    }
+    return root;
+  }
+});
+var Rule = class {
+  constructor(tags2, mode, context, next) {
+    this.tags = tags2;
+    this.mode = mode;
+    this.context = context;
+    this.next = next;
+  }
+  get opaque() {
+    return this.mode == 0;
+  }
+  get inherit() {
+    return this.mode == 1;
+  }
+  sort(other) {
+    if (!other || other.depth < this.depth) {
+      this.next = other;
+      return this;
+    }
+    other.next = this.sort(other.next);
+    return other;
+  }
+  get depth() {
+    return this.context ? this.context.length : 0;
+  }
+};
+Rule.empty = new Rule([], 2, null);
+function tagHighlighter(tags2, options) {
+  let map = /* @__PURE__ */ Object.create(null);
+  for (let style of tags2) {
+    if (!Array.isArray(style.tag))
+      map[style.tag.id] = style.class;
+    else
+      for (let tag of style.tag)
+        map[tag.id] = style.class;
+  }
+  let { scope, all = null } = options || {};
+  return {
+    style: (tags3) => {
+      let cls = all;
+      for (let tag of tags3) {
+        for (let sub of tag.set) {
+          let tagClass = map[sub.id];
+          if (tagClass) {
+            cls = cls ? cls + " " + tagClass : tagClass;
+            break;
+          }
+        }
+      }
+      return cls;
+    },
+    scope
   };
-  this.addCommand({
-    id: "insert-text",
-    name: "Insert normal text",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["text"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-heading1",
-    name: "Insert Heading-1",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["heading1"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-heading2",
-    name: "Insert Heading-2",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["heading2"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-heading3",
-    name: "Insert Heading-3",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["heading3"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-heading4",
-    name: "Insert Heading-4",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["heading4"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-heading5",
-    name: "Insert Heading-5",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["heading5"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-heading6",
-    name: "Insert Heading-6",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["heading6"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-todo",
-    name: "Insert TodoList",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["todoList"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-bulletList",
-    name: "Insert BulletList",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["bulletList"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-numberList",
-    name: "Insert NumberList",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["numberList"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-bookmark",
-    name: "Insert BookMark",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["bookmark"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-divide",
-    name: "Insert Divide",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["divide"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-quote",
-    name: "Insert Quote",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["quote"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-note-callout",
-    name: "Insert Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["noteCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-abstract-callout",
-    name: "Insert Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["abstractCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-info-callout",
-    name: "Insert Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["infoCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-todo-callout",
-    name: "Insert Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["todoCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-tip-callout",
-    name: "Insert Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["tipCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-success-callout",
-    name: "Success Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["successCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-question-callout",
-    name: "Question Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["questionCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-warning-callout",
-    name: "Warning Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["warningCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-failure-callout",
-    name: "Failure Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["failureCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-danger-callout",
-    name: "Danger Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["dangerCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-bug-callout",
-    name: "Bug Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["bugCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-example-callout",
-    name: "Example Callout",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["exampleCallout"]);
-    }
-  });
-  this.addCommand({
-    id: "insert-mathblock",
-    name: "Insert Math Block",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["math"]);
-      CONTENT_MAP["code"];
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian5.MarkdownView);
-      if (view) {
-        const cursor = view.editor.getCursor();
-        const editLine = view.editor.getLine(cursor.line);
-        view.editor.setCursor(cursor.line - 1);
-        view.editor.focus();
+}
+var t2 = Tag.define;
+var comment = t2();
+var name = t2();
+var typeName = t2(name);
+var propertyName = t2(name);
+var literal = t2();
+var string = t2(literal);
+var number = t2(literal);
+var content = t2();
+var heading = t2(content);
+var keyword = t2();
+var operator = t2();
+var punctuation = t2();
+var bracket = t2(punctuation);
+var meta = t2();
+var tags = {
+  /**
+  A comment.
+  */
+  comment,
+  /**
+  A line [comment](#highlight.tags.comment).
+  */
+  lineComment: t2(comment),
+  /**
+  A block [comment](#highlight.tags.comment).
+  */
+  blockComment: t2(comment),
+  /**
+  A documentation [comment](#highlight.tags.comment).
+  */
+  docComment: t2(comment),
+  /**
+  Any kind of identifier.
+  */
+  name,
+  /**
+  The [name](#highlight.tags.name) of a variable.
+  */
+  variableName: t2(name),
+  /**
+  A type [name](#highlight.tags.name).
+  */
+  typeName,
+  /**
+  A tag name (subtag of [`typeName`](#highlight.tags.typeName)).
+  */
+  tagName: t2(typeName),
+  /**
+  A property or field [name](#highlight.tags.name).
+  */
+  propertyName,
+  /**
+  An attribute name (subtag of [`propertyName`](#highlight.tags.propertyName)).
+  */
+  attributeName: t2(propertyName),
+  /**
+  The [name](#highlight.tags.name) of a class.
+  */
+  className: t2(name),
+  /**
+  A label [name](#highlight.tags.name).
+  */
+  labelName: t2(name),
+  /**
+  A namespace [name](#highlight.tags.name).
+  */
+  namespace: t2(name),
+  /**
+  The [name](#highlight.tags.name) of a macro.
+  */
+  macroName: t2(name),
+  /**
+  A literal value.
+  */
+  literal,
+  /**
+  A string [literal](#highlight.tags.literal).
+  */
+  string,
+  /**
+  A documentation [string](#highlight.tags.string).
+  */
+  docString: t2(string),
+  /**
+  A character literal (subtag of [string](#highlight.tags.string)).
+  */
+  character: t2(string),
+  /**
+  An attribute value (subtag of [string](#highlight.tags.string)).
+  */
+  attributeValue: t2(string),
+  /**
+  A number [literal](#highlight.tags.literal).
+  */
+  number,
+  /**
+  An integer [number](#highlight.tags.number) literal.
+  */
+  integer: t2(number),
+  /**
+  A floating-point [number](#highlight.tags.number) literal.
+  */
+  float: t2(number),
+  /**
+  A boolean [literal](#highlight.tags.literal).
+  */
+  bool: t2(literal),
+  /**
+  Regular expression [literal](#highlight.tags.literal).
+  */
+  regexp: t2(literal),
+  /**
+  An escape [literal](#highlight.tags.literal), for example a
+  backslash escape in a string.
+  */
+  escape: t2(literal),
+  /**
+  A color [literal](#highlight.tags.literal).
+  */
+  color: t2(literal),
+  /**
+  A URL [literal](#highlight.tags.literal).
+  */
+  url: t2(literal),
+  /**
+  A language keyword.
+  */
+  keyword,
+  /**
+  The [keyword](#highlight.tags.keyword) for the self or this
+  object.
+  */
+  self: t2(keyword),
+  /**
+  The [keyword](#highlight.tags.keyword) for null.
+  */
+  null: t2(keyword),
+  /**
+  A [keyword](#highlight.tags.keyword) denoting some atomic value.
+  */
+  atom: t2(keyword),
+  /**
+  A [keyword](#highlight.tags.keyword) that represents a unit.
+  */
+  unit: t2(keyword),
+  /**
+  A modifier [keyword](#highlight.tags.keyword).
+  */
+  modifier: t2(keyword),
+  /**
+  A [keyword](#highlight.tags.keyword) that acts as an operator.
+  */
+  operatorKeyword: t2(keyword),
+  /**
+  A control-flow related [keyword](#highlight.tags.keyword).
+  */
+  controlKeyword: t2(keyword),
+  /**
+  A [keyword](#highlight.tags.keyword) that defines something.
+  */
+  definitionKeyword: t2(keyword),
+  /**
+  A [keyword](#highlight.tags.keyword) related to defining or
+  interfacing with modules.
+  */
+  moduleKeyword: t2(keyword),
+  /**
+  An operator.
+  */
+  operator,
+  /**
+  An [operator](#highlight.tags.operator) that dereferences something.
+  */
+  derefOperator: t2(operator),
+  /**
+  Arithmetic-related [operator](#highlight.tags.operator).
+  */
+  arithmeticOperator: t2(operator),
+  /**
+  Logical [operator](#highlight.tags.operator).
+  */
+  logicOperator: t2(operator),
+  /**
+  Bit [operator](#highlight.tags.operator).
+  */
+  bitwiseOperator: t2(operator),
+  /**
+  Comparison [operator](#highlight.tags.operator).
+  */
+  compareOperator: t2(operator),
+  /**
+  [Operator](#highlight.tags.operator) that updates its operand.
+  */
+  updateOperator: t2(operator),
+  /**
+  [Operator](#highlight.tags.operator) that defines something.
+  */
+  definitionOperator: t2(operator),
+  /**
+  Type-related [operator](#highlight.tags.operator).
+  */
+  typeOperator: t2(operator),
+  /**
+  Control-flow [operator](#highlight.tags.operator).
+  */
+  controlOperator: t2(operator),
+  /**
+  Program or markup punctuation.
+  */
+  punctuation,
+  /**
+  [Punctuation](#highlight.tags.punctuation) that separates
+  things.
+  */
+  separator: t2(punctuation),
+  /**
+  Bracket-style [punctuation](#highlight.tags.punctuation).
+  */
+  bracket,
+  /**
+  Angle [brackets](#highlight.tags.bracket) (usually `<` and `>`
+  tokens).
+  */
+  angleBracket: t2(bracket),
+  /**
+  Square [brackets](#highlight.tags.bracket) (usually `[` and `]`
+  tokens).
+  */
+  squareBracket: t2(bracket),
+  /**
+  Parentheses (usually `(` and `)` tokens). Subtag of
+  [bracket](#highlight.tags.bracket).
+  */
+  paren: t2(bracket),
+  /**
+  Braces (usually `{` and `}` tokens). Subtag of
+  [bracket](#highlight.tags.bracket).
+  */
+  brace: t2(bracket),
+  /**
+  Content, for example plain text in XML or markup documents.
+  */
+  content,
+  /**
+  [Content](#highlight.tags.content) that represents a heading.
+  */
+  heading,
+  /**
+  A level 1 [heading](#highlight.tags.heading).
+  */
+  heading1: t2(heading),
+  /**
+  A level 2 [heading](#highlight.tags.heading).
+  */
+  heading2: t2(heading),
+  /**
+  A level 3 [heading](#highlight.tags.heading).
+  */
+  heading3: t2(heading),
+  /**
+  A level 4 [heading](#highlight.tags.heading).
+  */
+  heading4: t2(heading),
+  /**
+  A level 5 [heading](#highlight.tags.heading).
+  */
+  heading5: t2(heading),
+  /**
+  A level 6 [heading](#highlight.tags.heading).
+  */
+  heading6: t2(heading),
+  /**
+  A prose [content](#highlight.tags.content) separator (such as a horizontal rule).
+  */
+  contentSeparator: t2(content),
+  /**
+  [Content](#highlight.tags.content) that represents a list.
+  */
+  list: t2(content),
+  /**
+  [Content](#highlight.tags.content) that represents a quote.
+  */
+  quote: t2(content),
+  /**
+  [Content](#highlight.tags.content) that is emphasized.
+  */
+  emphasis: t2(content),
+  /**
+  [Content](#highlight.tags.content) that is styled strong.
+  */
+  strong: t2(content),
+  /**
+  [Content](#highlight.tags.content) that is part of a link.
+  */
+  link: t2(content),
+  /**
+  [Content](#highlight.tags.content) that is styled as code or
+  monospace.
+  */
+  monospace: t2(content),
+  /**
+  [Content](#highlight.tags.content) that has a strike-through
+  style.
+  */
+  strikethrough: t2(content),
+  /**
+  Inserted text in a change-tracking format.
+  */
+  inserted: t2(),
+  /**
+  Deleted text.
+  */
+  deleted: t2(),
+  /**
+  Changed text.
+  */
+  changed: t2(),
+  /**
+  An invalid or unsyntactic element.
+  */
+  invalid: t2(),
+  /**
+  Metadata or meta-instruction.
+  */
+  meta,
+  /**
+  [Metadata](#highlight.tags.meta) that applies to the entire
+  document.
+  */
+  documentMeta: t2(meta),
+  /**
+  [Metadata](#highlight.tags.meta) that annotates or adds
+  attributes to a given syntactic element.
+  */
+  annotation: t2(meta),
+  /**
+  Processing instruction or preprocessor directive. Subtag of
+  [meta](#highlight.tags.meta).
+  */
+  processingInstruction: t2(meta),
+  /**
+  [Modifier](#highlight.Tag^defineModifier) that indicates that a
+  given element is being defined. Expected to be used with the
+  various [name](#highlight.tags.name) tags.
+  */
+  definition: Tag.defineModifier("definition"),
+  /**
+  [Modifier](#highlight.Tag^defineModifier) that indicates that
+  something is constant. Mostly expected to be used with
+  [variable names](#highlight.tags.variableName).
+  */
+  constant: Tag.defineModifier("constant"),
+  /**
+  [Modifier](#highlight.Tag^defineModifier) used to indicate that
+  a [variable](#highlight.tags.variableName) or [property
+  name](#highlight.tags.propertyName) is being called or defined
+  as a function.
+  */
+  function: Tag.defineModifier("function"),
+  /**
+  [Modifier](#highlight.Tag^defineModifier) that can be applied to
+  [names](#highlight.tags.name) to indicate that they belong to
+  the language's standard environment.
+  */
+  standard: Tag.defineModifier("standard"),
+  /**
+  [Modifier](#highlight.Tag^defineModifier) that indicates a given
+  [names](#highlight.tags.name) is local to some scope.
+  */
+  local: Tag.defineModifier("local"),
+  /**
+  A generic variant [modifier](#highlight.Tag^defineModifier) that
+  can be used to tag language-specific alternative variants of
+  some common tag. It is recommended for themes to define special
+  forms of at least the [string](#highlight.tags.string) and
+  [variable name](#highlight.tags.variableName) tags, since those
+  come up a lot.
+  */
+  special: Tag.defineModifier("special")
+};
+for (let name2 in tags) {
+  let val = tags[name2];
+  if (val instanceof Tag)
+    val.name = name2;
+}
+var classHighlighter = tagHighlighter([
+  { tag: tags.link, class: "tok-link" },
+  { tag: tags.heading, class: "tok-heading" },
+  { tag: tags.emphasis, class: "tok-emphasis" },
+  { tag: tags.strong, class: "tok-strong" },
+  { tag: tags.keyword, class: "tok-keyword" },
+  { tag: tags.atom, class: "tok-atom" },
+  { tag: tags.bool, class: "tok-bool" },
+  { tag: tags.url, class: "tok-url" },
+  { tag: tags.labelName, class: "tok-labelName" },
+  { tag: tags.inserted, class: "tok-inserted" },
+  { tag: tags.deleted, class: "tok-deleted" },
+  { tag: tags.literal, class: "tok-literal" },
+  { tag: tags.string, class: "tok-string" },
+  { tag: tags.number, class: "tok-number" },
+  { tag: [tags.regexp, tags.escape, tags.special(tags.string)], class: "tok-string2" },
+  { tag: tags.variableName, class: "tok-variableName" },
+  { tag: tags.local(tags.variableName), class: "tok-variableName tok-local" },
+  { tag: tags.definition(tags.variableName), class: "tok-variableName tok-definition" },
+  { tag: tags.special(tags.variableName), class: "tok-variableName2" },
+  { tag: tags.definition(tags.propertyName), class: "tok-propertyName tok-definition" },
+  { tag: tags.typeName, class: "tok-typeName" },
+  { tag: tags.namespace, class: "tok-namespace" },
+  { tag: tags.className, class: "tok-className" },
+  { tag: tags.macroName, class: "tok-macroName" },
+  { tag: tags.propertyName, class: "tok-propertyName" },
+  { tag: tags.operator, class: "tok-operator" },
+  { tag: tags.comment, class: "tok-comment" },
+  { tag: tags.meta, class: "tok-meta" },
+  { tag: tags.invalid, class: "tok-invalid" },
+  { tag: tags.punctuation, class: "tok-punctuation" }
+]);
+
+// node_modules/@lezer/markdown/dist/index.js
+var CompositeBlock = class {
+  static create(type, value, from, parentHash, end) {
+    let hash = parentHash + (parentHash << 8) + type + (value << 4) | 0;
+    return new CompositeBlock(type, value, from, hash, end, [], []);
+  }
+  constructor(type, value, from, hash, end, children, positions) {
+    this.type = type;
+    this.value = value;
+    this.from = from;
+    this.hash = hash;
+    this.end = end;
+    this.children = children;
+    this.positions = positions;
+    this.blankFirstLine = false;
+    this.hashProp = [[NodeProp.contextHash, hash]];
+  }
+  addChild(child, pos) {
+    if (child.prop(NodeProp.contextHash) != this.hash)
+      child = new Tree(child.type, child.children, child.positions, child.length, this.hashProp);
+    this.children.push(child);
+    this.positions.push(pos);
+  }
+  toTree(nodeSet, end = this.end) {
+    let last = this.children.length - 1;
+    if (last >= 0)
+      end = Math.max(end, this.positions[last] + this.children[last].length + this.from);
+    return new Tree(nodeSet.types[this.type], this.children, this.positions, end - this.from).balance({
+      makeTree: (children, positions, length) => new Tree(NodeType.none, children, positions, length, this.hashProp)
+    });
+  }
+};
+var Type;
+(function(Type2) {
+  Type2[Type2["Document"] = 1] = "Document";
+  Type2[Type2["CodeBlock"] = 2] = "CodeBlock";
+  Type2[Type2["FencedCode"] = 3] = "FencedCode";
+  Type2[Type2["Blockquote"] = 4] = "Blockquote";
+  Type2[Type2["HorizontalRule"] = 5] = "HorizontalRule";
+  Type2[Type2["BulletList"] = 6] = "BulletList";
+  Type2[Type2["OrderedList"] = 7] = "OrderedList";
+  Type2[Type2["ListItem"] = 8] = "ListItem";
+  Type2[Type2["ATXHeading1"] = 9] = "ATXHeading1";
+  Type2[Type2["ATXHeading2"] = 10] = "ATXHeading2";
+  Type2[Type2["ATXHeading3"] = 11] = "ATXHeading3";
+  Type2[Type2["ATXHeading4"] = 12] = "ATXHeading4";
+  Type2[Type2["ATXHeading5"] = 13] = "ATXHeading5";
+  Type2[Type2["ATXHeading6"] = 14] = "ATXHeading6";
+  Type2[Type2["SetextHeading1"] = 15] = "SetextHeading1";
+  Type2[Type2["SetextHeading2"] = 16] = "SetextHeading2";
+  Type2[Type2["HTMLBlock"] = 17] = "HTMLBlock";
+  Type2[Type2["LinkReference"] = 18] = "LinkReference";
+  Type2[Type2["Paragraph"] = 19] = "Paragraph";
+  Type2[Type2["CommentBlock"] = 20] = "CommentBlock";
+  Type2[Type2["ProcessingInstructionBlock"] = 21] = "ProcessingInstructionBlock";
+  Type2[Type2["Escape"] = 22] = "Escape";
+  Type2[Type2["Entity"] = 23] = "Entity";
+  Type2[Type2["HardBreak"] = 24] = "HardBreak";
+  Type2[Type2["Emphasis"] = 25] = "Emphasis";
+  Type2[Type2["StrongEmphasis"] = 26] = "StrongEmphasis";
+  Type2[Type2["Link"] = 27] = "Link";
+  Type2[Type2["Image"] = 28] = "Image";
+  Type2[Type2["InlineCode"] = 29] = "InlineCode";
+  Type2[Type2["HTMLTag"] = 30] = "HTMLTag";
+  Type2[Type2["Comment"] = 31] = "Comment";
+  Type2[Type2["ProcessingInstruction"] = 32] = "ProcessingInstruction";
+  Type2[Type2["Autolink"] = 33] = "Autolink";
+  Type2[Type2["HeaderMark"] = 34] = "HeaderMark";
+  Type2[Type2["QuoteMark"] = 35] = "QuoteMark";
+  Type2[Type2["ListMark"] = 36] = "ListMark";
+  Type2[Type2["LinkMark"] = 37] = "LinkMark";
+  Type2[Type2["EmphasisMark"] = 38] = "EmphasisMark";
+  Type2[Type2["CodeMark"] = 39] = "CodeMark";
+  Type2[Type2["CodeText"] = 40] = "CodeText";
+  Type2[Type2["CodeInfo"] = 41] = "CodeInfo";
+  Type2[Type2["LinkTitle"] = 42] = "LinkTitle";
+  Type2[Type2["LinkLabel"] = 43] = "LinkLabel";
+  Type2[Type2["URL"] = 44] = "URL";
+})(Type || (Type = {}));
+var LeafBlock = class {
+  /**
+  @internal
+  */
+  constructor(start, content2) {
+    this.start = start;
+    this.content = content2;
+    this.marks = [];
+    this.parsers = [];
+  }
+};
+var Line = class {
+  constructor() {
+    this.text = "";
+    this.baseIndent = 0;
+    this.basePos = 0;
+    this.depth = 0;
+    this.markers = [];
+    this.pos = 0;
+    this.indent = 0;
+    this.next = -1;
+  }
+  /**
+  @internal
+  */
+  forward() {
+    if (this.basePos > this.pos)
+      this.forwardInner();
+  }
+  /**
+  @internal
+  */
+  forwardInner() {
+    let newPos = this.skipSpace(this.basePos);
+    this.indent = this.countIndent(newPos, this.pos, this.indent);
+    this.pos = newPos;
+    this.next = newPos == this.text.length ? -1 : this.text.charCodeAt(newPos);
+  }
+  /**
+  Skip whitespace after the given position, return the position of
+  the next non-space character or the end of the line if there's
+  only space after `from`.
+  */
+  skipSpace(from) {
+    return skipSpace(this.text, from);
+  }
+  /**
+  @internal
+  */
+  reset(text) {
+    this.text = text;
+    this.baseIndent = this.basePos = this.pos = this.indent = 0;
+    this.forwardInner();
+    this.depth = 1;
+    while (this.markers.length)
+      this.markers.pop();
+  }
+  /**
+  Move the line's base position forward to the given position.
+  This should only be called by composite [block
+  parsers](#BlockParser.parse) or [markup skipping
+  functions](#NodeSpec.composite).
+  */
+  moveBase(to) {
+    this.basePos = to;
+    this.baseIndent = this.countIndent(to, this.pos, this.indent);
+  }
+  /**
+  Move the line's base position forward to the given _column_.
+  */
+  moveBaseColumn(indent) {
+    this.baseIndent = indent;
+    this.basePos = this.findColumn(indent);
+  }
+  /**
+  Store a composite-block-level marker. Should be called from
+  [markup skipping functions](#NodeSpec.composite) when they
+  consume any non-whitespace characters.
+  */
+  addMarker(elt2) {
+    this.markers.push(elt2);
+  }
+  /**
+  Find the column position at `to`, optionally starting at a given
+  position and column.
+  */
+  countIndent(to, from = 0, indent = 0) {
+    for (let i = from; i < to; i++)
+      indent += this.text.charCodeAt(i) == 9 ? 4 - indent % 4 : 1;
+    return indent;
+  }
+  /**
+  Find the position corresponding to the given column.
+  */
+  findColumn(goal) {
+    let i = 0;
+    for (let indent = 0; i < this.text.length && indent < goal; i++)
+      indent += this.text.charCodeAt(i) == 9 ? 4 - indent % 4 : 1;
+    return i;
+  }
+  /**
+  @internal
+  */
+  scrub() {
+    if (!this.baseIndent)
+      return this.text;
+    let result = "";
+    for (let i = 0; i < this.basePos; i++)
+      result += " ";
+    return result + this.text.slice(this.basePos);
+  }
+};
+function skipForList(bl, cx, line) {
+  if (line.pos == line.text.length || bl != cx.block && line.indent >= cx.stack[line.depth + 1].value + line.baseIndent)
+    return true;
+  if (line.indent >= line.baseIndent + 4)
+    return false;
+  let size = (bl.type == Type.OrderedList ? isOrderedList : isBulletList)(line, cx, false);
+  return size > 0 && (bl.type != Type.BulletList || isHorizontalRule(line, cx, false) < 0) && line.text.charCodeAt(line.pos + size - 1) == bl.value;
+}
+var DefaultSkipMarkup = {
+  [Type.Blockquote](bl, cx, line) {
+    if (line.next != 62)
+      return false;
+    line.markers.push(elt(Type.QuoteMark, cx.lineStart + line.pos, cx.lineStart + line.pos + 1));
+    line.moveBase(line.pos + (space(line.text.charCodeAt(line.pos + 1)) ? 2 : 1));
+    bl.end = cx.lineStart + line.text.length;
+    return true;
+  },
+  [Type.ListItem](bl, _cx, line) {
+    if (line.next < 0 ? bl.blankFirstLine && bl.children.length == 1 : line.indent < line.baseIndent + bl.value)
+      return false;
+    line.moveBaseColumn(line.baseIndent + bl.value);
+    return true;
+  },
+  [Type.OrderedList]: skipForList,
+  [Type.BulletList]: skipForList,
+  [Type.Document]() {
+    return true;
+  }
+};
+function space(ch) {
+  return ch == 32 || ch == 9 || ch == 10 || ch == 13;
+}
+function skipSpace(line, i = 0) {
+  while (i < line.length && space(line.charCodeAt(i)))
+    i++;
+  return i;
+}
+function skipSpaceBack(line, i, to) {
+  while (i > to && space(line.charCodeAt(i - 1)))
+    i--;
+  return i;
+}
+function isFencedCode(line) {
+  if (line.next != 96 && line.next != 126)
+    return -1;
+  let pos = line.pos + 1;
+  while (pos < line.text.length && line.text.charCodeAt(pos) == line.next)
+    pos++;
+  if (pos < line.pos + 3)
+    return -1;
+  if (line.next == 96) {
+    for (let i = pos; i < line.text.length; i++)
+      if (line.text.charCodeAt(i) == 96)
+        return -1;
+  }
+  return pos;
+}
+function isBlockquote(line) {
+  return line.next != 62 ? -1 : line.text.charCodeAt(line.pos + 1) == 32 ? 2 : 1;
+}
+function isHorizontalRule(line, cx, breaking) {
+  if (line.next != 42 && line.next != 45 && line.next != 95)
+    return -1;
+  let count2 = 1;
+  for (let pos = line.pos + 1; pos < line.text.length; pos++) {
+    let ch = line.text.charCodeAt(pos);
+    if (ch == line.next)
+      count2++;
+    else if (!space(ch))
+      return -1;
+  }
+  if (breaking && line.next == 45 && isSetextUnderline(line) > -1 && line.depth == cx.stack.length && cx.parser.leafBlockParsers.indexOf(DefaultLeafBlocks.SetextHeading) > -1)
+    return -1;
+  return count2 < 3 ? -1 : 1;
+}
+function inList(cx, type) {
+  for (let i = cx.stack.length - 1; i >= 0; i--)
+    if (cx.stack[i].type == type)
+      return true;
+  return false;
+}
+function isBulletList(line, cx, breaking) {
+  return (line.next == 45 || line.next == 43 || line.next == 42) && (line.pos == line.text.length - 1 || space(line.text.charCodeAt(line.pos + 1))) && (!breaking || inList(cx, Type.BulletList) || line.skipSpace(line.pos + 2) < line.text.length) ? 1 : -1;
+}
+function isOrderedList(line, cx, breaking) {
+  let pos = line.pos, next = line.next;
+  for (; ; ) {
+    if (next >= 48 && next <= 57)
+      pos++;
+    else
+      break;
+    if (pos == line.text.length)
+      return -1;
+    next = line.text.charCodeAt(pos);
+  }
+  if (pos == line.pos || pos > line.pos + 9 || next != 46 && next != 41 || pos < line.text.length - 1 && !space(line.text.charCodeAt(pos + 1)) || breaking && !inList(cx, Type.OrderedList) && (line.skipSpace(pos + 1) == line.text.length || pos > line.pos + 1 || line.next != 49))
+    return -1;
+  return pos + 1 - line.pos;
+}
+function isAtxHeading(line) {
+  if (line.next != 35)
+    return -1;
+  let pos = line.pos + 1;
+  while (pos < line.text.length && line.text.charCodeAt(pos) == 35)
+    pos++;
+  if (pos < line.text.length && !space(line.text.charCodeAt(pos)))
+    return -1;
+  let size = pos - line.pos;
+  return size > 6 ? -1 : size;
+}
+function isSetextUnderline(line) {
+  if (line.next != 45 && line.next != 61 || line.indent >= line.baseIndent + 4)
+    return -1;
+  let pos = line.pos + 1;
+  while (pos < line.text.length && line.text.charCodeAt(pos) == line.next)
+    pos++;
+  let end = pos;
+  while (pos < line.text.length && space(line.text.charCodeAt(pos)))
+    pos++;
+  return pos == line.text.length ? end : -1;
+}
+var EmptyLine = /^[ \t]*$/;
+var CommentEnd = /-->/;
+var ProcessingEnd = /\?>/;
+var HTMLBlockStyle = [
+  [/^<(?:script|pre|style|textarea)(?:\s|>|$)/i, /<\/(?:script|pre|style|textarea)>/i],
+  [/^\s*<!--/, CommentEnd],
+  [/^\s*<\?/, ProcessingEnd],
+  [/^\s*<![A-Z]/, />/],
+  [/^\s*<!\[CDATA\[/, /\]\]>/],
+  [/^\s*<\/?(?:address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h1|h2|h3|h4|h5|h6|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|nav|noframes|ol|optgroup|option|p|param|section|source|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul)(?:\s|\/?>|$)/i, EmptyLine],
+  [/^\s*(?:<\/[a-z][\w-]*\s*>|<[a-z][\w-]*(\s+[a-z:_][\w-.]*(?:\s*=\s*(?:[^\s"'=<>`]+|'[^']*'|"[^"]*"))?)*\s*>)\s*$/i, EmptyLine]
+];
+function isHTMLBlock(line, _cx, breaking) {
+  if (line.next != 60)
+    return -1;
+  let rest = line.text.slice(line.pos);
+  for (let i = 0, e = HTMLBlockStyle.length - (breaking ? 1 : 0); i < e; i++)
+    if (HTMLBlockStyle[i][0].test(rest))
+      return i;
+  return -1;
+}
+function getListIndent(line, pos) {
+  let indentAfter = line.countIndent(pos, line.pos, line.indent);
+  let skipped = line.skipSpace(pos);
+  let indented = line.countIndent(skipped, pos, indentAfter);
+  return indented >= indentAfter + 5 || skipped == line.text.length ? indentAfter + 1 : indented;
+}
+function addCodeText(marks2, from, to) {
+  let last = marks2.length - 1;
+  if (last >= 0 && marks2[last].to == from && marks2[last].type == Type.CodeText)
+    marks2[last].to = to;
+  else
+    marks2.push(elt(Type.CodeText, from, to));
+}
+var DefaultBlockParsers = {
+  LinkReference: void 0,
+  IndentedCode(cx, line) {
+    let base = line.baseIndent + 4;
+    if (line.indent < base)
+      return false;
+    let start = line.findColumn(base);
+    let from = cx.lineStart + start, to = cx.lineStart + line.text.length;
+    let marks2 = [], pendingMarks = [];
+    addCodeText(marks2, from, to);
+    while (cx.nextLine() && line.depth >= cx.stack.length) {
+      if (line.pos == line.text.length) {
+        addCodeText(pendingMarks, cx.lineStart - 1, cx.lineStart);
+        for (let m of line.markers)
+          pendingMarks.push(m);
+      } else if (line.indent < base) {
+        break;
+      } else {
+        if (pendingMarks.length) {
+          for (let m of pendingMarks) {
+            if (m.type == Type.CodeText)
+              addCodeText(marks2, m.from, m.to);
+            else
+              marks2.push(m);
+          }
+          pendingMarks = [];
+        }
+        addCodeText(marks2, cx.lineStart - 1, cx.lineStart);
+        for (let m of line.markers)
+          marks2.push(m);
+        to = cx.lineStart + line.text.length;
+        let codeStart = cx.lineStart + line.findColumn(line.baseIndent + 4);
+        if (codeStart < to)
+          addCodeText(marks2, codeStart, to);
       }
     }
-  });
-  this.addCommand({
-    id: "insert-codeblock",
-    name: "Insert Math Block",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["code"]);
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian5.MarkdownView);
-      if (view) {
-        const cursor = view.editor.getCursor();
-        const editLine = view.editor.getLine(cursor.line);
-        view.editor.setCursor(cursor.line - 1);
-        view.editor.focus();
-      }
+    if (pendingMarks.length) {
+      pendingMarks = pendingMarks.filter((m) => m.type != Type.CodeText);
+      if (pendingMarks.length)
+        line.markers = pendingMarks.concat(line.markers);
     }
-  });
-  this.addCommand({
-    id: "insert-tag",
-    name: "Insert Tag",
-    editorCallback: (editor) => {
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian5.MarkdownView);
-      if (view) {
-        const cursor = view.editor.getCursor();
-        const editLine = view.editor.getLine(cursor.line);
-        let content = editLine.length > 1 ? " #" : "#";
-        view.editor.replaceRange(
-          content,
-          { line: cursor.line, ch: cursor.ch - 1 },
-          cursor
-        );
-        view.editor.focus();
-      }
-    }
-  });
-  this.addCommand({
-    id: "insert-embed",
-    name: "Insert Embed",
-    editorCallback: (editor) => {
-      generateCommand(CONTENT_MAP["embed"]);
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian5.MarkdownView);
-      if (view) {
-        const cursor = view.editor.getCursor();
-        view.editor.setCursor({ ...cursor, ch: cursor.ch - 2 });
-        view.editor.focus();
-      }
-    }
-  });
-  this.addCommand({
-    id: "underline",
-    name: "Underline/Cancel underline",
-    editorCallback: (editor) => {
-      const from = editor.getCursor("from");
-      const to = editor.getCursor("to");
-      for (let i = from.line; i <= to.line; i++) {
-        const len = editor.getLine(i).length;
-        if (from.line === to.line) {
-          formatUnderline(editor, i, from.ch, to.ch);
-        } else if (i === from.line && i < to.line) {
-          formatUnderline(editor, i, from.ch, len);
-        } else if (i > from.line && i < to.line) {
-          formatUnderline(editor, i, 0, len);
-        } else if (i > from.line && i === to.line) {
-          formatUnderline(editor, i, 0, to.ch);
+    cx.addNode(cx.buffer.writeElements(marks2, -from).finish(Type.CodeBlock, to - from), from);
+    return true;
+  },
+  FencedCode(cx, line) {
+    let fenceEnd = isFencedCode(line);
+    if (fenceEnd < 0)
+      return false;
+    let from = cx.lineStart + line.pos, ch = line.next, len = fenceEnd - line.pos;
+    let infoFrom = line.skipSpace(fenceEnd), infoTo = skipSpaceBack(line.text, line.text.length, infoFrom);
+    let marks2 = [elt(Type.CodeMark, from, from + len)];
+    if (infoFrom < infoTo)
+      marks2.push(elt(Type.CodeInfo, cx.lineStart + infoFrom, cx.lineStart + infoTo));
+    for (let first = true, empty = true, hasLine = false; cx.nextLine() && line.depth >= cx.stack.length; first = false) {
+      let i = line.pos;
+      if (line.indent - line.baseIndent < 4)
+        while (i < line.text.length && line.text.charCodeAt(i) == ch)
+          i++;
+      if (i - line.pos >= len && line.skipSpace(i) == line.text.length) {
+        for (let m of line.markers)
+          marks2.push(m);
+        if (empty && hasLine)
+          addCodeText(marks2, cx.lineStart - 1, cx.lineStart);
+        marks2.push(elt(Type.CodeMark, cx.lineStart + line.pos, cx.lineStart + i));
+        cx.nextLine();
+        break;
+      } else {
+        hasLine = true;
+        if (!first) {
+          addCodeText(marks2, cx.lineStart - 1, cx.lineStart);
+          empty = false;
+        }
+        for (let m of line.markers)
+          marks2.push(m);
+        let textStart = cx.lineStart + line.basePos, textEnd = cx.lineStart + line.text.length;
+        if (textStart < textEnd) {
+          addCodeText(marks2, textStart, textEnd);
+          empty = false;
         }
       }
     }
-  });
-  this.addCommand({
-    id: "todo-list",
-    name: "Add TodoList",
-    editorCallback: (editor) => {
-      const { line, ch } = editor.getCursor();
-      const content = editor.getLine(line);
-      if (content.startsWith("[ ] ")) {
-        editor.replaceRange("", { line, ch: 0 }, { line, ch: 4 });
+    cx.addNode(cx.buffer.writeElements(marks2, -from).finish(Type.FencedCode, cx.prevLineEnd() - from), from);
+    return true;
+  },
+  Blockquote(cx, line) {
+    let size = isBlockquote(line);
+    if (size < 0)
+      return false;
+    cx.startContext(Type.Blockquote, line.pos);
+    cx.addNode(Type.QuoteMark, cx.lineStart + line.pos, cx.lineStart + line.pos + 1);
+    line.moveBase(line.pos + size);
+    return null;
+  },
+  HorizontalRule(cx, line) {
+    if (isHorizontalRule(line, cx, false) < 0)
+      return false;
+    let from = cx.lineStart + line.pos;
+    cx.nextLine();
+    cx.addNode(Type.HorizontalRule, from);
+    return true;
+  },
+  BulletList(cx, line) {
+    let size = isBulletList(line, cx, false);
+    if (size < 0)
+      return false;
+    if (cx.block.type != Type.BulletList)
+      cx.startContext(Type.BulletList, line.basePos, line.next);
+    let newBase = getListIndent(line, line.pos + 1);
+    cx.startContext(Type.ListItem, line.basePos, newBase - line.baseIndent);
+    cx.addNode(Type.ListMark, cx.lineStart + line.pos, cx.lineStart + line.pos + size);
+    line.moveBaseColumn(newBase);
+    cx.block.blankFirstLine = newBase >= line.text.length;
+    return null;
+  },
+  OrderedList(cx, line) {
+    let size = isOrderedList(line, cx, false);
+    if (size < 0)
+      return false;
+    if (cx.block.type != Type.OrderedList)
+      cx.startContext(Type.OrderedList, line.basePos, line.text.charCodeAt(line.pos + size - 1));
+    let newBase = getListIndent(line, line.pos + size);
+    cx.startContext(Type.ListItem, line.basePos, newBase - line.baseIndent);
+    cx.addNode(Type.ListMark, cx.lineStart + line.pos, cx.lineStart + line.pos + size);
+    line.moveBaseColumn(newBase);
+    cx.block.blankFirstLine = newBase == line.text.length;
+    return null;
+  },
+  ATXHeading(cx, line) {
+    let size = isAtxHeading(line);
+    if (size < 0)
+      return false;
+    let off = line.pos, from = cx.lineStart + off;
+    let endOfSpace = skipSpaceBack(line.text, line.text.length, off), after = endOfSpace;
+    while (after > off && line.text.charCodeAt(after - 1) == line.next)
+      after--;
+    if (after == endOfSpace || after == off || !space(line.text.charCodeAt(after - 1)))
+      after = line.text.length;
+    let buf = cx.buffer.write(Type.HeaderMark, 0, size).writeElements(cx.parser.parseInline(line.text.slice(off + size + 1, after), from + size + 1), -from);
+    if (after < line.text.length)
+      buf.write(Type.HeaderMark, after - off, endOfSpace - off);
+    let node = buf.finish(Type.ATXHeading1 - 1 + size, line.text.length - off);
+    cx.nextLine();
+    cx.addNode(node, from);
+    return true;
+  },
+  HTMLBlock(cx, line) {
+    let type = isHTMLBlock(line, cx, false);
+    if (type < 0)
+      return false;
+    let from = cx.lineStart + line.pos, end = HTMLBlockStyle[type][1];
+    let marks2 = [], trailing = end != EmptyLine;
+    while (!end.test(line.text) && cx.nextLine()) {
+      if (line.depth < cx.stack.length) {
+        trailing = false;
+        break;
+      }
+      for (let m of line.markers)
+        marks2.push(m);
+    }
+    if (trailing)
+      cx.nextLine();
+    let nodeType = end == CommentEnd ? Type.CommentBlock : end == ProcessingEnd ? Type.ProcessingInstructionBlock : Type.HTMLBlock;
+    let to = cx.prevLineEnd();
+    cx.addNode(cx.buffer.writeElements(marks2, -from).finish(nodeType, to - from), from);
+    return true;
+  },
+  SetextHeading: void 0
+  // Specifies relative precedence for block-continue function
+};
+var LinkReferenceParser = class {
+  constructor(leaf) {
+    this.stage = 0;
+    this.elts = [];
+    this.pos = 0;
+    this.start = leaf.start;
+    this.advance(leaf.content);
+  }
+  nextLine(cx, line, leaf) {
+    if (this.stage == -1)
+      return false;
+    let content2 = leaf.content + "\n" + line.scrub();
+    let finish = this.advance(content2);
+    if (finish > -1 && finish < content2.length)
+      return this.complete(cx, leaf, finish);
+    return false;
+  }
+  finish(cx, leaf) {
+    if ((this.stage == 2 || this.stage == 3) && skipSpace(leaf.content, this.pos) == leaf.content.length)
+      return this.complete(cx, leaf, leaf.content.length);
+    return false;
+  }
+  complete(cx, leaf, len) {
+    cx.addLeafElement(leaf, elt(Type.LinkReference, this.start, this.start + len, this.elts));
+    return true;
+  }
+  nextStage(elt2) {
+    if (elt2) {
+      this.pos = elt2.to - this.start;
+      this.elts.push(elt2);
+      this.stage++;
+      return true;
+    }
+    if (elt2 === false)
+      this.stage = -1;
+    return false;
+  }
+  advance(content2) {
+    for (; ; ) {
+      if (this.stage == -1) {
+        return -1;
+      } else if (this.stage == 0) {
+        if (!this.nextStage(parseLinkLabel(content2, this.pos, this.start, true)))
+          return -1;
+        if (content2.charCodeAt(this.pos) != 58)
+          return this.stage = -1;
+        this.elts.push(elt(Type.LinkMark, this.pos + this.start, this.pos + this.start + 1));
+        this.pos++;
+      } else if (this.stage == 1) {
+        if (!this.nextStage(parseURL(content2, skipSpace(content2, this.pos), this.start)))
+          return -1;
+      } else if (this.stage == 2) {
+        let skip = skipSpace(content2, this.pos), end = 0;
+        if (skip > this.pos) {
+          let title = parseLinkTitle(content2, skip, this.start);
+          if (title) {
+            let titleEnd = lineEnd(content2, title.to - this.start);
+            if (titleEnd > 0) {
+              this.nextStage(title);
+              end = titleEnd;
+            }
+          }
+        }
+        if (!end)
+          end = lineEnd(content2, this.pos);
+        return end > 0 && end < content2.length ? end : -1;
       } else {
-        editor.replaceRange(
-          `- [ ] `,
-          { line, ch: 0 },
-          { line, ch: 0 }
-        );
+        return lineEnd(content2, this.pos);
       }
     }
+  }
+};
+function lineEnd(text, pos) {
+  for (; pos < text.length; pos++) {
+    let next = text.charCodeAt(pos);
+    if (next == 10)
+      break;
+    if (!space(next))
+      return -1;
+  }
+  return pos;
+}
+var SetextHeadingParser = class {
+  nextLine(cx, line, leaf) {
+    let underline = line.depth < cx.stack.length ? -1 : isSetextUnderline(line);
+    let next = line.next;
+    if (underline < 0)
+      return false;
+    let underlineMark = elt(Type.HeaderMark, cx.lineStart + line.pos, cx.lineStart + underline);
+    cx.nextLine();
+    cx.addLeafElement(leaf, elt(next == 61 ? Type.SetextHeading1 : Type.SetextHeading2, leaf.start, cx.prevLineEnd(), [
+      ...cx.parser.parseInline(leaf.content, leaf.start),
+      underlineMark
+    ]));
+    return true;
+  }
+  finish() {
+    return false;
+  }
+};
+var DefaultLeafBlocks = {
+  LinkReference(_, leaf) {
+    return leaf.content.charCodeAt(0) == 91 ? new LinkReferenceParser(leaf) : null;
+  },
+  SetextHeading() {
+    return new SetextHeadingParser();
+  }
+};
+var DefaultEndLeaf = [
+  (_, line) => isAtxHeading(line) >= 0,
+  (_, line) => isFencedCode(line) >= 0,
+  (_, line) => isBlockquote(line) >= 0,
+  (p, line) => isBulletList(line, p, true) >= 0,
+  (p, line) => isOrderedList(line, p, true) >= 0,
+  (p, line) => isHorizontalRule(line, p, true) >= 0,
+  (p, line) => isHTMLBlock(line, p, true) >= 0
+];
+var scanLineResult = { text: "", end: 0 };
+var BlockContext = class {
+  /**
+  @internal
+  */
+  constructor(parser2, input, fragments, ranges) {
+    this.parser = parser2;
+    this.input = input;
+    this.ranges = ranges;
+    this.line = new Line();
+    this.atEnd = false;
+    this.reusePlaceholders = /* @__PURE__ */ new Map();
+    this.stoppedAt = null;
+    this.rangeI = 0;
+    this.to = ranges[ranges.length - 1].to;
+    this.lineStart = this.absoluteLineStart = this.absoluteLineEnd = ranges[0].from;
+    this.block = CompositeBlock.create(Type.Document, 0, this.lineStart, 0, 0);
+    this.stack = [this.block];
+    this.fragments = fragments.length ? new FragmentCursor(fragments, input) : null;
+    this.readLine();
+  }
+  get parsedPos() {
+    return this.absoluteLineStart;
+  }
+  advance() {
+    if (this.stoppedAt != null && this.absoluteLineStart > this.stoppedAt)
+      return this.finish();
+    let { line } = this;
+    for (; ; ) {
+      for (let markI = 0; ; ) {
+        let next = line.depth < this.stack.length ? this.stack[this.stack.length - 1] : null;
+        while (markI < line.markers.length && (!next || line.markers[markI].from < next.end)) {
+          let mark = line.markers[markI++];
+          this.addNode(mark.type, mark.from, mark.to);
+        }
+        if (!next)
+          break;
+        this.finishContext();
+      }
+      if (line.pos < line.text.length)
+        break;
+      if (!this.nextLine())
+        return this.finish();
+    }
+    if (this.fragments && this.reuseFragment(line.basePos))
+      return null;
+    start:
+      for (; ; ) {
+        for (let type of this.parser.blockParsers)
+          if (type) {
+            let result = type(this, line);
+            if (result != false) {
+              if (result == true)
+                return null;
+              line.forward();
+              continue start;
+            }
+          }
+        break;
+      }
+    if (line.pos == line.text.length)
+      return this.nextLine() ? null : this.finish();
+    let leaf = new LeafBlock(this.lineStart + line.pos, line.text.slice(line.pos));
+    for (let parse of this.parser.leafBlockParsers)
+      if (parse) {
+        let parser2 = parse(this, leaf);
+        if (parser2)
+          leaf.parsers.push(parser2);
+      }
+    lines:
+      while (this.nextLine()) {
+        if (line.pos == line.text.length)
+          break;
+        if (line.indent < line.baseIndent + 4) {
+          for (let stop of this.parser.endLeafBlock)
+            if (stop(this, line, leaf))
+              break lines;
+        }
+        for (let parser2 of leaf.parsers)
+          if (parser2.nextLine(this, line, leaf))
+            return null;
+        leaf.content += "\n" + line.scrub();
+        for (let m of line.markers)
+          leaf.marks.push(m);
+      }
+    this.finishLeaf(leaf);
+    return null;
+  }
+  stopAt(pos) {
+    if (this.stoppedAt != null && this.stoppedAt < pos)
+      throw new RangeError("Can't move stoppedAt forward");
+    this.stoppedAt = pos;
+  }
+  reuseFragment(start) {
+    if (!this.fragments.moveTo(this.absoluteLineStart + start, this.absoluteLineStart) || !this.fragments.matches(this.block.hash))
+      return false;
+    let taken = this.fragments.takeNodes(this);
+    if (!taken)
+      return false;
+    this.absoluteLineStart += taken;
+    this.lineStart = toRelative(this.absoluteLineStart, this.ranges);
+    this.moveRangeI();
+    if (this.absoluteLineStart < this.to) {
+      this.lineStart++;
+      this.absoluteLineStart++;
+      this.readLine();
+    } else {
+      this.atEnd = true;
+      this.readLine();
+    }
+    return true;
+  }
+  /**
+  The number of parent blocks surrounding the current block.
+  */
+  get depth() {
+    return this.stack.length;
+  }
+  /**
+  Get the type of the parent block at the given depth. When no
+  depth is passed, return the type of the innermost parent.
+  */
+  parentType(depth = this.depth - 1) {
+    return this.parser.nodeSet.types[this.stack[depth].type];
+  }
+  /**
+  Move to the next input line. This should only be called by
+  (non-composite) [block parsers](#BlockParser.parse) that consume
+  the line directly, or leaf block parser
+  [`nextLine`](#LeafBlockParser.nextLine) methods when they
+  consume the current line (and return true).
+  */
+  nextLine() {
+    this.lineStart += this.line.text.length;
+    if (this.absoluteLineEnd >= this.to) {
+      this.absoluteLineStart = this.absoluteLineEnd;
+      this.atEnd = true;
+      this.readLine();
+      return false;
+    } else {
+      this.lineStart++;
+      this.absoluteLineStart = this.absoluteLineEnd + 1;
+      this.moveRangeI();
+      this.readLine();
+      return true;
+    }
+  }
+  /**
+  Retrieve the text of the line after the current one, without
+  actually moving the context's current line forward.
+  */
+  peekLine() {
+    return this.scanLine(this.absoluteLineEnd + 1).text;
+  }
+  moveRangeI() {
+    while (this.rangeI < this.ranges.length - 1 && this.absoluteLineStart >= this.ranges[this.rangeI].to) {
+      this.rangeI++;
+      this.absoluteLineStart = Math.max(this.absoluteLineStart, this.ranges[this.rangeI].from);
+    }
+  }
+  /**
+  @internal
+  Collect the text for the next line.
+  */
+  scanLine(start) {
+    let r = scanLineResult;
+    r.end = start;
+    if (start >= this.to) {
+      r.text = "";
+    } else {
+      r.text = this.lineChunkAt(start);
+      r.end += r.text.length;
+      if (this.ranges.length > 1) {
+        let textOffset = this.absoluteLineStart, rangeI = this.rangeI;
+        while (this.ranges[rangeI].to < r.end) {
+          rangeI++;
+          let nextFrom = this.ranges[rangeI].from;
+          let after = this.lineChunkAt(nextFrom);
+          r.end = nextFrom + after.length;
+          r.text = r.text.slice(0, this.ranges[rangeI - 1].to - textOffset) + after;
+          textOffset = r.end - r.text.length;
+        }
+      }
+    }
+    return r;
+  }
+  /**
+  @internal
+  Populate this.line with the content of the next line. Skip
+  leading characters covered by composite blocks.
+  */
+  readLine() {
+    let { line } = this, { text, end } = this.scanLine(this.absoluteLineStart);
+    this.absoluteLineEnd = end;
+    line.reset(text);
+    for (; line.depth < this.stack.length; line.depth++) {
+      let cx = this.stack[line.depth], handler = this.parser.skipContextMarkup[cx.type];
+      if (!handler)
+        throw new Error("Unhandled block context " + Type[cx.type]);
+      let marks2 = this.line.markers.length;
+      if (!handler(cx, this, line)) {
+        if (this.line.markers.length > marks2)
+          cx.end = this.line.markers[this.line.markers.length - 1].to;
+        line.forward();
+        break;
+      }
+      line.forward();
+    }
+  }
+  lineChunkAt(pos) {
+    let next = this.input.chunk(pos), text;
+    if (!this.input.lineChunks) {
+      let eol = next.indexOf("\n");
+      text = eol < 0 ? next : next.slice(0, eol);
+    } else {
+      text = next == "\n" ? "" : next;
+    }
+    return pos + text.length > this.to ? text.slice(0, this.to - pos) : text;
+  }
+  /**
+  The end position of the previous line.
+  */
+  prevLineEnd() {
+    return this.atEnd ? this.lineStart : this.lineStart - 1;
+  }
+  /**
+  @internal
+  */
+  startContext(type, start, value = 0) {
+    this.block = CompositeBlock.create(type, value, this.lineStart + start, this.block.hash, this.lineStart + this.line.text.length);
+    this.stack.push(this.block);
+  }
+  /**
+  Start a composite block. Should only be called from [block
+  parser functions](#BlockParser.parse) that return null.
+  */
+  startComposite(type, start, value = 0) {
+    this.startContext(this.parser.getNodeType(type), start, value);
+  }
+  /**
+  @internal
+  */
+  addNode(block, from, to) {
+    if (typeof block == "number")
+      block = new Tree(this.parser.nodeSet.types[block], none, none, (to !== null && to !== void 0 ? to : this.prevLineEnd()) - from);
+    this.block.addChild(block, from - this.block.from);
+  }
+  /**
+  Add a block element. Can be called by [block
+  parsers](#BlockParser.parse).
+  */
+  addElement(elt2) {
+    this.block.addChild(elt2.toTree(this.parser.nodeSet), elt2.from - this.block.from);
+  }
+  /**
+  Add a block element from a [leaf parser](#LeafBlockParser). This
+  makes sure any extra composite block markup (such as blockquote
+  markers) inside the block are also added to the syntax tree.
+  */
+  addLeafElement(leaf, elt2) {
+    this.addNode(this.buffer.writeElements(injectMarks(elt2.children, leaf.marks), -elt2.from).finish(elt2.type, elt2.to - elt2.from), elt2.from);
+  }
+  /**
+  @internal
+  */
+  finishContext() {
+    let cx = this.stack.pop();
+    let top = this.stack[this.stack.length - 1];
+    top.addChild(cx.toTree(this.parser.nodeSet), cx.from - top.from);
+    this.block = top;
+  }
+  finish() {
+    while (this.stack.length > 1)
+      this.finishContext();
+    return this.addGaps(this.block.toTree(this.parser.nodeSet, this.lineStart));
+  }
+  addGaps(tree2) {
+    return this.ranges.length > 1 ? injectGaps(this.ranges, 0, tree2.topNode, this.ranges[0].from, this.reusePlaceholders) : tree2;
+  }
+  /**
+  @internal
+  */
+  finishLeaf(leaf) {
+    for (let parser2 of leaf.parsers)
+      if (parser2.finish(this, leaf))
+        return;
+    let inline = injectMarks(this.parser.parseInline(leaf.content, leaf.start), leaf.marks);
+    this.addNode(this.buffer.writeElements(inline, -leaf.start).finish(Type.Paragraph, leaf.content.length), leaf.start);
+  }
+  elt(type, from, to, children) {
+    if (typeof type == "string")
+      return elt(this.parser.getNodeType(type), from, to, children);
+    return new TreeElement(type, from);
+  }
+  /**
+  @internal
+  */
+  get buffer() {
+    return new Buffer2(this.parser.nodeSet);
+  }
+};
+function injectGaps(ranges, rangeI, tree2, offset, dummies) {
+  let rangeEnd = ranges[rangeI].to;
+  let children = [], positions = [], start = tree2.from + offset;
+  function movePastNext(upto, inclusive) {
+    while (inclusive ? upto >= rangeEnd : upto > rangeEnd) {
+      let size = ranges[rangeI + 1].from - rangeEnd;
+      offset += size;
+      upto += size;
+      rangeI++;
+      rangeEnd = ranges[rangeI].to;
+    }
+  }
+  for (let ch = tree2.firstChild; ch; ch = ch.nextSibling) {
+    movePastNext(ch.from + offset, true);
+    let from = ch.from + offset, node, reuse = dummies.get(ch.tree);
+    if (reuse) {
+      node = reuse;
+    } else if (ch.to + offset > rangeEnd) {
+      node = injectGaps(ranges, rangeI, ch, offset, dummies);
+      movePastNext(ch.to + offset, false);
+    } else {
+      node = ch.toTree();
+    }
+    children.push(node);
+    positions.push(from - start);
+  }
+  movePastNext(tree2.to + offset, false);
+  return new Tree(tree2.type, children, positions, tree2.to + offset - start, tree2.tree ? tree2.tree.propValues : void 0);
+}
+var MarkdownParser = class extends Parser {
+  /**
+  @internal
+  */
+  constructor(nodeSet, blockParsers, leafBlockParsers, blockNames, endLeafBlock, skipContextMarkup, inlineParsers, inlineNames, wrappers) {
+    super();
+    this.nodeSet = nodeSet;
+    this.blockParsers = blockParsers;
+    this.leafBlockParsers = leafBlockParsers;
+    this.blockNames = blockNames;
+    this.endLeafBlock = endLeafBlock;
+    this.skipContextMarkup = skipContextMarkup;
+    this.inlineParsers = inlineParsers;
+    this.inlineNames = inlineNames;
+    this.wrappers = wrappers;
+    this.nodeTypes = /* @__PURE__ */ Object.create(null);
+    for (let t3 of nodeSet.types)
+      this.nodeTypes[t3.name] = t3.id;
+  }
+  createParse(input, fragments, ranges) {
+    let parse = new BlockContext(this, input, fragments, ranges);
+    for (let w of this.wrappers)
+      parse = w(parse, input, fragments, ranges);
+    return parse;
+  }
+  /**
+  Reconfigure the parser.
+  */
+  configure(spec) {
+    let config = resolveConfig(spec);
+    if (!config)
+      return this;
+    let { nodeSet, skipContextMarkup } = this;
+    let blockParsers = this.blockParsers.slice(), leafBlockParsers = this.leafBlockParsers.slice(), blockNames = this.blockNames.slice(), inlineParsers = this.inlineParsers.slice(), inlineNames = this.inlineNames.slice(), endLeafBlock = this.endLeafBlock.slice(), wrappers = this.wrappers;
+    if (nonEmpty(config.defineNodes)) {
+      skipContextMarkup = Object.assign({}, skipContextMarkup);
+      let nodeTypes2 = nodeSet.types.slice(), styles;
+      for (let s of config.defineNodes) {
+        let { name: name2, block, composite, style } = typeof s == "string" ? { name: s } : s;
+        if (nodeTypes2.some((t3) => t3.name == name2))
+          continue;
+        if (composite)
+          skipContextMarkup[nodeTypes2.length] = (bl, cx, line) => composite(cx, line, bl.value);
+        let id = nodeTypes2.length;
+        let group = composite ? ["Block", "BlockContext"] : !block ? void 0 : id >= Type.ATXHeading1 && id <= Type.SetextHeading2 ? ["Block", "LeafBlock", "Heading"] : ["Block", "LeafBlock"];
+        nodeTypes2.push(NodeType.define({
+          id,
+          name: name2,
+          props: group && [[NodeProp.group, group]]
+        }));
+        if (style) {
+          if (!styles)
+            styles = {};
+          if (Array.isArray(style) || style instanceof Tag)
+            styles[name2] = style;
+          else
+            Object.assign(styles, style);
+        }
+      }
+      nodeSet = new NodeSet(nodeTypes2);
+      if (styles)
+        nodeSet = nodeSet.extend(styleTags(styles));
+    }
+    if (nonEmpty(config.props))
+      nodeSet = nodeSet.extend(...config.props);
+    if (nonEmpty(config.remove)) {
+      for (let rm of config.remove) {
+        let block = this.blockNames.indexOf(rm), inline = this.inlineNames.indexOf(rm);
+        if (block > -1)
+          blockParsers[block] = leafBlockParsers[block] = void 0;
+        if (inline > -1)
+          inlineParsers[inline] = void 0;
+      }
+    }
+    if (nonEmpty(config.parseBlock)) {
+      for (let spec2 of config.parseBlock) {
+        let found = blockNames.indexOf(spec2.name);
+        if (found > -1) {
+          blockParsers[found] = spec2.parse;
+          leafBlockParsers[found] = spec2.leaf;
+        } else {
+          let pos = spec2.before ? findName(blockNames, spec2.before) : spec2.after ? findName(blockNames, spec2.after) + 1 : blockNames.length - 1;
+          blockParsers.splice(pos, 0, spec2.parse);
+          leafBlockParsers.splice(pos, 0, spec2.leaf);
+          blockNames.splice(pos, 0, spec2.name);
+        }
+        if (spec2.endLeaf)
+          endLeafBlock.push(spec2.endLeaf);
+      }
+    }
+    if (nonEmpty(config.parseInline)) {
+      for (let spec2 of config.parseInline) {
+        let found = inlineNames.indexOf(spec2.name);
+        if (found > -1) {
+          inlineParsers[found] = spec2.parse;
+        } else {
+          let pos = spec2.before ? findName(inlineNames, spec2.before) : spec2.after ? findName(inlineNames, spec2.after) + 1 : inlineNames.length - 1;
+          inlineParsers.splice(pos, 0, spec2.parse);
+          inlineNames.splice(pos, 0, spec2.name);
+        }
+      }
+    }
+    if (config.wrap)
+      wrappers = wrappers.concat(config.wrap);
+    return new MarkdownParser(nodeSet, blockParsers, leafBlockParsers, blockNames, endLeafBlock, skipContextMarkup, inlineParsers, inlineNames, wrappers);
+  }
+  /**
+  @internal
+  */
+  getNodeType(name2) {
+    let found = this.nodeTypes[name2];
+    if (found == null)
+      throw new RangeError(`Unknown node type '${name2}'`);
+    return found;
+  }
+  /**
+  Parse the given piece of inline text at the given offset,
+  returning an array of [`Element`](#Element) objects representing
+  the inline content.
+  */
+  parseInline(text, offset) {
+    let cx = new InlineContext(this, text, offset);
+    outer:
+      for (let pos = offset; pos < cx.end; ) {
+        let next = cx.char(pos);
+        for (let token of this.inlineParsers)
+          if (token) {
+            let result = token(cx, next, pos);
+            if (result >= 0) {
+              pos = result;
+              continue outer;
+            }
+          }
+        pos++;
+      }
+    return cx.resolveMarkers(0);
+  }
+};
+function nonEmpty(a) {
+  return a != null && a.length > 0;
+}
+function resolveConfig(spec) {
+  if (!Array.isArray(spec))
+    return spec;
+  if (spec.length == 0)
+    return null;
+  let conf = resolveConfig(spec[0]);
+  if (spec.length == 1)
+    return conf;
+  let rest = resolveConfig(spec.slice(1));
+  if (!rest || !conf)
+    return conf || rest;
+  let conc = (a, b) => (a || none).concat(b || none);
+  let wrapA = conf.wrap, wrapB = rest.wrap;
+  return {
+    props: conc(conf.props, rest.props),
+    defineNodes: conc(conf.defineNodes, rest.defineNodes),
+    parseBlock: conc(conf.parseBlock, rest.parseBlock),
+    parseInline: conc(conf.parseInline, rest.parseInline),
+    remove: conc(conf.remove, rest.remove),
+    wrap: !wrapA ? wrapB : !wrapB ? wrapA : (inner, input, fragments, ranges) => wrapA(wrapB(inner, input, fragments, ranges), input, fragments, ranges)
+  };
+}
+function findName(names, name2) {
+  let found = names.indexOf(name2);
+  if (found < 0)
+    throw new RangeError(`Position specified relative to unknown parser ${name2}`);
+  return found;
+}
+var nodeTypes = [NodeType.none];
+for (let i = 1, name2; name2 = Type[i]; i++) {
+  nodeTypes[i] = NodeType.define({
+    id: i,
+    name: name2,
+    props: i >= Type.Escape ? [] : [[NodeProp.group, i in DefaultSkipMarkup ? ["Block", "BlockContext"] : ["Block", "LeafBlock"]]],
+    top: name2 == "Document"
+  });
+}
+var none = [];
+var Buffer2 = class {
+  constructor(nodeSet) {
+    this.nodeSet = nodeSet;
+    this.content = [];
+    this.nodes = [];
+  }
+  write(type, from, to, children = 0) {
+    this.content.push(type, from, to, 4 + children * 4);
+    return this;
+  }
+  writeElements(elts, offset = 0) {
+    for (let e of elts)
+      e.writeTo(this, offset);
+    return this;
+  }
+  finish(type, length) {
+    return Tree.build({
+      buffer: this.content,
+      nodeSet: this.nodeSet,
+      reused: this.nodes,
+      topID: type,
+      length
+    });
+  }
+};
+var Element = class {
+  /**
+  @internal
+  */
+  constructor(type, from, to, children = none) {
+    this.type = type;
+    this.from = from;
+    this.to = to;
+    this.children = children;
+  }
+  /**
+  @internal
+  */
+  writeTo(buf, offset) {
+    let startOff = buf.content.length;
+    buf.writeElements(this.children, offset);
+    buf.content.push(this.type, this.from + offset, this.to + offset, buf.content.length + 4 - startOff);
+  }
+  /**
+  @internal
+  */
+  toTree(nodeSet) {
+    return new Buffer2(nodeSet).writeElements(this.children, -this.from).finish(this.type, this.to - this.from);
+  }
+};
+var TreeElement = class {
+  constructor(tree2, from) {
+    this.tree = tree2;
+    this.from = from;
+  }
+  get to() {
+    return this.from + this.tree.length;
+  }
+  get type() {
+    return this.tree.type.id;
+  }
+  get children() {
+    return none;
+  }
+  writeTo(buf, offset) {
+    buf.nodes.push(this.tree);
+    buf.content.push(buf.nodes.length - 1, this.from + offset, this.to + offset, -1);
+  }
+  toTree() {
+    return this.tree;
+  }
+};
+function elt(type, from, to, children) {
+  return new Element(type, from, to, children);
+}
+var EmphasisUnderscore = { resolve: "Emphasis", mark: "EmphasisMark" };
+var EmphasisAsterisk = { resolve: "Emphasis", mark: "EmphasisMark" };
+var LinkStart = {};
+var ImageStart = {};
+var InlineDelimiter = class {
+  constructor(type, from, to, side, size = to - from) {
+    this.type = type;
+    this.from = from;
+    this.to = to;
+    this.side = side;
+    this.size = size;
+  }
+};
+var Escapable = "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~";
+var Punctuation = /[!"#$%&'()*+,\-.\/:;<=>?@\[\\\]^_`{|}~\xA1\u2010-\u2027]/;
+try {
+  Punctuation = new RegExp("[\\p{S}|\\p{P}]", "u");
+} catch (_) {
+}
+var DefaultInline = {
+  Escape(cx, next, start) {
+    if (next != 92 || start == cx.end - 1)
+      return -1;
+    let escaped2 = cx.char(start + 1);
+    for (let i = 0; i < Escapable.length; i++)
+      if (Escapable.charCodeAt(i) == escaped2)
+        return cx.append(elt(Type.Escape, start, start + 2));
+    return -1;
+  },
+  Entity(cx, next, start) {
+    if (next != 38)
+      return -1;
+    let m = /^(?:#\d+|#x[a-f\d]+|\w+);/i.exec(cx.slice(start + 1, start + 31));
+    return m ? cx.append(elt(Type.Entity, start, start + 1 + m[0].length)) : -1;
+  },
+  InlineCode(cx, next, start) {
+    if (next != 96 || start && cx.char(start - 1) == 96)
+      return -1;
+    let pos = start + 1;
+    while (pos < cx.end && cx.char(pos) == 96)
+      pos++;
+    let size = pos - start, curSize = 0;
+    for (; pos < cx.end; pos++) {
+      if (cx.char(pos) == 96) {
+        curSize++;
+        if (curSize == size && cx.char(pos + 1) != 96)
+          return cx.append(elt(Type.InlineCode, start, pos + 1, [
+            elt(Type.CodeMark, start, start + size),
+            elt(Type.CodeMark, pos + 1 - size, pos + 1)
+          ]));
+      } else {
+        curSize = 0;
+      }
+    }
+    return -1;
+  },
+  HTMLTag(cx, next, start) {
+    if (next != 60 || start == cx.end - 1)
+      return -1;
+    let after = cx.slice(start + 1, cx.end);
+    let url = /^(?:[a-z][-\w+.]+:[^\s>]+|[a-z\d.!#$%&'*+/=?^_`{|}~-]+@[a-z\d](?:[a-z\d-]{0,61}[a-z\d])?(?:\.[a-z\d](?:[a-z\d-]{0,61}[a-z\d])?)*)>/i.exec(after);
+    if (url) {
+      return cx.append(elt(Type.Autolink, start, start + 1 + url[0].length, [
+        elt(Type.LinkMark, start, start + 1),
+        // url[0] includes the closing bracket, so exclude it from this slice
+        elt(Type.URL, start + 1, start + url[0].length),
+        elt(Type.LinkMark, start + url[0].length, start + 1 + url[0].length)
+      ]));
+    }
+    let comment2 = /^!--(?:-?>|[^]*?-->)/.exec(after);
+    if (comment2)
+      return cx.append(elt(Type.Comment, start, start + 1 + comment2[0].length));
+    let procInst = /^\?[^]*?\?>/.exec(after);
+    if (procInst)
+      return cx.append(elt(Type.ProcessingInstruction, start, start + 1 + procInst[0].length));
+    let m = /^(?:![A-Z][^]*?>|!\[CDATA\[[^]*?\]\]>|\/[a-zA-Z][\w-]*\s*>|[a-zA-Z][\w-]*(\s+[a-zA-Z:_][\w-.:]*(?:\s*=\s*(?:[^\s"'=<>`]+|'[^']*'|"[^"]*"))?)*\s*\/?>)/.exec(after);
+    if (!m)
+      return -1;
+    return cx.append(elt(Type.HTMLTag, start, start + 1 + m[0].length));
+  },
+  Emphasis(cx, next, start) {
+    if (next != 95 && next != 42)
+      return -1;
+    let pos = start + 1;
+    while (cx.char(pos) == next)
+      pos++;
+    let before = cx.slice(start - 1, start), after = cx.slice(pos, pos + 1);
+    let pBefore = Punctuation.test(before), pAfter = Punctuation.test(after);
+    let sBefore = /\s|^$/.test(before), sAfter = /\s|^$/.test(after);
+    let leftFlanking = !sAfter && (!pAfter || sBefore || pBefore);
+    let rightFlanking = !sBefore && (!pBefore || sAfter || pAfter);
+    let canOpen = leftFlanking && (next == 42 || !rightFlanking || pBefore);
+    let canClose = rightFlanking && (next == 42 || !leftFlanking || pAfter);
+    return cx.append(new InlineDelimiter(next == 95 ? EmphasisUnderscore : EmphasisAsterisk, start, pos, (canOpen ? 1 : 0) | (canClose ? 2 : 0)));
+  },
+  HardBreak(cx, next, start) {
+    if (next == 92 && cx.char(start + 1) == 10)
+      return cx.append(elt(Type.HardBreak, start, start + 2));
+    if (next == 32) {
+      let pos = start + 1;
+      while (cx.char(pos) == 32)
+        pos++;
+      if (cx.char(pos) == 10 && pos >= start + 2)
+        return cx.append(elt(Type.HardBreak, start, pos + 1));
+    }
+    return -1;
+  },
+  Link(cx, next, start) {
+    return next == 91 ? cx.append(new InlineDelimiter(
+      LinkStart,
+      start,
+      start + 1,
+      1
+      /* Mark.Open */
+    )) : -1;
+  },
+  Image(cx, next, start) {
+    return next == 33 && cx.char(start + 1) == 91 ? cx.append(new InlineDelimiter(
+      ImageStart,
+      start,
+      start + 2,
+      1
+      /* Mark.Open */
+    )) : -1;
+  },
+  LinkEnd(cx, next, start) {
+    if (next != 93)
+      return -1;
+    for (let i = cx.parts.length - 1; i >= 0; i--) {
+      let part = cx.parts[i];
+      if (part instanceof InlineDelimiter && (part.type == LinkStart || part.type == ImageStart)) {
+        if (!part.side || cx.skipSpace(part.to) == start && !/[(\[]/.test(cx.slice(start + 1, start + 2))) {
+          cx.parts[i] = null;
+          return -1;
+        }
+        let content2 = cx.takeContent(i);
+        let link = cx.parts[i] = finishLink(cx, content2, part.type == LinkStart ? Type.Link : Type.Image, part.from, start + 1);
+        if (part.type == LinkStart)
+          for (let j = 0; j < i; j++) {
+            let p = cx.parts[j];
+            if (p instanceof InlineDelimiter && p.type == LinkStart)
+              p.side = 0;
+          }
+        return link.to;
+      }
+    }
+    return -1;
+  }
+};
+function finishLink(cx, content2, type, start, startPos) {
+  let { text } = cx, next = cx.char(startPos), endPos = startPos;
+  content2.unshift(elt(Type.LinkMark, start, start + (type == Type.Image ? 2 : 1)));
+  content2.push(elt(Type.LinkMark, startPos - 1, startPos));
+  if (next == 40) {
+    let pos = cx.skipSpace(startPos + 1);
+    let dest = parseURL(text, pos - cx.offset, cx.offset), title;
+    if (dest) {
+      pos = cx.skipSpace(dest.to);
+      if (pos != dest.to) {
+        title = parseLinkTitle(text, pos - cx.offset, cx.offset);
+        if (title)
+          pos = cx.skipSpace(title.to);
+      }
+    }
+    if (cx.char(pos) == 41) {
+      content2.push(elt(Type.LinkMark, startPos, startPos + 1));
+      endPos = pos + 1;
+      if (dest)
+        content2.push(dest);
+      if (title)
+        content2.push(title);
+      content2.push(elt(Type.LinkMark, pos, endPos));
+    }
+  } else if (next == 91) {
+    let label = parseLinkLabel(text, startPos - cx.offset, cx.offset, false);
+    if (label) {
+      content2.push(label);
+      endPos = label.to;
+    }
+  }
+  return elt(type, start, endPos, content2);
+}
+function parseURL(text, start, offset) {
+  let next = text.charCodeAt(start);
+  if (next == 60) {
+    for (let pos = start + 1, esc = false; pos < text.length; pos++) {
+      let ch = text.charCodeAt(pos);
+      if (ch == 62 && !esc)
+        return elt(Type.URL, start + offset, pos + 1 + offset);
+      if (ch == 60 && !esc || ch == 10)
+        return false;
+      esc = ch == 92;
+    }
+    return null;
+  } else {
+    let depth = 0, pos = start;
+    for (let escaped2 = false; pos < text.length; pos++) {
+      let ch = text.charCodeAt(pos);
+      if (space(ch)) {
+        break;
+      } else if (escaped2) {
+        escaped2 = false;
+      } else if (ch == 40) {
+        depth++;
+      } else if (ch == 41) {
+        if (!depth)
+          break;
+        depth--;
+      } else if (ch == 92) {
+        escaped2 = true;
+      }
+    }
+    return pos > start ? elt(Type.URL, start + offset, pos + offset) : pos == text.length ? null : false;
+  }
+}
+function parseLinkTitle(text, start, offset) {
+  let next = text.charCodeAt(start);
+  if (next != 39 && next != 34 && next != 40)
+    return false;
+  let end = next == 40 ? 41 : next;
+  for (let pos = start + 1, escaped2 = false; pos < text.length; pos++) {
+    let ch = text.charCodeAt(pos);
+    if (escaped2)
+      escaped2 = false;
+    else if (ch == end)
+      return elt(Type.LinkTitle, start + offset, pos + 1 + offset);
+    else if (ch == 92)
+      escaped2 = true;
+  }
+  return null;
+}
+function parseLinkLabel(text, start, offset, requireNonWS) {
+  for (let escaped2 = false, pos = start + 1, end = Math.min(text.length, pos + 999); pos < end; pos++) {
+    let ch = text.charCodeAt(pos);
+    if (escaped2)
+      escaped2 = false;
+    else if (ch == 93)
+      return requireNonWS ? false : elt(Type.LinkLabel, start + offset, pos + 1 + offset);
+    else {
+      if (requireNonWS && !space(ch))
+        requireNonWS = false;
+      if (ch == 91)
+        return false;
+      else if (ch == 92)
+        escaped2 = true;
+    }
+  }
+  return null;
+}
+var InlineContext = class {
+  /**
+  @internal
+  */
+  constructor(parser2, text, offset) {
+    this.parser = parser2;
+    this.text = text;
+    this.offset = offset;
+    this.parts = [];
+  }
+  /**
+  Get the character code at the given (document-relative)
+  position.
+  */
+  char(pos) {
+    return pos >= this.end ? -1 : this.text.charCodeAt(pos - this.offset);
+  }
+  /**
+  The position of the end of this inline section.
+  */
+  get end() {
+    return this.offset + this.text.length;
+  }
+  /**
+  Get a substring of this inline section. Again uses
+  document-relative positions.
+  */
+  slice(from, to) {
+    return this.text.slice(from - this.offset, to - this.offset);
+  }
+  /**
+  @internal
+  */
+  append(elt2) {
+    this.parts.push(elt2);
+    return elt2.to;
+  }
+  /**
+  Add a [delimiter](#DelimiterType) at this given position. `open`
+  and `close` indicate whether this delimiter is opening, closing,
+  or both. Returns the end of the delimiter, for convenient
+  returning from [parse functions](#InlineParser.parse).
+  */
+  addDelimiter(type, from, to, open, close) {
+    return this.append(new InlineDelimiter(type, from, to, (open ? 1 : 0) | (close ? 2 : 0)));
+  }
+  /**
+  Returns true when there is an unmatched link or image opening
+  token before the current position.
+  */
+  get hasOpenLink() {
+    for (let i = this.parts.length - 1; i >= 0; i--) {
+      let part = this.parts[i];
+      if (part instanceof InlineDelimiter && (part.type == LinkStart || part.type == ImageStart))
+        return true;
+    }
+    return false;
+  }
+  /**
+  Add an inline element. Returns the end of the element.
+  */
+  addElement(elt2) {
+    return this.append(elt2);
+  }
+  /**
+  Resolve markers between this.parts.length and from, wrapping matched markers in the
+  appropriate node and updating the content of this.parts. @internal
+  */
+  resolveMarkers(from) {
+    for (let i = from; i < this.parts.length; i++) {
+      let close = this.parts[i];
+      if (!(close instanceof InlineDelimiter && close.type.resolve && close.side & 2))
+        continue;
+      let emp = close.type == EmphasisUnderscore || close.type == EmphasisAsterisk;
+      let closeSize = close.to - close.from;
+      let open, j = i - 1;
+      for (; j >= from; j--) {
+        let part = this.parts[j];
+        if (part instanceof InlineDelimiter && part.side & 1 && part.type == close.type && // Ignore emphasis delimiters where the character count doesn't match
+        !(emp && (close.side & 1 || part.side & 2) && (part.size + close.size) % 3 == 0 && (part.size % 3 || close.size % 3))) {
+          open = part;
+          break;
+        }
+      }
+      if (!open)
+        continue;
+      let type = close.type.resolve, content2 = [];
+      let start = open.from, end = close.to;
+      if (emp) {
+        let size = Math.min(2, open.to - open.from, closeSize);
+        start = open.to - size;
+        end = close.from + size;
+        type = size == 1 ? "Emphasis" : "StrongEmphasis";
+      }
+      if (open.type.mark)
+        content2.push(this.elt(open.type.mark, start, open.to));
+      for (let k = j + 1; k < i; k++) {
+        if (this.parts[k] instanceof Element)
+          content2.push(this.parts[k]);
+        this.parts[k] = null;
+      }
+      if (close.type.mark)
+        content2.push(this.elt(close.type.mark, close.from, end));
+      let element = this.elt(type, start, end, content2);
+      this.parts[j] = emp && open.from != start ? new InlineDelimiter(open.type, open.from, start, open.side, open.size) : null;
+      let keep = this.parts[i] = emp && close.to != end ? new InlineDelimiter(close.type, end, close.to, close.side, close.size) : null;
+      if (keep)
+        this.parts.splice(i, 0, element);
+      else
+        this.parts[i] = element;
+    }
+    let result = [];
+    for (let i = from; i < this.parts.length; i++) {
+      let part = this.parts[i];
+      if (part instanceof Element)
+        result.push(part);
+    }
+    return result;
+  }
+  /**
+  Find an opening delimiter of the given type. Returns `null` if
+  no delimiter is found, or an index that can be passed to
+  [`takeContent`](#InlineContext.takeContent) otherwise.
+  */
+  findOpeningDelimiter(type) {
+    for (let i = this.parts.length - 1; i >= 0; i--) {
+      let part = this.parts[i];
+      if (part instanceof InlineDelimiter && part.type == type && part.side & 1)
+        return i;
+    }
+    return null;
+  }
+  /**
+  Remove all inline elements and delimiters starting from the
+  given index (which you should get from
+  [`findOpeningDelimiter`](#InlineContext.findOpeningDelimiter),
+  resolve delimiters inside of them, and return them as an array
+  of elements.
+  */
+  takeContent(startIndex) {
+    let content2 = this.resolveMarkers(startIndex);
+    this.parts.length = startIndex;
+    return content2;
+  }
+  /**
+  Return the delimiter at the given index. Mostly useful to get
+  additional info out of a delimiter index returned by
+  [`findOpeningDelimiter`](#InlineContext.findOpeningDelimiter).
+  Returns null if there is no delimiter at this index.
+  */
+  getDelimiterAt(index) {
+    let part = this.parts[index];
+    return part instanceof InlineDelimiter ? part : null;
+  }
+  /**
+  Skip space after the given (document) position, returning either
+  the position of the next non-space character or the end of the
+  section.
+  */
+  skipSpace(from) {
+    return skipSpace(this.text, from - this.offset) + this.offset;
+  }
+  elt(type, from, to, children) {
+    if (typeof type == "string")
+      return elt(this.parser.getNodeType(type), from, to, children);
+    return new TreeElement(type, from);
+  }
+};
+InlineContext.linkStart = LinkStart;
+InlineContext.imageStart = ImageStart;
+InlineContext.emphasisAsterisk = EmphasisAsterisk;
+InlineContext.emphasisUnderscore = EmphasisUnderscore;
+function injectMarks(elements, marks2) {
+  if (!marks2.length)
+    return elements;
+  if (!elements.length)
+    return marks2;
+  let elts = elements.slice(), eI = 0;
+  for (let mark of marks2) {
+    while (eI < elts.length && elts[eI].to < mark.to)
+      eI++;
+    if (eI < elts.length && elts[eI].from < mark.from) {
+      let e = elts[eI];
+      if (e instanceof Element)
+        elts[eI] = new Element(e.type, e.from, e.to, injectMarks(e.children, [mark]));
+    } else {
+      elts.splice(eI++, 0, mark);
+    }
+  }
+  return elts;
+}
+var NotLast = [Type.CodeBlock, Type.ListItem, Type.OrderedList, Type.BulletList];
+var FragmentCursor = class {
+  constructor(fragments, input) {
+    this.fragments = fragments;
+    this.input = input;
+    this.i = 0;
+    this.fragment = null;
+    this.fragmentEnd = -1;
+    this.cursor = null;
+    if (fragments.length)
+      this.fragment = fragments[this.i++];
+  }
+  nextFragment() {
+    this.fragment = this.i < this.fragments.length ? this.fragments[this.i++] : null;
+    this.cursor = null;
+    this.fragmentEnd = -1;
+  }
+  moveTo(pos, lineStart) {
+    while (this.fragment && this.fragment.to <= pos)
+      this.nextFragment();
+    if (!this.fragment || this.fragment.from > (pos ? pos - 1 : 0))
+      return false;
+    if (this.fragmentEnd < 0) {
+      let end = this.fragment.to;
+      while (end > 0 && this.input.read(end - 1, end) != "\n")
+        end--;
+      this.fragmentEnd = end ? end - 1 : 0;
+    }
+    let c = this.cursor;
+    if (!c) {
+      c = this.cursor = this.fragment.tree.cursor(IterMode.IncludeAnonymous | IterMode.IgnoreMounts);
+      c.firstChild();
+    }
+    let rPos = pos + this.fragment.offset;
+    while (c.to <= rPos)
+      if (!c.parent())
+        return false;
+    for (; ; ) {
+      if (c.from >= rPos)
+        return this.fragment.from <= lineStart;
+      if (!c.childAfter(rPos))
+        return false;
+    }
+  }
+  matches(hash) {
+    let tree2 = this.cursor.tree;
+    while (tree2 && tree2.type.isAnonymous && tree2.children[0] instanceof Tree)
+      tree2 = tree2.children[0];
+    return tree2 && tree2.prop(NodeProp.contextHash) == hash;
+  }
+  takeNodes(cx) {
+    let cur = this.cursor, off = this.fragment.offset, fragEnd = this.fragmentEnd - (this.fragment.openEnd ? 1 : 0);
+    let start = cx.absoluteLineStart, end = start, blockI = cx.block.children.length;
+    let maxAnonSize = cx.lineStart - cx.block.from >> 2;
+    let prevEnd = end, prevI = blockI;
+    scan:
+      for (; ; ) {
+        if (cur.to - off > Math.min(fragEnd, cx.to) || cur.type.isAnonymous && cur.tree && (cur.to - cur.from > maxAnonSize || !canStopAfterLastChild(cur.tree))) {
+          if (cur.type.isAnonymous && cur.firstChild())
+            continue;
+          break;
+        }
+        let pos = toRelative(cur.from - off, cx.ranges);
+        if (cur.to - off <= cx.ranges[cx.rangeI].to) {
+          cx.addNode(cur.tree, pos);
+        } else {
+          let dummy = new Tree(cx.parser.nodeSet.types[Type.Paragraph], [], [], 0, cx.block.hashProp);
+          cx.reusePlaceholders.set(dummy, cur.tree);
+          cx.addNode(dummy, pos);
+        }
+        if (cur.type.isAnonymous || cur.type.is("Block")) {
+          if (cur.type.isAnonymous || NotLast.indexOf(cur.type.id) < 0) {
+            end = cur.to - off;
+            blockI = cx.block.children.length;
+          } else {
+            end = prevEnd;
+            blockI = prevI;
+          }
+          prevEnd = cur.to - off;
+          prevI = cx.block.children.length;
+        }
+        for (; ; ) {
+          if (cur.nextSibling())
+            continue scan;
+          if (!cur.parent() || !cur.type.isAnonymous)
+            break scan;
+        }
+      }
+    while (cx.block.children.length > blockI) {
+      cx.block.children.pop();
+      cx.block.positions.pop();
+    }
+    return end - start;
+  }
+};
+function canStopAfterLastChild(tree2) {
+  while (tree2.type.isAnonymous) {
+    let last = tree2.children[tree2.children.length - 1];
+    if (last instanceof Tree)
+      tree2 = last;
+    else
+      return false;
+  }
+  return tree2.type.is("Block") && NotLast.indexOf(tree2.type.id) < 0;
+}
+function toRelative(abs, ranges) {
+  let pos = abs;
+  for (let i = 1; i < ranges.length; i++) {
+    let gapFrom = ranges[i - 1].to, gapTo = ranges[i].from;
+    if (gapFrom < abs)
+      pos -= gapTo - gapFrom;
+  }
+  return pos;
+}
+var markdownHighlighting = styleTags({
+  "Blockquote/...": tags.quote,
+  HorizontalRule: tags.contentSeparator,
+  "ATXHeading1/... SetextHeading1/...": tags.heading1,
+  "ATXHeading2/... SetextHeading2/...": tags.heading2,
+  "ATXHeading3/...": tags.heading3,
+  "ATXHeading4/...": tags.heading4,
+  "ATXHeading5/...": tags.heading5,
+  "ATXHeading6/...": tags.heading6,
+  "Comment CommentBlock": tags.comment,
+  Escape: tags.escape,
+  Entity: tags.character,
+  "Emphasis/...": tags.emphasis,
+  "StrongEmphasis/...": tags.strong,
+  "Link/... Image/...": tags.link,
+  "OrderedList/... BulletList/...": tags.list,
+  "BlockQuote/...": tags.quote,
+  "InlineCode CodeText": tags.monospace,
+  "URL Autolink": tags.url,
+  "HeaderMark HardBreak QuoteMark ListMark LinkMark EmphasisMark CodeMark": tags.processingInstruction,
+  "CodeInfo LinkLabel": tags.labelName,
+  LinkTitle: tags.string,
+  Paragraph: tags.content
+});
+var parser = new MarkdownParser(new NodeSet(nodeTypes).extend(markdownHighlighting), Object.keys(DefaultBlockParsers).map((n) => DefaultBlockParsers[n]), Object.keys(DefaultBlockParsers).map((n) => DefaultLeafBlocks[n]), Object.keys(DefaultBlockParsers), DefaultEndLeaf, DefaultSkipMarkup, Object.keys(DefaultInline).map((n) => DefaultInline[n]), Object.keys(DefaultInline), []);
+var StrikethroughDelim = { resolve: "Strikethrough", mark: "StrikethroughMark" };
+var Strikethrough = {
+  defineNodes: [{
+    name: "Strikethrough",
+    style: { "Strikethrough/...": tags.strikethrough }
+  }, {
+    name: "StrikethroughMark",
+    style: tags.processingInstruction
+  }],
+  parseInline: [{
+    name: "Strikethrough",
+    parse(cx, next, pos) {
+      if (next != 126 || cx.char(pos + 1) != 126 || cx.char(pos + 2) == 126)
+        return -1;
+      let before = cx.slice(pos - 1, pos), after = cx.slice(pos + 2, pos + 3);
+      let sBefore = /\s|^$/.test(before), sAfter = /\s|^$/.test(after);
+      let pBefore = Punctuation.test(before), pAfter = Punctuation.test(after);
+      return cx.addDelimiter(StrikethroughDelim, pos, pos + 2, !sAfter && (!pAfter || sBefore || pBefore), !sBefore && (!pBefore || sAfter || pAfter));
+    },
+    after: "Emphasis"
+  }]
+};
+function parseRow(cx, line, startI = 0, elts, offset = 0) {
+  let count2 = 0, first = true, cellStart = -1, cellEnd = -1, esc = false;
+  let parseCell = () => {
+    elts.push(cx.elt("TableCell", offset + cellStart, offset + cellEnd, cx.parser.parseInline(line.slice(cellStart, cellEnd), offset + cellStart)));
+  };
+  for (let i = startI; i < line.length; i++) {
+    let next = line.charCodeAt(i);
+    if (next == 124 && !esc) {
+      if (!first || cellStart > -1)
+        count2++;
+      first = false;
+      if (elts) {
+        if (cellStart > -1)
+          parseCell();
+        elts.push(cx.elt("TableDelimiter", i + offset, i + offset + 1));
+      }
+      cellStart = cellEnd = -1;
+    } else if (esc || next != 32 && next != 9) {
+      if (cellStart < 0)
+        cellStart = i;
+      cellEnd = i + 1;
+    }
+    esc = !esc && next == 92;
+  }
+  if (cellStart > -1) {
+    count2++;
+    if (elts)
+      parseCell();
+  }
+  return count2;
+}
+function hasPipe(str, start) {
+  for (let i = start; i < str.length; i++) {
+    let next = str.charCodeAt(i);
+    if (next == 124)
+      return true;
+    if (next == 92)
+      i++;
+  }
+  return false;
+}
+var delimiterLine = /^[>\s]*\|?(\s*:?-+:?\s*\|)+(\s*:?-+:?\s*)?$/;
+var TableParser = class {
+  constructor() {
+    this.rows = null;
+  }
+  nextLine(cx, line, leaf) {
+    if (this.rows == null) {
+      this.rows = false;
+      let lineText;
+      if ((line.next == 45 || line.next == 58 || line.next == 124) && delimiterLine.test(lineText = line.text.slice(line.pos))) {
+        let firstRow = [], firstCount = parseRow(cx, leaf.content, 0, firstRow, leaf.start);
+        if (firstCount == parseRow(cx, lineText, 0))
+          this.rows = [
+            cx.elt("TableHeader", leaf.start, leaf.start + leaf.content.length, firstRow),
+            cx.elt("TableDelimiter", cx.lineStart + line.pos, cx.lineStart + line.text.length)
+          ];
+      }
+    } else if (this.rows) {
+      let content2 = [];
+      parseRow(cx, line.text, line.pos, content2, cx.lineStart);
+      this.rows.push(cx.elt("TableRow", cx.lineStart + line.pos, cx.lineStart + line.text.length, content2));
+    }
+    return false;
+  }
+  finish(cx, leaf) {
+    if (!this.rows)
+      return false;
+    cx.addLeafElement(leaf, cx.elt("Table", leaf.start, leaf.start + leaf.content.length, this.rows));
+    return true;
+  }
+};
+var Table = {
+  defineNodes: [
+    { name: "Table", block: true },
+    { name: "TableHeader", style: { "TableHeader/...": tags.heading } },
+    "TableRow",
+    { name: "TableCell", style: tags.content },
+    { name: "TableDelimiter", style: tags.processingInstruction }
+  ],
+  parseBlock: [{
+    name: "Table",
+    leaf(_, leaf) {
+      return hasPipe(leaf.content, 0) ? new TableParser() : null;
+    },
+    endLeaf(cx, line, leaf) {
+      if (leaf.parsers.some((p) => p instanceof TableParser) || !hasPipe(line.text, line.basePos))
+        return false;
+      let next = cx.peekLine();
+      return delimiterLine.test(next) && parseRow(cx, line.text, line.basePos) == parseRow(cx, next, line.basePos);
+    },
+    before: "SetextHeading"
+  }]
+};
+var TaskParser = class {
+  nextLine() {
+    return false;
+  }
+  finish(cx, leaf) {
+    cx.addLeafElement(leaf, cx.elt("Task", leaf.start, leaf.start + leaf.content.length, [
+      cx.elt("TaskMarker", leaf.start, leaf.start + 3),
+      ...cx.parser.parseInline(leaf.content.slice(3), leaf.start + 3)
+    ]));
+    return true;
+  }
+};
+var TaskList = {
+  defineNodes: [
+    { name: "Task", block: true, style: tags.list },
+    { name: "TaskMarker", style: tags.atom }
+  ],
+  parseBlock: [{
+    name: "TaskList",
+    leaf(cx, leaf) {
+      return /^\[[ xX]\][ \t]/.test(leaf.content) && cx.parentType().name == "ListItem" ? new TaskParser() : null;
+    },
+    after: "SetextHeading"
+  }]
+};
+var autolinkRE = /(www\.)|(https?:\/\/)|([\w.+-]{1,100}@)|(mailto:|xmpp:)/gy;
+var urlRE = /[\w-]+(\.[\w-]+)+(:\d+)?(\/[^\s<]*)?/gy;
+var lastTwoDomainWords = /[\w-]+\.[\w-]+($|[/:])/;
+var emailRE = /[\w.+-]+@[\w-]+(\.[\w.-]+)+/gy;
+var xmppResourceRE = /\/[a-zA-Z\d@.]+/gy;
+function count(str, from, to, ch) {
+  let result = 0;
+  for (let i = from; i < to; i++)
+    if (str[i] == ch)
+      result++;
+  return result;
+}
+function autolinkURLEnd(text, from) {
+  urlRE.lastIndex = from;
+  let m = urlRE.exec(text);
+  if (!m || lastTwoDomainWords.exec(m[0])[0].indexOf("_") > -1)
+    return -1;
+  let end = from + m[0].length;
+  for (; ; ) {
+    let last = text[end - 1], m2;
+    if (/[?!.,:*_~]/.test(last) || last == ")" && count(text, from, end, ")") > count(text, from, end, "("))
+      end--;
+    else if (last == ";" && (m2 = /&(?:#\d+|#x[a-f\d]+|\w+);$/.exec(text.slice(from, end))))
+      end = from + m2.index;
+    else
+      break;
+  }
+  return end;
+}
+function autolinkEmailEnd(text, from) {
+  emailRE.lastIndex = from;
+  let m = emailRE.exec(text);
+  if (!m)
+    return -1;
+  let last = m[0][m[0].length - 1];
+  return last == "_" || last == "-" ? -1 : from + m[0].length - (last == "." ? 1 : 0);
+}
+var Autolink = {
+  parseInline: [{
+    name: "Autolink",
+    parse(cx, next, absPos) {
+      let pos = absPos - cx.offset;
+      if (pos && /\w/.test(cx.text[pos - 1]))
+        return -1;
+      autolinkRE.lastIndex = pos;
+      let m = autolinkRE.exec(cx.text), end = -1;
+      if (!m)
+        return -1;
+      if (m[1] || m[2]) {
+        end = autolinkURLEnd(cx.text, pos + m[0].length);
+        if (end > -1 && cx.hasOpenLink) {
+          let noBracket = /([^\[\]]|\[[^\]]*\])*/.exec(cx.text.slice(pos, end));
+          end = pos + noBracket[0].length;
+        }
+      } else if (m[3]) {
+        end = autolinkEmailEnd(cx.text, pos);
+      } else {
+        end = autolinkEmailEnd(cx.text, pos + m[0].length);
+        if (end > -1 && m[0] == "xmpp:") {
+          xmppResourceRE.lastIndex = end;
+          m = xmppResourceRE.exec(cx.text);
+          if (m)
+            end = m.index + m[0].length;
+        }
+      }
+      if (end < 0)
+        return -1;
+      cx.addElement(cx.elt("URL", absPos, end + cx.offset));
+      return end + cx.offset;
+    }
+  }]
+};
+var GFM = [Table, TaskList, Strikethrough, Autolink];
+function parseSubSuper(ch, node, mark) {
+  return (cx, next, pos) => {
+    if (next != ch || cx.char(pos + 1) == ch)
+      return -1;
+    let elts = [cx.elt(mark, pos, pos + 1)];
+    for (let i = pos + 1; i < cx.end; i++) {
+      let next2 = cx.char(i);
+      if (next2 == ch)
+        return cx.addElement(cx.elt(node, pos, i + 1, elts.concat(cx.elt(mark, i, i + 1))));
+      if (next2 == 92)
+        elts.push(cx.elt("Escape", i, i++ + 2));
+      if (space(next2))
+        break;
+    }
+    return -1;
+  };
+}
+var Superscript = {
+  defineNodes: [
+    { name: "Superscript", style: tags.special(tags.content) },
+    { name: "SuperscriptMark", style: tags.processingInstruction }
+  ],
+  parseInline: [{
+    name: "Superscript",
+    parse: parseSubSuper(94, "Superscript", "SuperscriptMark")
+  }]
+};
+var Subscript = {
+  defineNodes: [
+    { name: "Subscript", style: tags.special(tags.content) },
+    { name: "SubscriptMark", style: tags.processingInstruction }
+  ],
+  parseInline: [{
+    name: "Subscript",
+    parse: parseSubSuper(126, "Subscript", "SubscriptMark")
+  }]
+};
+var Emoji = {
+  defineNodes: [{ name: "Emoji", style: tags.character }],
+  parseInline: [{
+    name: "Emoji",
+    parse(cx, next, pos) {
+      let match;
+      if (next != 58 || !(match = /^[a-zA-Z_0-9]+:/.exec(cx.slice(pos + 1, cx.end))))
+        return -1;
+      return cx.addElement(cx.elt("Emoji", pos, pos + 1 + match[0].length));
+    }
+  }]
+};
+
+// src/editor/markdown.ts
+var markdown = parser.configure(GFM);
+var cachedText = "";
+var cachedTree = markdown.parse("");
+function tree(text) {
+  if (text !== cachedText) {
+    cachedText = text;
+    cachedTree = markdown.parse(text);
+  }
+  return cachedTree;
+}
+var blockPrefix = /^(\s*)(?:(#{1,6})\s+|([-+*]|\d{1,9}[.)])\s+(?:\[([ xX])\]\s+)?)?/;
+function lineRange(text, pos) {
+  const from = pos === 0 ? 0 : text.lastIndexOf("\n", pos - 1) + 1;
+  const next = text.indexOf("\n", pos);
+  return { from, to: next < 0 ? text.length : next, text: text.slice(from, next < 0 ? text.length : next) };
+}
+function ancestors(text, pos, syntax = tree(text)) {
+  const nodes = [];
+  for (let n = syntax.resolveInner(pos, -1); n; n = n.parent)
+    nodes.push(n);
+  return nodes;
+}
+function protectedAt(text, pos, inline = true, syntax) {
+  var _a2, _b, _c, _d;
+  if (/^---\r?\n/.test(text)) {
+    const end = text.indexOf("\n---", 4);
+    if (end < 0 || pos <= end + 4)
+      return true;
+  }
+  const before = text.slice(0, lineRange(text, pos).from);
+  if (((_b = (_a2 = before.match(/^\s*\$\$\s*$/gm)) == null ? void 0 : _a2.length) != null ? _b : 0) % 2 || ((_d = (_c = before.match(/%%/g)) == null ? void 0 : _c.length) != null ? _d : 0) % 2)
+    return true;
+  const line = lineRange(text, pos);
+  if (inline && (line.text.includes("[[") || line.text.includes("]]") || line.text.includes("%%") || line.text.includes("$")))
+    return true;
+  return ancestors(text, pos, syntax).some((n) => inline ? /Code|HTML|Link|Image|Autolink/.test(n.name) : /^(FencedCode|CodeBlock|HTMLBlock)$/.test(n.name));
+}
+function blockAt(text, pos, syntax = tree(text)) {
+  const line = lineRange(text, pos);
+  const match = blockPrefix.exec(line.text);
+  const indent = match[1], prefix = match[0];
+  const type = match[2] ? `heading${match[2].length}` : match[4] !== void 0 ? "todo" : match[3] ? /^\d/.test(match[3]) ? "numberList" : "bulletList" : "text";
+  let reason;
+  const nodes = ancestors(text, Math.min(line.to, line.from + prefix.length + 1), syntax);
+  if (protectedAt(text, line.from, false, syntax) || nodes.some((n) => /^(Blockquote|Table|FencedCode|CodeBlock|HTMLBlock|SetextHeading[12])$/.test(n.name)) || /^\s*(?:>|\$\$|%%|```|~~~)/.test(line.text))
+    reason = "unsupportedConversion";
+  const paragraph = nodes.find((n) => n.name === "Paragraph" || n.name === "Task");
+  if (paragraph && text.slice(paragraph.from, paragraph.to).includes("\n"))
+    reason = "multilineBlock";
+  const item = nodes.find((n) => n.name === "ListItem");
+  if (item) {
+    let paragraphs = 0;
+    for (let child = item.firstChild; child; child = child.nextSibling) {
+      if (child.name === "Paragraph" || child.name === "Task")
+        paragraphs++;
+      if (paragraphs > 1)
+        reason = "listWithContinuation";
+      if (/List$/.test(child.name) || child.name === "FencedCode" || child.name === "Blockquote")
+        reason = "listWithChildren";
+    }
+  }
+  if (/^\s*(?:[-*_]\s*){3,}$/.test(line.text))
+    reason = "thematicBreak";
+  return { ...line, type, prefix, body: line.text.slice(prefix.length), indent, reason };
+}
+var blockTypes = [
+  "text",
+  "heading1",
+  "heading2",
+  "heading3",
+  "heading4",
+  "heading5",
+  "heading6",
+  "bulletList",
+  "numberList",
+  "todo"
+];
+var textBlockNode = /^(Paragraph|Task|ATXHeading[1-6]|SetextHeading[12])$/;
+var listNode = /^(BulletList|OrderedList)$/;
+function conversionSource(text, from, to, syntax) {
+  var _a2, _b, _c, _d, _e, _f;
+  const line = lineRange(text, from);
+  const probe = Math.min(line.to, Math.max(from, line.from + blockPrefix.exec(line.text)[0].length));
+  const nodes = ancestors(text, probe < line.to ? probe + 1 : probe, syntax);
+  if (nodes.some((node2) => node2.name === "HorizontalRule"))
+    return { reason: "thematicBreak" };
+  const node = (_a2 = nodes.find((n) => textBlockNode.test(n.name))) != null ? _a2 : nodes.find((n) => {
+    var _a3;
+    return n.name === "ListItem" && ((_a3 = n.firstChild) == null ? void 0 : _a3.name) === "ListMark" && !n.firstChild.nextSibling;
+  });
+  if (!node || protectedAt(text, probe, false, syntax) || nodes.some((n) => /^(Blockquote|Table|FencedCode|CodeBlock|HTMLBlock)$/.test(n.name))) {
+    return { reason: "unsupportedConversion" };
+  }
+  const parent = node.parent;
+  const item = node.name === "ListItem" ? node : (parent == null ? void 0 : parent.name) === "ListItem" && ((_b = node.prevSibling) == null ? void 0 : _b.name) === "ListMark" ? parent : void 0;
+  const marker = (_d = (_c = item == null ? void 0 : item.firstChild) == null ? void 0 : _c.from) != null ? _d : node.from;
+  const start = lineRange(text, marker).from;
+  if (/\S/.test(text.slice(start, marker)))
+    return { reason: "unsupportedConversion" };
+  if (from < start || to > node.to)
+    return { reason: "crossBlock" };
+  const heading2 = /Heading([1-6])$/.exec(node.name);
+  const type = heading2 ? `heading${heading2[1]}` : node.name === "Task" ? "todo" : ((_e = item == null ? void 0 : item.parent) == null ? void 0 : _e.name) === "OrderedList" ? "numberList" : item ? "bulletList" : "text";
+  const mark = node.firstChild;
+  const hasOpeningMark = node.name === "Task" || node.name === "ListItem" || node.name.startsWith("ATXHeading");
+  const afterMark = hasOpeningMark ? (_f = mark == null ? void 0 : mark.to) != null ? _f : node.from : node.from;
+  const end = text[node.to - 1] === "\r" && text[node.to] === "\n" ? node.to - 1 : node.to;
+  const bodyFrom = afterMark + /^[ \t]*/.exec(text.slice(afterMark, end))[0].length;
+  let bodyTo = end;
+  const last = node.lastChild;
+  if (node.name.startsWith("SetextHeading") && (last == null ? void 0 : last.name) === "HeaderMark") {
+    bodyTo = lineRange(text, last.from).from - 1;
+    if (text[bodyTo - 1] === "\r")
+      bodyTo--;
+  } else if (node.name.startsWith("ATXHeading") && (last == null ? void 0 : last.name) === "HeaderMark" && last.from !== node.from) {
+    bodyTo = last.from;
+  }
+  const indent = text.slice(start, marker);
+  return { source: { type, node, item, from: start, to: end, bodyFrom, bodyTo, indent } };
+}
+function blockContainer(node) {
+  let parent = node.parent;
+  while (parent && listNode.test(parent.name))
+    parent = parent.parent;
+  return parent;
+}
+function sameNode(a, b) {
+  return a.name === (b == null ? void 0 : b.name) && a.from === b.from && a.to === b.to;
+}
+function composeBlockChanges(text, changes) {
+  const from = changes[0].from;
+  let to = from, insert = "";
+  for (const change of changes) {
+    insert += text.slice(to, change.from) + change.insert;
+    to = change.to;
+  }
+  const map = (pos, side = 1) => {
+    let delta = 0;
+    for (const change of changes) {
+      if (pos < change.from || pos === change.from && side < 0)
+        break;
+      if (pos < change.to)
+        return change.from + delta;
+      delta += change.insert.length - (change.to - change.from);
+    }
+    return pos + delta;
+  };
+  return { from, to, insert, map };
+}
+function indentColumns(whitespace) {
+  let column = 0;
+  for (const ch of whitespace)
+    column += ch === "	" ? 4 - column % 4 : 1;
+  return column;
+}
+function reduceIndent(text, from, to, columns) {
+  const changes = [];
+  for (let start = from; start < to; ) {
+    const line = lineRange(text, start);
+    const whitespace = /^[ \t]*/.exec(line.text)[0];
+    if (whitespace) {
+      let consumed = 0, column = 0;
+      while (column < columns && consumed < whitespace.length) {
+        column += whitespace[consumed++] === "	" ? 4 - column % 4 : 1;
+      }
+      const remainder = " ".repeat(Math.max(0, column - columns));
+      const reduced = Math.max(0, indentColumns(whitespace) - columns);
+      if (indentColumns(remainder + whitespace.slice(consumed)) === reduced) {
+        changes.push({ from: line.from, to: line.from + consumed, insert: remainder });
+      } else {
+        changes.push({ from: line.from, to: line.from + whitespace.length, insert: " ".repeat(reduced) });
+      }
+    }
+    start = line.to + 1;
+  }
+  return changes;
+}
+function blockStructure(text, syntax, source, from, to, map = (pos) => pos, expectedOwner = (parent) => [parent == null ? void 0 : parent.name, parent ? map(parent.from) : void 0], restart) {
+  const structure = [];
+  const numbers = /* @__PURE__ */ new Map();
+  syntax.iterate({ from, to, enter(ref) {
+    var _a2, _b;
+    if (!ref.type.is("Block"))
+      return false;
+    const node = ref.node;
+    let number2;
+    const list = node.parent;
+    if (node.name === "ListItem" && (list == null ? void 0 : list.name) === "OrderedList") {
+      number2 = sameNode(node, restart) ? 1 : (_b = numbers.get(list.from)) != null ? _b : Number((_a2 = /^\s*(\d+)/.exec(text.slice(node.from))) == null ? void 0 : _a2[1]);
+      numbers.set(list.from, number2 + 1);
+    }
+    if (sameNode(node, source.node))
+      return false;
+    if (node.name === "Document" || listNode.test(node.name) || sameNode(node, source.item))
+      return;
+    structure.push([
+      node.name,
+      map(node.from),
+      map(node.to, -1),
+      ...expectedOwner(blockContainer(node)),
+      number2
+    ].join(":"));
+  } });
+  return structure.join("\n");
+}
+function restartOrderedList(text, first, delimiter) {
+  if (!first)
+    return [];
+  const changes = [];
+  for (let item = first; item; item = delimiter ? item.nextSibling : null) {
+    const mark = item.firstChild;
+    if ((mark == null ? void 0 : mark.name) !== "ListMark")
+      break;
+    const original = text.slice(mark.from, mark.to);
+    const next = (item === first ? "1" : original.slice(0, -1)) + (delimiter != null ? delimiter : original.slice(-1));
+    if (original === next)
+      continue;
+    const firstLine = lineRange(text, mark.from);
+    const gap = /^[ \t]*/.exec(text.slice(mark.to, firstLine.to))[0];
+    const column = indentColumns(text.slice(firstLine.from, mark.to).replace(/[^\t ]/g, " "));
+    const contentColumn = indentColumns(" ".repeat(column) + gap);
+    const padding = contentColumn - column + original.length - next.length;
+    const width = Math.min(Math.max(1, padding), 4);
+    changes.push({ from: mark.from, to: mark.to + gap.length, insert: next + " ".repeat(width) });
+    if (padding > width)
+      changes.push(...reduceIndent(text, firstLine.to + 1, item.to, padding - width));
+  }
+  return changes;
+}
+function conversionPlan(text, syntax, source, from, to, target) {
+  var _a2, _b, _c, _d, _e, _f, _g, _h, _i;
+  if (target === source.type) {
+    return { from: source.from, to: source.to, insert: text.slice(source.from, source.to), anchor: from, head: to };
+  }
+  const rawBody = text.slice(source.bodyFrom, source.bodyTo);
+  if (/(?:^|\n)[ \t]*(?:\$\$|%%)/.test(rawBody))
+    return null;
+  const heading2 = target.startsWith("heading");
+  if (heading2 && (/(?: {2,}|\\)\r?\n/.test(rawBody) || source.item && rawBody.includes("\n")))
+    return null;
+  const normalizeBody = (body2) => heading2 ? body2.replace(/[ \t]*\r?\n[ \t]*/g, " ") : body2;
+  const body = normalizeBody(rawBody);
+  const listMark = (_a2 = source.item) == null ? void 0 : _a2.firstChild;
+  const marker = listMark ? text.slice(listMark.from, listMark.to) : "";
+  const bullet = /^[-+*]$/.test(marker) ? marker : "-";
+  const mark = target === "todo" ? bullet + " [ ] " : target === "bulletList" ? bullet + " " : target === "numberList" ? "1. " : heading2 ? "#".repeat(Number(target.slice(-1))) + " " : "";
+  const prefix = source.indent + mark;
+  let outer = source.node;
+  while (outer.parent && outer.parent.name !== "Document")
+    outer = outer.parent;
+  const scopeFrom = (_c = (_b = outer.prevSibling) == null ? void 0 : _b.from) != null ? _c : outer.from;
+  const scopeTo = (_e = (_d = outer.nextSibling) == null ? void 0 : _d.to) != null ? _e : outer.to;
+  const container = blockContainer((_f = source.item) != null ? _f : source.node);
+  const newline = text.slice(source.to, source.to + 2) === "\r\n" ? "\r\n" : "\n";
+  const promotedItem = heading2 ? source.item : void 0;
+  const firstChild = promotedItem && source.node.nextSibling;
+  const contentColumn = indentColumns(text.slice(source.from, source.node.from).replace(/[^\t ]/g, " "));
+  const promoted = firstChild && promotedItem ? reduceIndent(
+    text,
+    lineRange(text, firstChild.from).from,
+    promotedItem.to,
+    contentColumn - indentColumns(source.indent)
+  ) : [];
+  const restart = ((_g = promotedItem == null ? void 0 : promotedItem.parent) == null ? void 0 : _g.name) === "OrderedList" ? (_h = promotedItem.nextSibling) != null ? _h : void 0 : void 0;
+  const reset = restartOrderedList(text, restart);
+  const lastChild = promotedItem == null ? void 0 : promotedItem.lastChild;
+  const followingMark = restart == null ? void 0 : restart.firstChild;
+  const alternativeReset = restart && followingMark && firstChild && (lastChild == null ? void 0 : lastChild.name) === "OrderedList" ? restartOrderedList(text, restart, text[followingMark.to - 1] === "." ? ")" : ".") : void 0;
+  for (const numbering of alternativeReset ? [reset, alternativeReset] : [reset]) {
+    for (const [before, after] of [["", ""], ["", newline], [newline, ""], [newline, newline]]) {
+      const changes = [{
+        from: source.from,
+        to: source.to,
+        insert: before + prefix + body + (firstChild ? "" : after)
+      }, ...promoted];
+      if (firstChild && promotedItem && after) {
+        const end = text[promotedItem.to - 1] === "\r" ? promotedItem.to - 1 : promotedItem.to;
+        changes.push({ from: end, to: end, insert: after });
+      }
+      changes.push(...numbering);
+      const edit = composeBlockChanges(text, changes);
+      const { updated, syntax: parsed } = parseReplacement(text, edit.from, edit.to, edit.insert, syntax);
+      const start = source.from + before.length + prefix.length;
+      const next = conversionSource(updated, start, start, parsed).source;
+      if ((next == null ? void 0 : next.type) !== target || next.bodyFrom !== start || next.bodyTo !== start + body.length)
+        continue;
+      const nextContainer = blockContainer((_i = next.item) != null ? _i : next.node);
+      if ((nextContainer == null ? void 0 : nextContainer.name) !== (container == null ? void 0 : container.name) || (nextContainer == null ? void 0 : nextContainer.from) !== (container == null ? void 0 : container.from))
+        continue;
+      const owner = (parent) => {
+        if (parent && sameNode(parent, promotedItem))
+          return [container == null ? void 0 : container.name, container == null ? void 0 : container.from];
+        if (parent && next.item && sameNode(parent, source.item))
+          return [parent.name, next.item.from];
+        return [parent == null ? void 0 : parent.name, parent ? edit.map(parent.from) : void 0];
+      };
+      const original = blockStructure(text, syntax, source, scopeFrom, scopeTo, edit.map, owner, restart);
+      if (original !== blockStructure(updated, parsed, next, Math.min(scopeFrom, source.from), edit.map(scopeTo)))
+        continue;
+      const position = (pos) => start + normalizeBody(rawBody.slice(0, Math.max(0, pos - source.bodyFrom))).length;
+      return { from: edit.from, to: edit.to, insert: edit.insert, anchor: position(from), head: position(to) };
+    }
+  }
+  return null;
+}
+function blockConversionOptions(text, from, to) {
+  const syntax = tree(text);
+  const { source, reason } = conversionSource(text, from, to, syntax);
+  if (!source)
+    return { type: blockAt(text, from).type, reason, targets: [] };
+  const heading2 = source.type === "heading1" ? "heading2" : "heading1";
+  const allowsHeading = !!conversionPlan(text, syntax, source, from, to, heading2);
+  const targets = blockTypes.filter((target) => target === source.type || (target.startsWith("heading") ? allowsHeading : !!conversionPlan(text, syntax, source, from, to, target)));
+  return { type: source.type, targets, reason: void 0 };
+}
+function convertBlock(text, from, to, target) {
+  const syntax = tree(text);
+  const { source } = conversionSource(text, from, to, syntax);
+  if (source)
+    return conversionPlan(text, syntax, source, from, to, target);
+  const line = lineRange(text, from);
+  if (target !== "todo" || from !== to || line.text.trim())
+    return null;
+  const withSlash = text.slice(0, line.to) + "/" + text.slice(line.to);
+  const trigger = slashTrigger(withSlash, line.to + 1, false);
+  const edit = trigger && slashEdit(withSlash, trigger, "insert-todo", "- [ ] ");
+  return edit ? { ...edit, to: edit.to - 1 } : null;
+}
+function slashContinuesPath(before) {
+  var _a2, _b;
+  const token = (_b = (_a2 = /[^\s<>()[\]{}"'`，。！？；：、]+$/.exec(before)) == null ? void 0 : _a2[0]) != null ? _b : "";
+  return /[\\/]/.test(token) || /^(?:\.{1,2}|~|[a-z]:|(?:https?|ftp|file|obsidian):|(?:[a-z0-9-]+\.)+[a-z]{2,}(?::\d+)?)$/i.test(token);
+}
+function slashTrigger(text, cursor, onlyEmpty) {
+  const line = lineRange(text, cursor);
+  if (cursor !== line.to)
+    return null;
+  const match = /\/([^/\s]*)$/.exec(line.text);
+  if (!match)
+    return null;
+  const offset = line.from + match.index;
+  const before = text.slice(line.from, offset);
+  if (onlyEmpty && before.trim() || slashContinuesPath(before))
+    return null;
+  if (protectedAt(text, offset))
+    return null;
+  return { from: offset, to: cursor, query: match[1] };
+}
+var blockCommands = {
+  "insert-text": "text",
+  "insert-todo": "todo",
+  "insert-bulletList": "bulletList",
+  "insert-numberList": "numberList",
+  "insert-heading1": "heading1",
+  "insert-heading2": "heading2",
+  "insert-heading3": "heading3",
+  "insert-heading4": "heading4",
+  "insert-heading5": "heading5",
+  "insert-heading6": "heading6"
+};
+function slashHasContent(text, trigger) {
+  const line = lineRange(text, trigger.from);
+  return !!text.slice(line.from, trigger.from).replace(blockPrefix, "").trim();
+}
+function slashBlock(text, trigger, line) {
+  var _a2;
+  const nodes = ancestors(text, trigger.from + 1);
+  if (nodes.some((n) => /^(Blockquote|Table|FencedCode|CodeBlock|HTMLBlock|SetextHeading[12])$/.test(n.name)))
+    return null;
+  const node = nodes.find((n) => /^(Paragraph|Task|ATXHeading[1-6])$/.test(n.name));
+  if (!(node == null ? void 0 : node.parent))
+    return null;
+  const item = node.parent.name === "ListItem" && node.parent.from >= line.from ? node.parent : void 0;
+  const container = item ? (_a2 = item.parent) == null ? void 0 : _a2.parent : node.parent;
+  const block = item != null ? item : node;
+  if (!container || !/^(Document|ListItem)$/.test(container.name))
+    return null;
+  const listContinuation = container.name === "ListItem" && node.from < line.from;
+  return { block, container, item, listContinuation };
+}
+function parseReplacement(text, from, to, insert, original = tree(text)) {
+  const updated = text.slice(0, from) + insert + text.slice(to);
+  const fragments = TreeFragment.applyChanges(TreeFragment.addTree(original), [
+    { fromA: from, toA: to, fromB: from, toB: from + insert.length }
+  ]);
+  return { updated, syntax: markdown.parse(updated, fragments) };
+}
+function slashBlockFits(text, change, start, end, container, retainedItem) {
+  const { updated, syntax } = parseReplacement(text, change.from, change.to, change.insert);
+  if (retainedItem && !ancestors(updated, retainedItem.from + 1, syntax).some((node) => node.name === "ListItem" && node.from === retainedItem.from && node.to === retainedItem.to))
+    return false;
+  const line = lineRange(updated, start);
+  return ancestors(updated, start + 1, syntax).some((node) => {
+    var _a2;
+    if (node.from < line.from || node.from > start || updated.slice(node.from, start).trim() || node.to > end || /^(BulletList|OrderedList)$/.test(node.name))
+      return false;
+    const parent = node.name === "ListItem" ? (_a2 = node.parent) == null ? void 0 : _a2.parent : node.parent;
+    return (parent == null ? void 0 : parent.name) === container.name && parent.from === container.from;
+  });
+}
+function listMarker(text) {
+  var _a2;
+  return (_a2 = /^\s*([-+*]|\d{1,9}[.)])(?=[ \t])/.exec(text)) == null ? void 0 : _a2[1].replace(/^\d+/, "");
+}
+function preservesFollowingNumbers(text, item, marker) {
+  const list = item == null ? void 0 : item.parent;
+  const next = item == null ? void 0 : item.nextSibling;
+  if (!item || (list == null ? void 0 : list.name) !== "OrderedList" || !next || marker === listMarker(lineRange(text, item.from).text))
+    return true;
+  const number2 = (node) => {
+    var _a2;
+    return Number((_a2 = /^\s*(\d+)/.exec(lineRange(text, node.from).text)) == null ? void 0 : _a2[1]);
+  };
+  let expected = number2(list.firstChild);
+  for (let sibling = list.firstChild; sibling && sibling.from < next.from; sibling = sibling.nextSibling)
+    expected++;
+  return number2(next) === expected;
+}
+function insertHeadingAtListContinuation(text, line, item, indent, template, target) {
+  var _a2;
+  const headingName = "ATXHeading" + target.slice(-1);
+  const outer = (_a2 = item.parent) == null ? void 0 : _a2.parent;
+  const plan = (padding) => {
+    const insert = padding + template;
+    const { updated, syntax } = parseReplacement(text, line.from, line.to, insert);
+    const start = line.from + padding.length;
+    const cursor = line.from + insert.length;
+    const heading2 = ancestors(updated, start + 1, syntax).find((n) => n.name === headingName && n.from === start);
+    const parent = heading2 == null ? void 0 : heading2.parent;
+    if (!parent)
+      return null;
+    if (parent.name === "ListItem" && parent.from === item.from) {
+      if (parent.to !== item.to + cursor - line.to)
+        return null;
+    } else if (parent.name !== (outer == null ? void 0 : outer.name) || parent.from !== outer.from || item.to !== line.to || !preservesFollowingNumbers(text, item, void 0)) {
+      return null;
+    }
+    return { from: line.from, to: line.to, insert, anchor: cursor, head: cursor };
+  };
+  const atTypedIndent = plan(indent);
+  if (atTypedIndent)
+    return atTypedIndent;
+  const mark = item.firstChild;
+  if ((mark == null ? void 0 : mark.name) !== "ListMark")
+    return null;
+  const markerLine = lineRange(text, mark.from);
+  const firstBlock = mark.nextSibling;
+  const contentIndent = firstBlock && firstBlock.from <= markerLine.to ? text.slice(markerLine.from, firstBlock.from).replace(/[^ \t]/g, " ") : " ".repeat(mark.to - markerLine.from + 1);
+  return contentIndent === indent ? null : plan(contentIndent);
+}
+function activeSlashLine(text, trigger) {
+  if (text.slice(trigger.from, trigger.to) !== "/" + trigger.query)
+    return null;
+  const line = lineRange(text, trigger.from);
+  return trigger.to === line.to && !protectedAt(text, trigger.from + 1) ? line : null;
+}
+function slashTextEdit(text, trigger, insert) {
+  if (!insert || !activeSlashLine(text, trigger))
+    return null;
+  const cursor = trigger.from + insert.length;
+  return { from: trigger.from, to: trigger.to, insert, anchor: cursor, head: cursor };
+}
+function slashEdit(text, trigger, command, template, action = "insert", cursorOffset = template.length) {
+  var _a2, _b;
+  const line = activeSlashLine(text, trigger);
+  if (!line)
+    return null;
+  const target = blockCommands[command];
+  const hasContent = slashHasContent(text, trigger);
+  if (action === "convert") {
+    if (!target || !hasContent)
+      return null;
+    const cleaned = text.slice(0, trigger.from) + text.slice(trigger.to);
+    const edit = convertBlock(cleaned, trigger.from, trigger.from, target);
+    if (!edit || edit.from > trigger.from || edit.to < trigger.from)
+      return null;
+    return { ...edit, to: edit.to + trigger.to - trigger.from };
+  }
+  const location = slashBlock(text, trigger, line);
+  if (!location)
+    return null;
+  const { block, container, item, listContinuation } = location;
+  const indent = /^[ \t]*/.exec(line.text)[0];
+  if (listContinuation) {
+    if (!(target == null ? void 0 : target.startsWith("heading")) || trigger.from !== line.from + indent.length)
+      return null;
+    return insertHeadingAtListContinuation(text, line, container, indent, template, target);
+  }
+  if (item && !hasContent && item.to !== line.to)
+    return null;
+  if (!item && hasContent && block.to !== line.to)
+    return null;
+  const marker = listMarker(template);
+  if (!preservesFollowingNumbers(text, item, marker))
+    return null;
+  const before = hasContent ? "\n" : "";
+  const from = hasContent ? trigger.from : line.from;
+  const afterItem = item && hasContent && item.to > line.to ? item : void 0;
+  const to = afterItem ? lineRange(text, afterItem.to - 1).to : trigger.to;
+  const itemTail = text.slice(trigger.to, to);
+  const retainedItem = afterItem && { from: afterItem.from, to: afterItem.to - (trigger.to - trigger.from) };
+  const nextHasContent = to < text.length && !!lineRange(text, to + 1).text.trim();
+  const after = nextHasContent && !template.endsWith("\n") ? "\n" : "";
+  const indentLines = (value) => value.replace(/\n(?=[\s\S])/g, "\n" + indent);
+  const probe = indentLines(command === "insert-math" ? "```\n\n```" : template === "#" ? "#tag" : template || "text");
+  const indentedTemplate = indentLines(template);
+  const filledProbe = nextHasContent && (marker || template.startsWith("> ")) ? probe + "text" : void 0;
+  const offset = cursorOffset + indent.length * (template.slice(0, Math.min(cursorOffset, template.length - 1)).split("\n").length - 1);
+  const plan = (preceding, following) => {
+    const prefix = itemTail + preceding + indent;
+    const start = from + prefix.length;
+    const fits = (body) => slashBlockFits(text, { from, to, insert: prefix + body + following }, start, start + body.length, container, retainedItem);
+    if (!fits(probe) || filledProbe && !fits(filledProbe))
+      return null;
+    const cursor = start + offset;
+    return { from, to, insert: prefix + indentedTemplate + following, anchor: cursor, head: cursor };
+  };
+  const compact = (_a2 = plan(before, "")) != null ? _a2 : after ? plan(before, after) : null;
+  if (compact || !hasContent && block.from >= line.from)
+    return compact;
+  const separated = before + "\n";
+  return (_b = plan(separated, "")) != null ? _b : after ? plan(separated, after) : null;
+}
+var nodeNames = { bold: "StrongEmphasis", italic: "Emphasis", strike: "Strikethrough", code: "InlineCode" };
+var marks = { bold: "**", italic: "*", strike: "~~", code: "`", highlight: "==" };
+function inlineContainer(text, from, to) {
+  if (from < 0 || from >= to || to > text.length || /[\r\n]/.test(text.slice(from, to)))
+    return null;
+  const syntax = tree(text);
+  if (protectedAt(text, from, false, syntax) || /^\s*(?:\$\$|%%)/.test(lineRange(text, from).text))
+    return null;
+  let node = syntax.resolveInner(from, 1);
+  while (node && !textBlockNode.test(node.name))
+    node = node.parent;
+  if (!node || from < node.from || to > node.to)
+    return null;
+  for (let parent = node.parent; parent; parent = parent.parent) {
+    if (parent.name === "Blockquote" || parent.name === "Table")
+      return null;
+  }
+  const first = node.firstChild, last = node.lastChild;
+  if ((first == null ? void 0 : first.from) === node.from && /^(HeaderMark|TaskMarker)$/.test(first.name) && from < first.to)
+    return null;
+  if ((last == null ? void 0 : last.name) === "HeaderMark" && last.from > node.from && to > last.from)
+    return null;
+  return node;
+}
+function wrapperContextSafe(text, from, to) {
+  if (from < 0 || to > text.length || from >= to || text.slice(from, to).includes("\n"))
+    return false;
+  const clean = text.slice(0, from) + "x" + text.slice(to);
+  if (!inlineContainer(clean, from, from + 1))
+    return false;
+  const line = lineRange(clean, from);
+  if (/\[\[|\]\]|%%/.test(line.text))
+    return false;
+  let html = false;
+  tree(clean).iterate({ from: line.from, to: line.to, enter(n) {
+    if (/HTML/.test(n.name))
+      html = true;
+  } });
+  if (html)
+    return false;
+  return !ancestors(clean, from + 1).some((n) => /Code|HTML|Link|Image|Autolink/.test(n.name));
+}
+function escaped(text, pos) {
+  let slashes = 0;
+  while (pos > 0 && text[--pos] === "\\")
+    slashes++;
+  return slashes % 2 === 1;
+}
+function mathSpans(text, from, to) {
+  const ranges = [];
+  let offset = 0;
+  for (const line of text.split("\n")) {
+    let start = -1;
+    if (!line.includes("$$"))
+      for (let i = 0; i < line.length; i++) {
+        if (line[i] !== "$" || escaped(line, i))
+          continue;
+        if (start < 0) {
+          if (i + 1 < line.length && !/\s/.test(line[i + 1]))
+            start = i;
+        } else if (i > start + 1 && !/\s/.test(line[i - 1])) {
+          if (offset + start < to && offset + i + 1 > from && wrapperContextSafe(text, offset + start, offset + i + 1)) {
+            ranges.push({ from: offset + start + 1, to: offset + i, start: offset + start, end: offset + i + 1 });
+          }
+          start = -1;
+        }
+      }
+    offset += line.length + 1;
+  }
+  return ranges;
+}
+function spans(text, format, from = 0, to = text.length) {
+  if (format === "math")
+    return mathSpans(text, from, to);
+  if (format === "underline") {
+    const ranges2 = [];
+    const re = /<u>([^<>\n]+)<\/u>/g;
+    let m;
+    while (m = re.exec(text)) {
+      const start = m.index, end = start + m[0].length;
+      if (start >= to || end <= from)
+        continue;
+      const clean = text.slice(0, start) + "x" + text.slice(end);
+      if (inlineSafe(clean, start, start + 1))
+        ranges2.push({ from: start + 3, to: end - 4, start, end });
+    }
+    return ranges2;
+  }
+  const ranges = [];
+  tree(text).iterate({ enter(n) {
+    if (n.name !== nodeNames[format])
+      return;
+    const node = n.node, first = node.firstChild, last = node.lastChild;
+    if (first && last)
+      ranges.push({ from: first.to, to: last.from, start: node.from, end: node.to });
+  } });
+  if (format === "highlight") {
+    const re = /==([^=\n]+)==/g;
+    let m;
+    while (m = re.exec(text))
+      ranges.push({ from: m.index + 2, to: m.index + m[0].length - 2, start: m.index, end: m.index + m[0].length });
+  }
+  return ranges;
+}
+function formatState(text, from, to, format) {
+  const ranges = spans(text, format, from, to);
+  if (ranges.some((r) => r.from <= from && r.to >= to || r.start === from && r.end === to))
+    return "on";
+  return ranges.some((r) => r.start < to && r.end > from) ? "mixed" : "off";
+}
+function inlineSafe(text, from, to) {
+  if (!inlineContainer(text, from, to) || /\\/.test(text.slice(from, to)) || text[from - 1] === "\\" || protectedAt(text, from) || protectedAt(text, to - 1))
+    return false;
+  let safe = true;
+  tree(text).iterate({ from, to, enter(n) {
+    if (/Link|Image|InlineCode|HTML/.test(n.name) && n.from < to && n.to > from)
+      safe = false;
+    if (/Emphasis|Strikethrough/.test(n.name) && n.from < to && n.to > from) {
+      const first = n.node.firstChild, last = n.node.lastChild;
+      if (first && last && !(from <= n.from && to >= n.to || from >= first.to && to <= last.from))
+        safe = false;
+    }
+  } });
+  return safe;
+}
+function validInlineEdit(text, edit, added) {
+  const updated = text.slice(0, edit.from) + edit.insert + text.slice(edit.to);
+  const end = edit.from + edit.insert.length;
+  let before = inlineContainer(text, edit.from, edit.to), after = inlineContainer(updated, edit.from, end);
+  if (!before || !after)
+    return null;
+  const delta = end - edit.to;
+  for (; before && after; before = before.parent, after = after.parent) {
+    if (before.name !== after.name || before.from !== after.from || before.to + delta !== after.to)
+      return null;
+  }
+  if (before || after)
+    return null;
+  if (added === "link") {
+    const link = markdownLink(updated, edit.anchor, edit.head);
+    if ((link == null ? void 0 : link.from) !== edit.from || link.to !== end)
+      return null;
+  } else if (added && !spans(updated, added, edit.from, end).some((r) => r.start === edit.from && r.end === end))
+    return null;
+  return edit;
+}
+function toggleFormat(text, from, to, format) {
+  var _a2;
+  if (format === "underline")
+    return toggleUnderline(text, from, to);
+  if (format === "math")
+    return toggleInlineMath(text, from, to);
+  const exactCode = spans(text, "code").find((r) => r.from === from && r.to === to || r.start === from && r.end === to);
+  if (format === "code" && exactCode)
+    return validInlineEdit(text, { from: exactCode.start, to: exactCode.end, insert: text.slice(exactCode.from, exactCode.to), anchor: exactCode.start, head: exactCode.start + exactCode.to - exactCode.from });
+  if (!inlineSafe(text, from, to))
+    return null;
+  const ranges = spans(text, format), containing = ranges.find((r) => r.from <= from && r.to >= to);
+  if (containing) {
+    const r = containing;
+    if (r.from !== from || r.to !== to)
+      return null;
+    return validInlineEdit(text, { from: r.start, to: r.end, insert: text.slice(from, to), anchor: r.start, head: r.start + to - from });
+  }
+  let content2 = text.slice(from, to);
+  const inner = ranges.filter((r) => r.start >= from && r.end <= to);
+  const full = inner.length === 1 && inner[0].start === from && inner[0].end === to;
+  for (const r of inner.sort((a, b) => b.start - a.start)) {
+    content2 = content2.slice(0, r.start - from) + text.slice(r.from, r.to) + content2.slice(r.end - from);
+  }
+  let mark = marks[format];
+  if (!content2.trim() || /^\s|\s$/.test(content2))
+    return null;
+  if (format === "code") {
+    if (formatState(text, from, to, "bold") !== "off" || formatState(text, from, to, "italic") !== "off")
+      return null;
+    const runs = (_a2 = content2.match(/`+/g)) != null ? _a2 : [];
+    mark = "`".repeat(Math.max(0, ...runs.map((r) => r.length)) + 1);
+    if (content2.startsWith("`") || content2.endsWith("`"))
+      content2 = " " + content2 + " ";
+  }
+  const insert = full ? content2 : mark + content2 + mark;
+  const offset = full ? 0 : mark.length;
+  return validInlineEdit(text, { from, to, insert, anchor: from + offset, head: from + insert.length - offset }, full ? void 0 : format);
+}
+function markdownLink(text, from, to) {
+  let result;
+  tree(text).iterate({ enter(n) {
+    if (n.name !== "Link" || n.from > from || n.to < to)
+      return;
+    const raw = text.slice(n.from, n.to), m = /^\[([^[\]\n]+)\]\(([^\s()]+)\)$/.exec(raw);
+    if (m)
+      result = { from: n.from, to: n.to, label: m[1], url: m[2] };
+  } });
+  return result;
+}
+function selectionLink(text, from, to) {
+  const existing = markdownLink(text, from, to);
+  if (existing)
+    return existing;
+  const label = text.slice(from, to);
+  if (!inlineSafe(text, from, to) || /[[\]\\]/.test(label))
+    return null;
+  const target = { from, to, label };
+  return editSelectionLink(text, target, "#") ? target : null;
+}
+function editSelectionLink(text, target, url) {
+  const { from, to, label } = target;
+  const insert = `[${label}](${url})`;
+  const edit = { from, to, insert, anchor: from + 1, head: from + 1 + label.length };
+  return target.url === void 0 ? validInlineEdit(text, edit, "link") : edit;
+}
+function toggleUnderline(text, from, to) {
+  const selected = text.slice(from, to);
+  if (!selected || selected.includes("\n"))
+    return null;
+  const ranges = spans(text, "underline", from, to);
+  const exact = ranges.find((r) => r.from === from && r.to === to || r.start === from && r.end === to);
+  if (exact) {
+    return validInlineEdit(text, { from: exact.start, to: exact.end, insert: text.slice(exact.from, exact.to), anchor: exact.start, head: exact.start + exact.to - exact.from });
+  }
+  if (ranges.some((r) => r.start < to && r.end > from) || !inlineSafe(text, from, to) || /[<>]/.test(selected))
+    return null;
+  return validInlineEdit(text, { from, to, insert: `<u>${selected}</u>`, anchor: from + 3, head: to + 3 }, "underline");
+}
+function toggleInlineMath(text, from, to) {
+  const selected = text.slice(from, to), ranges = mathSpans(text, from, to);
+  if (!selected || /^\s|\s$/.test(selected) || selected.includes("\n"))
+    return null;
+  const exact = ranges.find((r) => r.from === from && r.to === to || r.start === from && r.end === to);
+  if (exact) {
+    return validInlineEdit(text, { from: exact.start, to: exact.end, insert: text.slice(exact.from, exact.to), anchor: exact.start, head: exact.start + exact.to - exact.from });
+  }
+  if (!wrapperContextSafe(text, from, to) || ranges.some((r) => r.start < to && r.end > from))
+    return null;
+  for (let i = 0; i < selected.length; i++)
+    if (selected[i] === "$" && !escaped(selected, i))
+      return null;
+  let safe = true;
+  tree(text).iterate({ from, to, enter(n) {
+    if (/Code|HTML|Link|Image|Autolink/.test(n.name) && n.from < to && n.to > from)
+      safe = false;
+  } });
+  if (!safe)
+    return null;
+  return validInlineEdit(text, { from, to, insert: `$${selected}$`, anchor: from + 1, head: to + 1 }, "math");
+}
+
+// src/components/selection-menu.ts
+var SUBMENU_CLOSE_DELAY_MS = 450;
+var menuId = 0;
+function placeBlockMenu(menu, anchor, viewport) {
+  const inset = 8, gap = 4;
+  menu.style.maxWidth = `${Math.max(0, viewport.width - inset * 2)}px`;
+  menu.style.maxHeight = `${Math.max(0, viewport.height - inset * 2)}px`;
+  const width = menu.offsetWidth, height = menu.offsetHeight;
+  const right = viewport.right - anchor.right, left = anchor.left - viewport.left;
+  const useLeft = right < width + gap + inset && left > right;
+  const x = useLeft ? anchor.left - width - gap : anchor.right + gap;
+  menu.style.left = `${Math.max(viewport.left + inset, Math.min(x, viewport.right - width - inset))}px`;
+  menu.style.top = `${Math.max(viewport.top + inset, Math.min(anchor.top - 6, viewport.bottom - height - inset))}px`;
+  menu.dataset.side = useLeft ? "left" : "right";
+}
+var SelectionBtns = class {
+  constructor(parent, action, close, layout, onBlur) {
+    this.action = action;
+    this.close = close;
+    this.layout = layout;
+    var _a2;
+    this.hostWindow = (_a2 = parent.ownerDocument.defaultView) != null ? _a2 : window;
+    this.menu = parent.createDiv({ cls: "ta-panel ta-selection", attr: { role: "toolbar", "aria-label": t("selectionToolbar") } });
+    this.submenu = parent.createDiv({ cls: "ta-panel ta-block-options", attr: { id: `ta-block-menu-${++menuId}`, role: "menu", "aria-label": t("convertBlockType") } });
+    this.submenu.addEventListener("pointerenter", () => this.cancelSubmenuClose());
+    this.submenu.addEventListener("pointerleave", (e) => this.scheduleSubmenuClose(e));
+    for (const panel of [this.menu, this.submenu]) {
+      panel.addEventListener("mousedown", (e) => e.preventDefault());
+      panel.addEventListener("focusout", onBlur);
+    }
+    this.menu.addEventListener("keydown", (e) => {
+      var _a3;
+      if (e.key === "Escape") {
+        e.preventDefault();
+        if (!this.dismissSubmenu())
+          this.close();
+        return;
+      }
+      if (e.target === this.typeButton && (e.key === "ArrowRight" || e.key === "ArrowDown")) {
+        e.preventDefault();
+        this.openSubmenu(true);
+        return;
+      }
+      if (!["ArrowLeft", "ArrowRight"].includes(e.key))
+        return;
+      const buttons = Array.from(this.menu.querySelectorAll("button:not(:disabled)"));
+      const index = buttons.indexOf(this.menu.ownerDocument.activeElement);
+      (_a3 = buttons[(index + (e.key === "ArrowLeft" ? -1 : 1) + buttons.length) % buttons.length]) == null ? void 0 : _a3.focus();
+      e.preventDefault();
+    });
+    this.submenu.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" || e.key === "ArrowLeft" || e.key === "Tab") {
+        this.dismissSubmenu(true);
+        if (e.key !== "Tab")
+          e.preventDefault();
+        return;
+      }
+      const buttons = Array.from(this.submenu.querySelectorAll("button:not(:disabled)"));
+      const index = buttons.indexOf(this.submenu.ownerDocument.activeElement);
+      let next;
+      if (e.key === "ArrowDown")
+        next = (index + 1) % buttons.length;
+      else if (e.key === "ArrowUp")
+        next = (index - 1 + buttons.length) % buttons.length;
+      else if (e.key === "Home")
+        next = 0;
+      else if (e.key === "End")
+        next = buttons.length - 1;
+      else
+        return;
+      e.preventDefault();
+      this.focusOption(buttons[next]);
+    });
+    this.hide();
+  }
+  display(model) {
+    var _a2, _b;
+    this.dismissSubmenu();
+    this.menu.empty();
+    this.submenu.empty();
+    const typeButton = this.typeButton = this.menu.createEl("button", { cls: "ta-block-button", attr: {
+      type: "button",
+      "aria-label": (_a2 = model.reason) != null ? _a2 : t("convertBlockType"),
+      "aria-haspopup": "menu",
+      "aria-controls": this.submenu.id,
+      "aria-expanded": "false"
+    } });
+    icon(typeButton.createSpan({ cls: "ta-icon" }), model.blockType, "T");
+    typeButton.createSpan({ cls: "ta-block-label", text: model.reason ? t("unsupportedBlockType") : blockLabel(model.blockType) });
+    icon(typeButton.createSpan({ cls: "ta-icon ta-chevron" }), "chevron-right", "\u203A");
+    typeButton.disabled = !!model.reason;
+    const explanation = this.menu.createDiv({ cls: "ta-selection-hint", text: (_b = model.reason) != null ? _b : "" });
+    explanation.hidden = !model.reason;
+    typeButton.addEventListener("click", (e) => this.openSubmenu(e.detail === 0));
+    typeButton.addEventListener("pointerenter", (e) => {
+      if (e.pointerType !== "touch")
+        this.openSubmenu();
+    });
+    typeButton.addEventListener("pointerleave", (e) => this.scheduleSubmenuClose(e));
+    for (const type of blockTypes) {
+      const current = type === model.blockType;
+      const label = blockLabel(type);
+      const enabled = model.targets.includes(type);
+      const button = this.submenu.createEl("button", { cls: "ta-block-option", attr: {
+        type: "button",
+        role: "menuitemradio",
+        tabindex: "-1",
+        "aria-label": enabled ? label : `${label} \xB7 ${t("unsupportedConversion")}`,
+        "aria-checked": String(current)
+      } });
+      button.disabled = !enabled;
+      icon(button.createSpan({ cls: "ta-icon" }), type, type.startsWith("heading") ? `H${type.slice(-1)}` : "T");
+      button.createSpan({ cls: "ta-block-label", text: label });
+      if (current)
+        icon(button.createSpan({ cls: "ta-icon ta-block-check" }), "check", "\u2713");
+      button.addEventListener("click", () => {
+        this.dismissSubmenu();
+        this.action(type, true);
+      });
+    }
+    const formats = this.menu.createDiv({ cls: "ta-formats" });
+    for (let i = 0; i < model.actions.length; i += TOOLBAR_COLUMNS) {
+      const row = formats.createDiv({ cls: "ta-format-row" });
+      for (const { id, state, enabled } of model.actions.slice(i, i + TOOLBAR_COLUMNS)) {
+        const label = t(id);
+        const tooltip = !enabled ? t("disabledFormat", { format: label }) : state === "mixed" ? t("mixedFormat", { format: label }) : label;
+        const button = row.createEl("button", { cls: "ta-format-button", attr: { type: "button", "aria-label": tooltip, "aria-pressed": state === "mixed" ? "mixed" : String(state === "on") } });
+        button.disabled = !enabled;
+        icon(button.createSpan({ cls: "ta-icon" }), id, label.slice(0, 1));
+        button.addEventListener("click", () => this.action(id, false));
+      }
+    }
+    this.menu.hidden = false;
+  }
+  focusOption(button) {
+    button == null ? void 0 : button.focus({ preventScroll: true });
+    if (!button)
+      return;
+    if (button.offsetTop < this.submenu.scrollTop)
+      this.submenu.scrollTop = button.offsetTop;
+    if (button.offsetTop + button.offsetHeight > this.submenu.scrollTop + this.submenu.clientHeight)
+      this.submenu.scrollTop = button.offsetTop + button.offsetHeight - this.submenu.clientHeight;
+  }
+  openSubmenu(focus = false) {
+    var _a2, _b;
+    if (!this.typeButton || this.typeButton.disabled || !this.isVisible())
+      return;
+    this.cancelSubmenuClose();
+    this.submenu.hidden = false;
+    this.typeButton.setAttribute("aria-expanded", "true");
+    this.layout();
+    if (focus)
+      this.focusOption((_b = (_a2 = this.submenu.querySelector('[aria-checked="true"]:not(:disabled)')) != null ? _a2 : this.submenu.querySelector("button:not(:disabled)")) != null ? _b : void 0);
+  }
+  scheduleSubmenuClose(event) {
+    if (event.pointerType === "touch" || this.submenu.hidden)
+      return;
+    this.cancelSubmenuClose();
+    this.submenuCloseTimer = this.hostWindow.setTimeout(() => {
+      this.submenuCloseTimer = void 0;
+      if (!this.submenu.contains(this.submenu.ownerDocument.activeElement))
+        this.dismissSubmenu();
+    }, SUBMENU_CLOSE_DELAY_MS);
+  }
+  cancelSubmenuClose() {
+    this.hostWindow.clearTimeout(this.submenuCloseTimer);
+    this.submenuCloseTimer = void 0;
+  }
+  dismissSubmenu(focus = false) {
+    var _a2, _b;
+    this.cancelSubmenuClose();
+    const wasOpen = !this.submenu.hidden;
+    this.submenu.hidden = true;
+    delete this.menu.dataset.submenuSide;
+    (_a2 = this.typeButton) == null ? void 0 : _a2.setAttribute("aria-expanded", "false");
+    if (wasOpen && focus)
+      (_b = this.typeButton) == null ? void 0 : _b.focus({ preventScroll: true });
+    return wasOpen;
+  }
+  place(rect, viewport) {
+    placePanel(this.menu, rect, viewport, true);
+    if (!this.submenu.hidden) {
+      placeBlockMenu(this.submenu, this.menu.getBoundingClientRect(), viewport);
+      this.menu.dataset.submenuSide = this.submenu.dataset.side;
+    }
+  }
+  contains(node) {
+    return this.menu.contains(node) || this.submenu.contains(node);
+  }
+  hide() {
+    this.menu.hidden = true;
+    this.dismissSubmenu();
+  }
+  isVisible() {
+    return !this.menu.hidden;
+  }
+  remove() {
+    this.cancelSubmenuClose();
+    this.menu.remove();
+    this.submenu.remove();
+  }
+};
+
+// src/components/link-input-modal.ts
+var import_obsidian5 = require("obsidian");
+function validLink(url, bookmark = false) {
+  if (!url || /[\s<>()[\]\\]/.test(url) || Array.from(url).some((char) => char.charCodeAt(0) < 32))
+    return false;
+  if (/^(?:javascript|data|vbscript):/i.test(url))
+    return false;
+  return bookmark ? !!bookmarkPageUrl(url) : !/^[a-z][\w+.-]*:/i.test(url) || /^(https?|mailto|obsidian):/i.test(url);
+}
+var InsertLinkModal = class extends import_obsidian5.Modal {
+  constructor(app, submit, options = {}) {
+    super(app);
+    this.submit = submit;
+    this.options = options;
+    this.submitted = false;
+  }
+  onOpen() {
+    var _a2;
+    let value = (_a2 = this.options.initial) != null ? _a2 : "";
+    this.modalEl.classList.add("ta-link-dialog");
+    this.contentEl.classList.add("ta-link-content");
+    this.contentEl.createEl("h2", { text: t(this.options.bookmark ? "addBookmark" : this.options.initial ? "editLink" : "addLink") });
+    const apply = () => {
+      if (this.submitted)
+        return;
+      const url = value.trim();
+      if (!validLink(url, this.options.bookmark)) {
+        new import_obsidian5.Notice(t("invalidUrl"));
+        return;
+      }
+      this.submitted = true;
+      this.close();
+      this.submit(url);
+    };
+    new import_obsidian5.Setting(this.contentEl).setName(t("linkUrl")).addText((input) => {
+      input.setValue(value).onChange((v) => value = v);
+      input.inputEl.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && !e.isComposing && e.keyCode !== 229) {
+          e.preventDefault();
+          e.stopPropagation();
+          apply();
+        }
+      });
+    });
+    new import_obsidian5.Setting(this.contentEl).addButton((b) => b.setButtonText(t("save")).setCta().onClick(apply));
+  }
+  onClose() {
+    var _a2, _b;
+    this.modalEl.classList.remove("ta-link-dialog");
+    this.contentEl.empty();
+    if (!this.submitted)
+      (_b = (_a2 = this.options).onCancel) == null ? void 0 : _b.call(_a2);
+  }
+};
+
+// src/editor/commands.ts
+var templates = {
+  "insert-text": "",
+  "insert-todo": "- [ ] ",
+  "insert-bulletList": "- ",
+  "insert-numberList": "1. ",
+  "insert-quote": "> ",
+  "insert-code": "```\n\n```",
+  "insert-math": "$$\n\n$$",
+  "insert-divide": "---\n",
+  "insert-tag": "#",
+  "insert-embed": "![[]]"
+};
+for (let n = 1; n <= 6; n++)
+  templates[`insert-heading${n}`] = "#".repeat(n) + " ";
+for (const [key, value] of Object.entries(CONTENT_MAP)) {
+  if (key.endsWith("Callout"))
+    templates[`insert-${key.replace(/Callout$/, "")}-callout`] = value;
+}
+function bookmarkTemplate(fields = "") {
+  return `\`\`\`${CODE_LAN}
+${fields}
+\`\`\`
+`;
+}
+function insertEdit(text, from, to, command, trigger, custom, action = "insert") {
+  const template = custom != null ? custom : command === "insert-table" ? `| ${t("tableColumn", { number: 1 })} | ${t("tableColumn", { number: 2 })} |
+| --- | --- |
+|  |  |` : templates[command];
+  if (template === void 0)
+    return null;
+  const offset = command === "insert-code" ? 4 : command === "insert-math" ? 3 : command === "insert-embed" ? template.length - 2 : template.length;
+  if (trigger)
+    return slashEdit(text, trigger, command, template, action, offset);
+  const line = lineRange(text, from);
+  const prefix = text.slice(line.from, from).trim() ? "\n" : "";
+  const suffix = text.slice(to, line.to).trim() ? "\n" : "";
+  const insert = prefix + template + suffix;
+  const cursor = from + prefix.length + offset;
+  return { from, to, insert, anchor: cursor, head: cursor };
+}
+
+// src/editor/search.ts
+var import_fuzzy = __toESM(require_fuzzy());
+function searchCommands(order, visible, query, custom = []) {
+  const q = query.trim().normalize("NFC").toLowerCase();
+  if (!q)
+    return order.filter((id) => visible.includes(id));
+  const locale = activeLocale();
+  const customNames = new Map(custom.map((command) => [command.id, command.name]));
+  return order.filter((id) => {
+    var _a2;
+    const terms = isCustomCommandId(id) ? [(_a2 = customNames.get(id)) != null ? _a2 : ""] : commandSearchTerms(id, locale);
+    return terms.some((term) => import_fuzzy.default.test(q, term.normalize("NFC")));
   });
 }
 
-// src/util/link-bookmark.ts
-var generateBookMark = (content) => {
-  var _a;
-  const obj = {};
-  ((_a = content.split("\n")) != null ? _a : []).forEach((item) => {
-    var _a2;
-    const [str, key, value = ""] = (_a2 = item.match(/([^:]+):(.*)/)) != null ? _a2 : [];
-    obj[key] = value;
-  });
-  const linkDiv = createDiv();
-  linkDiv.setAttribute("class", "ta-bookmark");
-  linkDiv.onclick = () => {
-    window.open(obj.url);
-  };
-  const contentDiv = createDiv({ parent: linkDiv, cls: "ta-bookmark-content" });
-  if (obj.title) {
-    contentDiv.createDiv({ cls: "ta-bookmark-title", text: obj.title });
-  }
-  if (obj.description) {
-    contentDiv.createDiv({
-      cls: "ta-bookmark-description",
-      text: obj.description
-    });
-  }
-  const urlDiv = contentDiv.createDiv({ cls: "ta-bookmark-url" });
-  if (obj.logo) {
-    urlDiv.createDiv({
-      cls: "ta-bookmark-url-logo",
-      attr: { style: `background-image: url('${obj.logo}')` }
-    });
-  }
-  urlDiv.createSpan({ cls: "ta-bookmark-url-text", text: obj.url });
-  if (obj.coverImg) {
-    linkDiv.createDiv({ cls: "ta-bookmark-cover", attr: { style: `background-image: url('${obj.coverImg}')` } });
-  }
-  return linkDiv;
-};
-
 // src/util/util.ts
-var handleUrlPrefix = (link, url) => {
-  if (/^\/\//.test(url)) {
-    url = link.split(":")[0] + ":" + url;
-  } else if (/^\/[^/]/.test(url)) {
-    url = link.split("?")[0] + url;
-  }
-  return url;
-};
+var import_obsidian6 = require("obsidian");
 var linkParse = async (link) => {
-  var _a, _b, _c, _d;
+  var _a2, _b, _c, _d, _e, _f;
   const result = { url: link };
+  const page = bookmarkPageUrl(link);
   try {
     const html = await (0, import_obsidian6.request)(link);
     if (html) {
@@ -3521,7 +8387,7 @@ var linkParse = async (link) => {
       if (!titleMatch || titleMatch.length <= 1) {
         titleMatch = html.match(/<title[^>]*>(.*?)<\/title>/);
       }
-      result.title = (_a = titleMatch == null ? void 0 : titleMatch[1]) != null ? _a : "";
+      result.title = (_a2 = titleMatch == null ? void 0 : titleMatch[1]) != null ? _a2 : "";
       const desMatch = html.match(
         /<meta[^>]*description[^>]*content="(.*?)"[^>]*>/
       );
@@ -3532,17 +8398,11 @@ var linkParse = async (link) => {
       if (!imgMatch || imgMatch.length <= 1) {
         imgMatch = html.match(/<img[^>]*src="(.*?)"[^>]*>/);
       }
-      result.coverImg = (_c = imgMatch == null ? void 0 : imgMatch[1]) != null ? _c : "";
-      if (result.coverImg) {
-        result.coverImg = handleUrlPrefix(link, result.coverImg);
-      }
+      result.coverImg = (_d = bookmarkImageUrl((_c = imgMatch == null ? void 0 : imgMatch[1]) != null ? _c : "", page)) != null ? _d : "";
       const logoMatch = html.match(
         /<link[^>]*icon[^>]*href="([^"]*)"[^>]*>/
       );
-      result.logo = (_d = logoMatch == null ? void 0 : logoMatch[1]) != null ? _d : "";
-      if (result.logo) {
-        result.logo = handleUrlPrefix(link, result.logo);
-      }
+      result.logo = (_f = bookmarkImageUrl((_e = logoMatch == null ? void 0 : logoMatch[1]) != null ? _e : "", page)) != null ? _f : "";
     }
     return result;
   } catch (e) {
@@ -3550,237 +8410,529 @@ var linkParse = async (link) => {
     return result;
   }
 };
-var loadIcons = (icons) => {
-  for (const key in icons) {
-    (0, import_obsidian6.addIcon)(key, icons[key]);
+
+// src/editor/controller.ts
+var emptyLineMark = import_view.Decoration.line({ class: "ta-empty-line" });
+function markEmptyLines(view) {
+  const positions = /* @__PURE__ */ new Set();
+  for (const range of view.state.selection.ranges) {
+    const line = view.state.doc.lineAt(range.head);
+    if (line.length === 0)
+      positions.add(line.from);
+  }
+  return import_view.Decoration.set([...positions].map((from) => emptyLineMark.range(from)), true);
+}
+var EditorController = class {
+  constructor(view, app, settings) {
+    this.view = view;
+    this.app = app;
+    this.settings = settings;
+    this.destroyed = false;
+    this.selectionDismissed = false;
+    this.frame = 0;
+    const parent = view.dom.ownerDocument.body;
+    this.commands = new CommandMenu({
+      parent,
+      onMenu: (id, action) => this.run(id, true, action),
+      entries: (query) => this.menuEntries(query)
+    });
+    this.selection = new SelectionBtns(parent, (action, block) => this.selectionAction(action, block), () => {
+      this.selectionDismissed = true;
+      this.selection.hide();
+      this.view.focus();
+    }, () => this.measure(), () => this.blur());
+    this.pointerDown = (e) => {
+      const target = e.target;
+      if (!view.dom.contains(target) && !this.commands.menu.contains(target) && !this.selection.contains(target))
+        this.close();
+    };
+    view.dom.ownerDocument.addEventListener("pointerdown", this.pointerDown);
+    this.refreshEmptyLineHint();
+  }
+  info() {
+    var _a2;
+    const field = (_a2 = import_obsidian7.editorInfoField) != null ? _a2 : import_obsidian7.editorViewField;
+    return field ? this.view.state.field(field, false) : void 0;
+  }
+  live() {
+    return !!import_obsidian7.editorLivePreviewField && this.view.state.field(import_obsidian7.editorLivePreviewField, false) === true;
+  }
+  text() {
+    return this.view.state.doc.toString();
+  }
+  bounds() {
+    const r = this.view.scrollDOM.getBoundingClientRect(), w = this.view.dom.ownerDocument.defaultView;
+    return new w.DOMRect(Math.max(0, r.left), Math.max(0, r.top), Math.max(0, Math.min(w.innerWidth, r.right) - Math.max(0, r.left)), Math.max(0, Math.min(w.innerHeight, r.bottom) - Math.max(0, r.top)));
+  }
+  menuEntries(query) {
+    const trigger = this.trigger;
+    if (!trigger)
+      return { results: [], insertBelow: false };
+    const { commandOrder, cmdsSorting, customCommands } = this.settings();
+    const ids = searchCommands(commandOrder, cmdsSorting, query, customCommands);
+    const text = this.text(), hasContent = slashHasContent(text, trigger);
+    const showConversions = hasContent && trigger.query.length > 0;
+    const locale = activeLocale();
+    const custom = new Map(customCommands.map((command) => [command.id, command]));
+    const describe = (id, action) => {
+      const edit = insertEdit(text, trigger.from, trigger.to, id, trigger, id === "bookmark" ? bookmarkTemplate() : void 0, action);
+      return {
+        id,
+        name: commandLabel(id, locale),
+        iconName: CMD_CONFIG[id].icon,
+        action,
+        reason: edit ? void 0 : t(action === "convert" ? "unsupportedConversion" : "insertUnsupported")
+      };
+    };
+    const results = ids.flatMap((id) => {
+      if (isCustomCommandId(id)) {
+        const command = custom.get(id);
+        if (!command)
+          return [];
+        const reason = slashTextEdit(text, trigger, command.text) ? void 0 : t("insertUnsupported");
+        return [{ id, name: command.name, iconName: "file-text", action: "insert", atCursor: true, reason }];
+      }
+      return showConversions && blockCommands[id] ? [describe(id, "insert"), describe(id, "convert")] : [describe(id, "insert")];
+    });
+    return { results, insertBelow: hasContent };
+  }
+  update(update) {
+    var _a2, _b, _c, _d, _e, _f;
+    const selectionChanged = !update.startState.selection.eq(update.state.selection);
+    if (selectionChanged)
+      this.selectionDismissed = false;
+    if (!this.live() || !((_a2 = this.info()) == null ? void 0 : _a2.file) || update.state.readOnly || update.state.selection.ranges.length !== 1) {
+      this.close();
+      return;
+    }
+    const range = update.state.selection.main;
+    if (this.trigger && this.triggerPath !== ((_c = (_b = this.info()) == null ? void 0 : _b.file) == null ? void 0 : _c.path))
+      this.close();
+    if (this.trigger) {
+      this.trigger.from = update.changes.mapPos(this.trigger.from, -1);
+      const start = this.trigger.from, text = this.text();
+      if (!range.empty || text[start] !== "/" || range.head <= start || lineRange(text, start).to !== range.head || /[\s/]/.test(text.slice(start + 1, range.head)))
+        this.trigger = void 0;
+      else
+        this.trigger = { from: start, to: range.head, query: text.slice(start + 1, range.head) };
+    } else if (update.docChanged && range.empty && update.transactions.some((t3) => t3.isUserEvent("input") && !t3.isUserEvent("input.paste"))) {
+      let slashInserted = false;
+      update.changes.iterChanges((_a3, _b2, _c2, _d2, inserted) => {
+        if (inserted.toString() === "/")
+          slashInserted = true;
+      });
+      if (slashInserted) {
+        this.trigger = (_d = slashTrigger(this.text(), range.head, this.settings().nonEmptyLineDisabled)) != null ? _d : void 0;
+        this.triggerPath = (_f = (_e = this.info()) == null ? void 0 : _e.file) == null ? void 0 : _f.path;
+      }
+    }
+    if (this.trigger && this.view.hasFocus) {
+      this.selection.hide();
+      this.commands.display();
+      this.commands.search(this.trigger.query);
+    } else {
+      this.commands.hide();
+      const toolbarFocused = this.selection.contains(this.view.dom.ownerDocument.activeElement);
+      if (range.empty || this.settings().disableSelectionMenu || this.selectionDismissed || this.modal || !(this.view.hasFocus || toolbarFocused))
+        this.selection.hide();
+      else if (update.docChanged || selectionChanged || !this.selection.isVisible())
+        this.showSelection();
+    }
+    this.measure();
+  }
+  refresh() {
+    this.refreshEmptyLineHint();
+    if (this.trigger)
+      this.commands.search(this.trigger.query);
+    const { disableSelectionMenu, selectionToolbarOrder } = this.settings();
+    if (disableSelectionMenu)
+      this.selection.hide();
+    else if (this.selection.isVisible() && selectionToolbarOrder !== this.toolbarOrder)
+      this.showSelection();
+  }
+  refreshEmptyLineHint() {
+    const { scrollDOM } = this.view;
+    scrollDOM.classList.toggle("ta-show-empty-hint", this.settings().showPlaceholder);
+    scrollDOM.style.setProperty("--ta-empty-line-hint", JSON.stringify(t("emptyLineHint")));
+  }
+  reposition() {
+    this.measure();
+  }
+  measure() {
+    const w = this.view.dom.ownerDocument.defaultView;
+    w.cancelAnimationFrame(this.frame);
+    this.frame = w.requestAnimationFrame(() => {
+      if (this.destroyed)
+        return;
+      const range = this.view.state.selection.main;
+      const rect = this.view.coordsAtPos(this.trigger ? this.trigger.from : range.head);
+      if (!rect) {
+        this.close();
+        return;
+      }
+      const bounds = this.bounds();
+      if (rect.bottom < bounds.top || rect.top > bounds.bottom) {
+        this.close();
+        return;
+      }
+      if (this.commands.isVisible())
+        placePanel(this.commands.menu, rect, bounds, false, 300);
+      if (this.selection.isVisible())
+        this.selection.place(rect, bounds);
+    });
+  }
+  key(event) {
+    if (event.isComposing || event.keyCode === 229 || this.view.composing)
+      return false;
+    if (event.key === "Escape" && (this.commands.isVisible() || this.selection.isVisible())) {
+      if (this.selection.dismissSubmenu())
+        return true;
+      this.selectionDismissed = true;
+      this.close();
+      return true;
+    }
+    if (this.trigger && this.commands.isVisible()) {
+      if (["ArrowLeft", "ArrowRight", "Home", "End", "Tab"].includes(event.key)) {
+        this.close();
+        return false;
+      }
+      return this.commands.key(event.key);
+    }
+    return false;
+  }
+  blur() {
+    const doc = this.view.dom.ownerDocument;
+    queueMicrotask(() => {
+      if (!this.destroyed && !this.view.hasFocus && !this.selection.contains(doc.activeElement) && !this.commands.menu.contains(doc.activeElement))
+        this.close();
+    });
+  }
+  close() {
+    this.trigger = void 0;
+    this.commands.hide();
+    this.selection.hide();
+  }
+  apply(edit) {
+    if (this.destroyed || edit.from < 0 || edit.to > this.view.state.doc.length || this.view.state.readOnly)
+      return;
+    if (this.view.state.sliceDoc(edit.from, edit.to) === edit.insert && this.view.state.selection.main.anchor === edit.anchor && this.view.state.selection.main.head === edit.head) {
+      this.view.focus();
+      return;
+    }
+    this.view.dispatch({ changes: { from: edit.from, to: edit.to, insert: edit.insert }, selection: { anchor: edit.anchor, head: edit.head }, annotations: import_commands.isolateHistory.of("full") });
+    this.view.focus();
+  }
+  run(id, slash = false, action = "insert") {
+    var _a2, _b;
+    if (this.destroyed || this.view.state.readOnly || this.view.state.selection.ranges.length !== 1)
+      return;
+    const range = this.view.state.selection.main, text = this.text(), trigger = slash ? this.trigger : void 0;
+    if (slash && !trigger)
+      return;
+    if (isCustomCommandId(id)) {
+      if (!trigger || action !== "insert" || !range.empty || range.head !== trigger.to || this.triggerPath !== ((_b = (_a2 = this.info()) == null ? void 0 : _a2.file) == null ? void 0 : _b.path))
+        return;
+      const command = this.settings().customCommands.find((command2) => command2.id === id);
+      const edit2 = command && slashTextEdit(text, trigger, command.text);
+      if (!edit2) {
+        new import_obsidian7.Notice(t("actionUnsupported"));
+        return;
+      }
+      const cursor = edit2.from + this.view.state.toText(edit2.insert).length;
+      this.close();
+      this.apply({ ...edit2, anchor: cursor, head: cursor });
+      return;
+    }
+    if (!trigger && blockAt(text, range.from).reason) {
+      new import_obsidian7.Notice(t("insertUnsupported"));
+      return;
+    }
+    const isBookmark = id === "bookmark" || id === "insert-bookmark";
+    const edit = insertEdit(text, range.from, range.to, id, trigger, isBookmark ? bookmarkTemplate() : void 0, action);
+    if (!edit) {
+      new import_obsidian7.Notice(t("actionUnsupported"));
+      return;
+    }
+    if (isBookmark) {
+      this.bookmark(trigger);
+      return;
+    }
+    this.close();
+    this.apply(edit);
+  }
+  showSelection() {
+    const { from, to } = this.view.state.selection.main, text = this.text();
+    const conversion = blockConversionOptions(text, from, to);
+    this.toolbarOrder = this.settings().selectionToolbarOrder;
+    const actions = this.toolbarOrder.map((id) => {
+      if (id === "link") {
+        const link = selectionLink(text, from, to);
+        return { id, state: (link == null ? void 0 : link.url) !== void 0 ? "on" : "off", enabled: !!link };
+      }
+      return { id, state: formatState(text, from, to, id), enabled: !!toggleFormat(text, from, to, id) };
+    });
+    this.selection.display({
+      blockType: conversion.type,
+      reason: conversion.reason && t(conversion.reason),
+      targets: conversion.targets,
+      actions
+    });
+  }
+  snapshot() {
+    var _a2, _b;
+    const state = this.view.state, path = (_b = (_a2 = this.info()) == null ? void 0 : _a2.file) == null ? void 0 : _b.path, range = state.selection.main;
+    return () => {
+      var _a3, _b2;
+      return !this.destroyed && !this.view.state.readOnly && ((_b2 = (_a3 = this.info()) == null ? void 0 : _a3.file) == null ? void 0 : _b2.path) === path && this.view.state.doc.eq(state.doc) && this.view.state.selection.eq(state.selection) && this.view.state.selection.ranges.length === 1 && range.from <= this.view.state.doc.length;
+    };
+  }
+  selectionAction(action, block) {
+    const { from, to } = this.view.state.selection.main, text = this.text();
+    if (this.view.state.readOnly || this.view.state.selection.ranges.length !== 1)
+      return;
+    if (action === "link" && !block) {
+      this.link();
+      return;
+    }
+    const edit = block ? convertBlock(text, from, to, action) : toggleFormat(text, from, to, action);
+    if (edit)
+      this.apply(edit);
+    else
+      new import_obsidian7.Notice(t("selectionUnsupported"));
+  }
+  underline() {
+    if (this.view.state.selection.ranges.length !== 1)
+      return;
+    const { from, to } = this.view.state.selection.main;
+    const edit = toggleUnderline(this.text(), from, to);
+    if (edit)
+      this.apply(edit);
+  }
+  convert(target) {
+    this.selectionAction(target, true);
+  }
+  link() {
+    const { from, to } = this.view.state.selection.main, text = this.text();
+    const target = selectionLink(text, from, to);
+    if (!target)
+      return;
+    const valid = this.snapshot();
+    this.close();
+    const finish = () => {
+      this.modal = void 0;
+      if (!this.destroyed)
+        this.view.focus();
+    };
+    this.modal = new InsertLinkModal(this.app, (url) => {
+      finish();
+      if (!valid()) {
+        new import_obsidian7.Notice(t("linkTargetChanged"));
+        return;
+      }
+      const edit = editSelectionLink(text, target, url);
+      if (edit)
+        this.apply(edit);
+      else
+        new import_obsidian7.Notice(t("selectionUnsupported"));
+    }, { initial: target.url, onCancel: finish });
+    this.modal.open();
+  }
+  bookmark(trigger) {
+    const valid = this.snapshot(), text = this.text(), { from, to } = this.view.state.selection.main;
+    this.close();
+    const finish = () => {
+      this.modal = void 0;
+      if (!this.destroyed)
+        this.view.focus();
+    };
+    this.modal = new InsertLinkModal(this.app, (url) => {
+      finish();
+      void linkParse(url).then((result) => {
+        if (!valid()) {
+          new import_obsidian7.Notice(t("bookmarkTargetChanged"));
+          return;
+        }
+        const fields = Object.entries(result).map(([key, value]) => `${key}:${String(value).replace(/[\r\n`]/g, " ")}`).join("\n");
+        const edit = insertEdit(text, from, to, "bookmark", trigger, bookmarkTemplate(fields));
+        if (edit)
+          this.apply(edit);
+      }).catch((error) => {
+        console.error("Typing Assistant could not insert the bookmark.", error);
+        if (!this.destroyed)
+          new import_obsidian7.Notice(t("actionUnsupported"));
+      });
+    }, { bookmark: true, onCancel: finish });
+    this.modal.open();
+  }
+  destroy() {
+    var _a2;
+    if (this.destroyed)
+      return;
+    this.destroyed = true;
+    this.view.dom.ownerDocument.defaultView.cancelAnimationFrame(this.frame);
+    this.view.dom.ownerDocument.removeEventListener("pointerdown", this.pointerDown);
+    this.view.scrollDOM.classList.remove("ta-show-empty-hint");
+    this.view.scrollDOM.style.removeProperty("--ta-empty-line-hint");
+    (_a2 = this.modal) == null ? void 0 : _a2.close();
+    this.commands.remove();
+    this.selection.remove();
   }
 };
-var isLineEdit = (el) => {
-  return !!(el == null ? void 0 : el.querySelector(".cm-active:not(.HyperMD-codeblock)"));
-};
-var isLineSelect = (el) => {
-  const arr = Array.from(el.classList);
-  return !arr.find((e) => e.endsWith("codeblock") || e.endsWith("inline-title"));
-};
+function createEditorExtension(app, settings, editors) {
+  return import_state.Prec.highest(import_view.ViewPlugin.fromClass(class {
+    constructor(view) {
+      this.emptyLines = markEmptyLines(view);
+      this.controller = new EditorController(view, app, settings);
+      editors.add(this.controller);
+    }
+    update(update) {
+      if (update.docChanged || update.selectionSet)
+        this.emptyLines = markEmptyLines(update.view);
+      this.controller.update(update);
+    }
+    destroy() {
+      editors.delete(this.controller);
+      this.controller.destroy();
+    }
+  }, { decorations: (plugin) => plugin.emptyLines, eventHandlers: {
+    keydown(event) {
+      return this.controller.key(event);
+    },
+    blur() {
+      this.controller.blur();
+    },
+    scroll() {
+      this.controller.reposition();
+    }
+  } }));
+}
 
 // main.ts
-var { isMobile } = import_obsidian7.Platform;
-var TypingAsstPlugin = class extends import_obsidian7.Plugin {
-  async loadSettings() {
-    const initialMenu = HEADING_MENU.filter((item) => item === "insert-note-callout" || !item.includes("callout"));
-    this.settings = Object.assign({}, { showPlaceholder: true, cmdsSorting: initialMenu, disableSelectionMenu: isMobile }, await this.loadData());
+var TypingAsstPlugin = class extends import_obsidian8.Plugin {
+  constructor() {
+    super(...arguments);
+    this.editors = /* @__PURE__ */ new Set();
+    this.pendingSettingsWrite = Promise.resolve();
   }
-  async saveSettings() {
-    await this.saveData(this.settings);
+  async loadSettings() {
+    var _a2;
+    const saved = (_a2 = await this.loadData()) != null ? _a2 : {};
+    const customCommands = normalizeCustomCommands(saved.customCommands);
+    const selectionToolbarOrder = normalizeToolbarOrder(saved.selectionToolbarOrder);
+    this.settings = Object.assign(
+      { nonEmptyLineDisabled: false, showPlaceholder: true, disableSelectionMenu: import_obsidian8.Platform.isMobile },
+      saved,
+      { customCommands, selectionToolbarOrder },
+      normalizeCommandOrder(saved, customCommands)
+    );
+  }
+  saveSettings() {
+    this.refreshSettings();
+    const snapshot = { ...this.settings };
+    const write = this.pendingSettingsWrite.then(() => this.saveData(snapshot));
+    this.pendingSettingsWrite = write.catch(() => {
+    });
+    return write;
+  }
+  refreshSettings() {
+    for (const editor of this.editors)
+      editor.refresh();
   }
   async onload() {
     await this.loadSettings();
-    loadCommands.call(this);
     this.addSettingTab(new ExampleSettingTab(this.app, this));
-    loadIcons(ICON_MAP);
-    const onSelectionAction = async (content, isHeading) => {
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-      if (!(view == null ? void 0 : view.editor))
-        return;
-      if (isHeading) {
-        const editor = view.editor;
-        const cursor = editor.getCursor();
-        const lineContent = editor.getLine(cursor.line);
-        editor.setLine(cursor.line, lineContent.replace(/^.*?\s/, ""));
-      }
-      this.app.commands.executeCommandById(CMD_CONFIG[content].cmd);
-      if (content === "set-link") {
-        view.editor.focus();
-      }
-      this.btns.hide();
-    };
-    const onMenuClick = async (content) => {
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-      if (view) {
-        this.app.commands.executeCommandById(
-          CMD_CONFIG[content].cmd
-        );
-        view.editor.focus();
-        if (content === CONTENT_MAP["bookmark"]) {
-          view.editor.blur();
-          this.linkModal.open();
-        }
-      }
-    };
-    const onLinkSubmit = async (url) => {
-      const parsedResult = await linkParse(url);
-      let codeStr = "```" + CODE_LAN + "\n";
-      for (const key in parsedResult) {
-        codeStr += key + ":" + parsedResult[key] + "\n";
-      }
-      codeStr += "```\n";
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-      if (view) {
-        const cursor = view.editor.getCursor();
-        const editLine = view.editor.getLine(cursor.line);
-        if (editLine.length > 0) {
-          view.editor.replaceRange(
-            `
-${codeStr}`,
-            { line: cursor.line, ch: cursor.ch - 1 },
-            cursor
-          );
-          view.editor.setCursor({
-            line: cursor.line + 1,
-            ch: codeStr.length
-          });
-        } else {
-          view.editor.setLine(cursor.line, codeStr);
-          view.editor.setCursor({
-            line: cursor.line,
-            ch: codeStr.length
-          });
-        }
-      }
-    };
-    const handleSelection = () => {
-      var _a, _b;
-      const selection = (_a = document.getSelection()) == null ? void 0 : _a.toString();
-      if (selection) {
-        const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-        if (!(view == null ? void 0 : view.editor))
-          return;
-        const editor = view.editor;
-        const cursor = editor.getCursor();
-        const lineContent = editor.getLine(cursor.line);
-        let lineStyle = "Text";
-        for (const cmd in CONTENT_MAP) {
-          if (cmd === "text") {
-            continue;
-          } else if (/^\`\`\`/.test(lineContent)) {
-            lineStyle = TEXT_MAP["code"];
-            break;
-          } else if (lineContent.startsWith(CONTENT_MAP[cmd])) {
-            lineStyle = TEXT_MAP[cmd];
-            break;
-          } else if (/^[\d]+\.\s/.test(lineContent)) {
-            lineStyle = TEXT_MAP["numberList"];
-            break;
-          }
-        }
-        (_b = this.btns) == null ? void 0 : _b.display(lineStyle);
-      }
-    };
-    this.linkModal = new InsertLinkModal(this.app, onLinkSubmit);
-    this.registerDomEvent(document, "click", (evt) => {
-      var _a, _b, _c;
-      (_a = this.commands) == null ? void 0 : _a.hide();
-      const selection = (_b = document.getSelection()) == null ? void 0 : _b.toString();
-      if (!selection && ((_c = this.btns) == null ? void 0 : _c.isVisible())) {
-        this.btns.hide();
-      }
+    loadCommands.call(this);
+    this.registerEditorExtension(createEditorExtension(this.app, () => this.settings, this.editors));
+    this.registerMarkdownCodeBlockProcessor(CODE_LAN, (source, el) => {
+      generateBookMark(source, el);
     });
-    this.registerDomEvent(document, "mouseup", (evt) => {
-      if (!isLineSelect(evt == null ? void 0 : evt.target))
-        return;
-      if (this.settings.disableSelectionMenu)
-        return;
-      handleSelection();
+    this.refreshSettings();
+  }
+  executeInsert(editor, id) {
+    const controller = [...this.editors].find((c) => {
+      var _a2;
+      return ((_a2 = c.info()) == null ? void 0 : _a2.editor) === editor;
     });
-    this.registerDomEvent(document, "keydown", (evt) => {
-      var _a, _b, _c;
-      if ((_c = (_b = (_a = evt == null ? void 0 : evt.target) == null ? void 0 : _a.getAttribute) == null ? void 0 : _b.call(_a, "class")) == null ? void 0 : _c.includes("command-option")) {
-        const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-        if (view) {
-          view.editor.focus();
-        }
-      }
+    if (controller) {
+      controller.run(id);
+      return;
+    }
+    if (editor.listSelections().length !== 1 || id === "bookmark")
+      return;
+    const text = editor.getValue(), from = editor.posToOffset(editor.getCursor("from")), to = editor.posToOffset(editor.getCursor("to"));
+    if (blockAt(text, from).reason)
+      return;
+    const edit = insertEdit(text, from, to, id);
+    if (edit) {
+      const updated = text.slice(0, edit.from) + edit.insert + text.slice(edit.to);
+      const position = (offset) => {
+        const parts = updated.slice(0, offset).split("\n");
+        return { line: parts.length - 1, ch: parts[parts.length - 1].length };
+      };
+      editor.transaction({ changes: [{ from: editor.offsetToPos(edit.from), to: editor.offsetToPos(edit.to), text: edit.insert }], selection: { from: position(edit.anchor), to: position(edit.head) } });
+    }
+  }
+  executeUnderline(editor) {
+    const controller = [...this.editors].find((c) => {
+      var _a2;
+      return ((_a2 = c.info()) == null ? void 0 : _a2.editor) === editor;
     });
-    this.registerDomEvent(document, "keyup", (evt) => {
-      var _a, _b, _c, _d, _e;
-      if ((_a = this.commands) == null ? void 0 : _a.isVisible()) {
-        const { key } = evt;
-        if (key !== "ArrowUp" && key !== "ArrowDown" && key !== "ArrowLeft" && key !== "ArrowRight") {
-          const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-          if (view) {
-            const cursor = view.editor.getCursor();
-            const editLine = view.editor.getLine(cursor.line);
-            const _cmd = ((_b = editLine == null ? void 0 : editLine.match(/[^\/]*$/)) == null ? void 0 : _b[0]) || "";
-            if (!editLine) {
-              (_c = this.commands) == null ? void 0 : _c.hide();
-            } else {
-              (_d = this.commands) == null ? void 0 : _d.search(_cmd);
-            }
-            view.editor.focus();
-          }
-        }
-      }
-      (_e = this.btns) == null ? void 0 : _e.hide();
+    if (controller) {
+      controller.underline();
+      return;
+    }
+    if (editor.listSelections().length !== 1)
+      return;
+    const from = editor.posToOffset(editor.getCursor("from")), to = editor.posToOffset(editor.getCursor("to"));
+    const edit = toggleUnderline(editor.getValue(), from, to);
+    if (edit)
+      editor.transaction({ changes: [{ from: editor.offsetToPos(edit.from), to: editor.offsetToPos(edit.to), text: edit.insert }] });
+  }
+  executeConvert(editor, target) {
+    const controller = [...this.editors].find((c) => {
+      var _a2;
+      return ((_a2 = c.info()) == null ? void 0 : _a2.editor) === editor;
     });
-    const renderPlugin = () => {
-      var _a, _b, _c, _d, _e;
-      const showEmptyPrompt = this.settings.showPlaceholder;
-      document.documentElement.style.setProperty("--show-empty-prompt", showEmptyPrompt ? "block" : "none");
-      const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-      if (!view)
-        return;
-      this.scrollArea = (_a = view.containerEl.querySelector(".cm-scroller")) != null ? _a : void 0;
-      const appHeader = document.querySelector(".titlebar");
-      const viewHeader = view.containerEl.querySelector(".view-header");
-      const headerHeight = ((_b = appHeader == null ? void 0 : appHeader.clientHeight) != null ? _b : 0) + ((_c = viewHeader == null ? void 0 : viewHeader.clientHeight) != null ? _c : 0);
-      if (!this.scrollArea)
-        return;
-      const scrollArea = this.scrollArea;
-      (_d = this.commands) == null ? void 0 : _d.remove();
-      this.commands = new CommandMenu({
-        scrollArea,
-        onMenu: onMenuClick,
-        defaultCmds: this.settings.cmdsSorting
-      });
-      (_e = this.btns) == null ? void 0 : _e.remove();
-      this.btns = new SelectionBtns({
-        scrollArea,
-        headerHeight,
-        onAction: onSelectionAction
-      });
-    };
-    renderPlugin();
-    this.registerEvent(
-      this.app.workspace.on("active-leaf-change", renderPlugin)
-    );
-    this.registerDomEvent(document, "input", (evt) => {
-      var _a;
-      if (!isLineEdit(evt == null ? void 0 : evt.target))
-        return;
-      if (this.linkModal.isOpen)
-        return;
-      if (evt && evt.data === "/") {
-        const view = this.app.workspace.getActiveViewOfType(import_obsidian7.MarkdownView);
-        if (!view)
-          return;
-        const cursor = view.editor.getCursor();
-        const editLine = view.editor.getLine(cursor.line);
-        if (editLine.replace(/[\s]*$/, "").length <= cursor.ch) {
-          (_a = this.commands) == null ? void 0 : _a.display();
-        } else {
-        }
-      }
-    });
-    this.registerMarkdownCodeBlockProcessor(CODE_LAN, (source, el, ctx) => {
-      const bookmark = generateBookMark(source);
-      el == null ? void 0 : el.appendChild(bookmark);
-    });
+    if (controller) {
+      controller.convert(target);
+      return;
+    }
+    if (editor.listSelections().length !== 1)
+      return;
+    const from = editor.posToOffset(editor.getCursor("from")), to = editor.posToOffset(editor.getCursor("to"));
+    const edit = convertBlock(editor.getValue(), from, to, target);
+    if (edit)
+      editor.transaction({ changes: [{ from: editor.offsetToPos(edit.from), to: editor.offsetToPos(edit.to), text: edit.insert }] });
   }
   onunload() {
-    var _a, _b;
-    (_a = this.commands) == null ? void 0 : _a.remove();
-    (_b = this.btns) == null ? void 0 : _b.remove();
+    for (const editor of this.editors)
+      editor.destroy();
+    this.editors.clear();
   }
 };
-/*! Bundled license information:
-
-sortablejs/modular/sortable.esm.js:
-  (**!
-   * Sortable 1.15.2
-   * @author	RubaXa   <trash@rubaxa.org>
-   * @author	owenm    <owen23355@gmail.com>
-   * @license MIT
-   *)
-*/
+/*!
+ * Bundled @lezer/markdown, @lezer/common and @lezer/highlight.
+ * MIT License
+ *
+ * Copyright (C) 2018, 2020 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE.
+ */
 
 /* nosourcemap */

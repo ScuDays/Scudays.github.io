@@ -1,12 +1,48 @@
 {
   "recentFiles": [
     {
-      "basename": "SFENCE.VMA",
-      "path": "RISCV/SFENCE.VMA.md"
+      "basename": "Linux6.6 总体调度",
+      "path": "Linux/Linux6.6 总体调度.md"
     },
     {
-      "basename": "SFENCE.VMA和fence的区别",
-      "path": "RISCV/SFENCE.VMA和fence的区别.md"
+      "basename": "Linux5.0 总体调度",
+      "path": "Linux/Linux5.0 总体调度.md"
+    },
+    {
+      "basename": "内存虚拟化",
+      "path": "ICSAS/虚拟化/内存管理/内存虚拟化.md"
+    },
+    {
+      "basename": "未命名 7",
+      "path": "未命名 7.base"
+    },
+    {
+      "basename": "未命名 6",
+      "path": "未命名 6.base"
+    },
+    {
+      "basename": "未命名 5",
+      "path": "未命名 5.base"
+    },
+    {
+      "basename": "未命名 4",
+      "path": "未命名 4.base"
+    },
+    {
+      "basename": "未命名 3",
+      "path": "未命名 3.base"
+    },
+    {
+      "basename": "未命名 2",
+      "path": "未命名 2.base"
+    },
+    {
+      "basename": "未命名 1",
+      "path": "未命名 1.base"
+    },
+    {
+      "basename": "未命名",
+      "path": "未命名.base"
     },
     {
       "basename": "RISCV-Svvptc 扩展",
@@ -17,12 +53,52 @@
       "path": "RISCV/RISC-V--Svadu-Svade.md"
     },
     {
-      "basename": "Astro配置与解析",
-      "path": "Tools/Astro配置与解析.md"
+      "basename": "5.0总体调度",
+      "path": "Linux/5.0总体调度.md"
     },
     {
-      "basename": "内存虚拟化",
-      "path": "ICSAS/虚拟化/内存管理/内存虚拟化.md"
+      "basename": "Linux",
+      "path": "_模板/Linux.md"
+    },
+    {
+      "basename": "note-6S081",
+      "path": "_模板/note-6S081.md"
+    },
+    {
+      "basename": "ICSAS",
+      "path": "_模板/ICSAS.md"
+    },
+    {
+      "basename": "杂念",
+      "path": "_模板/杂念.md"
+    },
+    {
+      "basename": "日记",
+      "path": "_模板/日记.md"
+    },
+    {
+      "basename": "常用命令",
+      "path": "_模板/常用命令.md"
+    },
+    {
+      "basename": "ITS表保存操作触发时机",
+      "path": "ICSAS/ITS 表保存/ITS表保存操作触发时机.md"
+    },
+    {
+      "basename": "ITS 表保存到客户机内存的时机",
+      "path": "ICSAS/ITS 表保存/ITS 表保存到客户机内存的时机.md"
+    },
+    {
+      "basename": "SFENCE.VMA",
+      "path": "RISCV/SFENCE.VMA.md"
+    },
+    {
+      "basename": "SFENCE.VMA和fence的区别",
+      "path": "RISCV/SFENCE.VMA和fence的区别.md"
+    },
+    {
+      "basename": "Astro配置与解析",
+      "path": "Tools/Astro配置与解析.md"
     },
     {
       "basename": "DBM--arm64硬件脏页控制",
@@ -31,10 +107,6 @@
     {
       "basename": "RISCV",
       "path": "_模板/RISCV.md"
-    },
-    {
-      "basename": "常用命令",
-      "path": "_模板/常用命令.md"
     },
     {
       "basename": "kvm 如何捕获问题处理",
@@ -59,14 +131,6 @@
     {
       "basename": "vm exit 与 特权级切换",
       "path": "ICSAS/虚拟化/vm exit 与 特权级切换.md"
-    },
-    {
-      "basename": "ITS 表保存到客户机内存的时机",
-      "path": "ICSAS/ITS 表保存/ITS 表保存到客户机内存的时机.md"
-    },
-    {
-      "basename": "ITS表保存操作触发时机",
-      "path": "ICSAS/ITS 表保存/ITS表保存操作触发时机.md"
     },
     {
       "basename": "x86和arm64架构实现-逐渐以小块方式启用脏日志",
@@ -135,69 +199,10 @@
     {
       "basename": "Lec10：Multiprocessors and locking (Frans)",
       "path": "6S081/Lecture/Lec10：Multiprocessors and locking (Frans).md"
-    },
-    {
-      "basename": "Lec13：Sleep & Wake up (Robert)",
-      "path": "6S081/Lecture/Lec13：Sleep & Wake up (Robert).md"
-    },
-    {
-      "basename": "Lec14：File systems (Frans)",
-      "path": "6S081/Lecture/Lec14：File systems (Frans).md"
-    },
-    {
-      "basename": "C 文件的编译过程",
-      "path": "computer basic/C 文件的编译过程.md"
-    },
-    {
-      "basename": "【正点原子】I.MX6U网络环境TFTP&amp;amp;NFS搭建手册V1.1_page-0054",
-      "path": "photo/【正点原子】I.MX6U网络环境TFTP&amp;amp;NFS搭建手册V1.1_page-0054.jpg"
-    },
-    {
-      "basename": "需要整理",
-      "path": "RTOS/需要整理.md"
-    },
-    {
-      "basename": "Uboot学习过程",
-      "path": "Embedded Linux/Uboot学习过程.md"
-    },
-    {
-      "basename": "Uboot",
-      "path": "Embedded Linux/Uboot.md"
-    },
-    {
-      "basename": "Shell脚本编程",
-      "path": "Embedded Linux/Shell脚本编程.md"
-    },
-    {
-      "basename": "Makefile",
-      "path": "Embedded Linux/Makefile.md"
-    },
-    {
-      "basename": "Linux系统简介",
-      "path": "Embedded Linux/Linux系统简介.md"
-    },
-    {
-      "basename": "Linux文件目录",
-      "path": "Embedded Linux/Linux文件目录.md"
-    },
-    {
-      "basename": "Linux通配符",
-      "path": "Embedded Linux/Linux通配符.md"
-    },
-    {
-      "basename": "Linux嵌入式环境配置（全面避坑）",
-      "path": "Embedded Linux/Linux嵌入式环境配置（全面避坑）.md"
-    },
-    {
-      "basename": "Linux环境变量",
-      "path": "Embedded Linux/Linux环境变量.md"
-    },
-    {
-      "basename": "Linux的设备模型",
-      "path": "Embedded Linux/Linux的设备模型.md"
     }
   ],
   "omittedPaths": [],
   "omittedTags": [],
+  "updateOn": "file-open",
   "omitBookmarks": false
 }
