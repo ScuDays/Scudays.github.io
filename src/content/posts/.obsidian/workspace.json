@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linux/Linux6.6 总体调度.md",
+                "file": "Linux/WALT 负载计算与选核时机：事后算账与事前决策.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Linux6.6 总体调度"
+              "title": "WALT 负载计算与选核时机：事后算账与事前决策"
             }
           }
         ]
@@ -102,7 +102,8 @@
               "title": "File Tree"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -274,23 +275,24 @@
       "file-tree-alternative:File Tree Alternative Plugin": true
     }
   },
-  "active": "a41fc7c542419264",
+  "active": "ff3fd51a7656f08d",
   "lastOpenFiles": [
-    "Linux/Linux5.0 总体调度.md",
     "Linux/Linux6.6 总体调度.md",
+    "Linux/WALT 负载计算与选核时机：事后算账与事前决策.md",
+    "Linux/Linux5.0 总体调度.md",
+    "未命名 2.base",
+    "未命名 3.base",
     "Linux/高通 WALT 选核解析：walt_find_energy_efficient_cpu.md",
     "Linux/未命名.md",
     "Linux/Untitled.md",
     "Linux/Linux Tracepoint 原理与源码解析（以 sched_switch 为例）.md",
     "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md",
-    "未命名 3.base",
     "ICSAS/未命名.md",
     "ICSAS/完整的热迁移调用通路到ITS保存.md",
     "ICSAS/预拷贝 + 停机拷贝.md",
     "ICSAS/`vmstate_save` 保存对应架构状态.md",
     "未命名 5.base",
     "未命名 4.base",
-    "未命名 2.base",
     "未命名 1.base",
     "未命名.base",
     "_模板/Linux.md",
