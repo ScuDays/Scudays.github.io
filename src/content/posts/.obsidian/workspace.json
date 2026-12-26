@@ -14,8 +14,11 @@
               "type": "markdown",
               "state": {
                 "file": "Linux/Linux6.6 总体调度.md",
-                "mode": "preview",
-                "source": false
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Linux6.6 总体调度"
@@ -99,8 +102,7 @@
               "title": "File Tree"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "horizontal",
@@ -272,26 +274,35 @@
       "file-tree-alternative:File Tree Alternative Plugin": true
     }
   },
-  "active": "ff3fd51a7656f08d",
+  "active": "a41fc7c542419264",
   "lastOpenFiles": [
-    "Linux/Linux6.6 总体调度.md",
     "Linux/Linux5.0 总体调度.md",
-    "ICSAS/虚拟化/内存管理/内存虚拟化.md",
-    "未命名 7.base",
-    "未命名 6.base",
+    "Linux/Linux6.6 总体调度.md",
+    "Linux/高通 WALT 选核解析：walt_find_energy_efficient_cpu.md",
+    "Linux/未命名.md",
+    "Linux/Untitled.md",
+    "Linux/Linux Tracepoint 原理与源码解析（以 sched_switch 为例）.md",
+    "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md",
+    "未命名 3.base",
+    "ICSAS/未命名.md",
+    "ICSAS/完整的热迁移调用通路到ITS保存.md",
+    "ICSAS/预拷贝 + 停机拷贝.md",
+    "ICSAS/`vmstate_save` 保存对应架构状态.md",
     "未命名 5.base",
     "未命名 4.base",
-    "未命名 3.base",
     "未命名 2.base",
     "未命名 1.base",
     "未命名.base",
+    "_模板/Linux.md",
+    "ICSAS/虚拟化/内存管理/内存虚拟化.md",
+    "未命名 7.base",
+    "未命名 6.base",
     "RISCV/RISCV-Svvptc 扩展.md",
     "RISCV/RISC-V--Svadu-Svade.md",
     "ICSAS/ITS 表保存/ITS 表保存到客户机内存的时机.md",
     "ICSAS/ITS 表保存/ITS表保存操作触发时机.md",
     "ICSAS/Guest OS 运行和迁移线程的关系.md",
     "ICSAS/QEMU 的双重状态保存机制.md",
-    "ICSAS/QEMU 热迁移架构相关代码.md",
-    "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md"
+    "ICSAS/QEMU 热迁移架构相关代码.md"
   ]
 }

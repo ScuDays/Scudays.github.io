@@ -9,16 +9,44 @@
       "path": "Linux/Linux5.0 总体调度.md"
     },
     {
-      "basename": "内存虚拟化",
-      "path": "ICSAS/虚拟化/内存管理/内存虚拟化.md"
+      "basename": "高通 WALT 选核解析：walt_find_energy_efficient_cpu",
+      "path": "Linux/高通 WALT 选核解析：walt_find_energy_efficient_cpu.md"
     },
     {
-      "basename": "未命名 7",
-      "path": "未命名 7.base"
+      "basename": "未命名",
+      "path": "Linux/未命名.md"
     },
     {
-      "basename": "未命名 6",
-      "path": "未命名 6.base"
+      "basename": "Untitled",
+      "path": "Linux/Untitled.md"
+    },
+    {
+      "basename": "Linux Tracepoint 原理与源码解析（以 sched_switch 为例）",
+      "path": "Linux/Linux Tracepoint 原理与源码解析（以 sched_switch 为例）.md"
+    },
+    {
+      "basename": "状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s)",
+      "path": "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md"
+    },
+    {
+      "basename": "未命名 3",
+      "path": "未命名 3.base"
+    },
+    {
+      "basename": "未命名",
+      "path": "ICSAS/未命名.md"
+    },
+    {
+      "basename": "完整的热迁移调用通路到ITS保存",
+      "path": "ICSAS/完整的热迁移调用通路到ITS保存.md"
+    },
+    {
+      "basename": "预拷贝 + 停机拷贝",
+      "path": "ICSAS/预拷贝 + 停机拷贝.md"
+    },
+    {
+      "basename": "`vmstate_save` 保存对应架构状态",
+      "path": "ICSAS/`vmstate_save` 保存对应架构状态.md"
     },
     {
       "basename": "未命名 5",
@@ -27,10 +55,6 @@
     {
       "basename": "未命名 4",
       "path": "未命名 4.base"
-    },
-    {
-      "basename": "未命名 3",
-      "path": "未命名 3.base"
     },
     {
       "basename": "未命名 2",
@@ -45,6 +69,22 @@
       "path": "未命名.base"
     },
     {
+      "basename": "Linux",
+      "path": "_模板/Linux.md"
+    },
+    {
+      "basename": "内存虚拟化",
+      "path": "ICSAS/虚拟化/内存管理/内存虚拟化.md"
+    },
+    {
+      "basename": "未命名 7",
+      "path": "未命名 7.base"
+    },
+    {
+      "basename": "未命名 6",
+      "path": "未命名 6.base"
+    },
+    {
       "basename": "RISCV-Svvptc 扩展",
       "path": "RISCV/RISCV-Svvptc 扩展.md"
     },
@@ -55,10 +95,6 @@
     {
       "basename": "5.0总体调度",
       "path": "Linux/5.0总体调度.md"
-    },
-    {
-      "basename": "Linux",
-      "path": "_模板/Linux.md"
     },
     {
       "basename": "note-6S081",
@@ -149,14 +185,6 @@
       "path": "ICSAS/RAM迁移/ram_load_precopy处理 RAM 数据接收的核心函数.md"
     },
     {
-      "basename": "预拷贝 + 停机拷贝",
-      "path": "ICSAS/预拷贝 + 停机拷贝.md"
-    },
-    {
-      "basename": "完整的热迁移调用通路到ITS保存",
-      "path": "ICSAS/完整的热迁移调用通路到ITS保存.md"
-    },
-    {
       "basename": "调用mark_page_dirty_in_slot的函数路径",
       "path": "ICSAS/调用mark_page_dirty_in_slot的函数路径.md"
     },
@@ -169,36 +197,8 @@
       "path": "ICSAS/migration_thread/migration_thread核心迁移线程.md"
     },
     {
-      "basename": "`vmstate_save` 保存对应架构状态",
-      "path": "ICSAS/`vmstate_save` 保存对应架构状态.md"
-    },
-    {
-      "basename": "状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s)",
-      "path": "ICSAS/状态变化回调函数 qemu_add_vm_change_state_handler(vm_change_state_handler, s).md"
-    },
-    {
       "basename": "Guest OS 运行和迁移线程的关系",
       "path": "ICSAS/Guest OS 运行和迁移线程的关系.md"
-    },
-    {
-      "basename": "QEMU 热迁移架构相关代码",
-      "path": "ICSAS/QEMU 热迁移架构相关代码.md"
-    },
-    {
-      "basename": "QEMU 的双重状态保存机制",
-      "path": "ICSAS/QEMU 的双重状态保存机制.md"
-    },
-    {
-      "basename": "migrate 完整调用链路图",
-      "path": "ICSAS/migrate 完整调用链路图.md"
-    },
-    {
-      "basename": "Lec11：Thread switching (Robert)",
-      "path": "6S081/Lecture/Lec11：Thread switching (Robert).md"
-    },
-    {
-      "basename": "Lec10：Multiprocessors and locking (Frans)",
-      "path": "6S081/Lecture/Lec10：Multiprocessors and locking (Frans).md"
     }
   ],
   "omittedPaths": [],
